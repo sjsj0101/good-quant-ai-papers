@@ -4233,3 +4233,34 @@
     by the author README, not executed. The shared repository also hosts a different EMNLP 2025 study; these works are not
     merged. OpenReview forum ID comes from PMLR, but that page requested browser verification and was not used as acceptance
     proof. This targeted addition does not complete current venue-year coverage.
+- id: 2026-neurips-zhao-alphapareto
+  title: 'AlphaPareto: Formulaic Alpha Discovery with LLM-Guided Multi-Objective Reinforcement Learning'
+  authors:
+  - Yingbo Zhao
+  - Zeyu Yang
+  - Zhoufan Zhu
+  venue: NeurIPS
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://neurips.cc/virtual/2026/poster/153971
+  paper_url: https://openreview.net/forum?id=H8C7jHFbSI
+  openreview_id: H8C7jHFbSI
+  arxiv_id: '2609.34188'
+  code_url: https://github.com/BiQiBaoWinner/AlphaPareto
+  topics:
+  - alpha-modeling
+  summary: Builds formulaic trading signals with reinforcement learning whose state includes an LLM encoding
+    of the evolving alpha pool. A vector reward and Pareto regularization balance prediction, temporal
+    stability, perturbation robustness, and signal diversity.
+  why_it_matters: Targets the construction of complementary alpha signals for quantitative trading. The
+    design makes trade-offs among signal qualities explicit; abstract-level evidence does not establish
+    live-market profitability, transaction-cost robustness, or out-of-sample guarantees.
+  status: accepted
+  verified_on: '2026-12-04'
+  notes: Official NeurIPS 2026 paper-directory data at https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json
+    explicitly records Accept (poster), sourceurl NeurIPS.cc/2026/Conference, and OpenReview H8C7jHFbSI
+    for this exact title and three authors, establishing main-conference acceptance. Read the official
+    poster abstract only; OpenReview API returned HTTP 403 and was not used as independent proof. Project
+    link comes from the official record and was not executed. No final proceedings publication or numerical
+    performance verified. One targeted addition does not complete the main roster or other tracks.

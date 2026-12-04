@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-161](https://img.shields.io/badge/Papers-161-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--11--20](https://img.shields.io/badge/Last_verified-2026--11--20-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-162](https://img.shields.io/badge/Papers-162-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--04](https://img.shields.io/badge/Last_verified-2026--12--04-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 161 |
+| Curated papers | 162 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -45,7 +45,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | Venue | 2026 | 2025 | 2024 |
 | --- | ---: | ---: | ---: |
 | ICML | [21 papers](papers/2026/icml.md) · Pending | [5 papers](papers/2025/icml.md) · Pending | [3 papers](papers/2024/icml.md) · Pending |
-| NeurIPS | 0 papers · Pending | [4 papers](papers/2025/neurips.md) · Pending | [14 papers](papers/2024/neurips.md) · Complete |
+| NeurIPS | [1 paper](papers/2026/neurips.md) · Pending | [4 papers](papers/2025/neurips.md) · Pending | [14 papers](papers/2024/neurips.md) · Complete |
 | ICLR | [1 paper](papers/2026/iclr.md) · Pending | [3 papers](papers/2025/iclr.md) · Pending | [3 papers](papers/2024/iclr.md) · Complete |
 | KDD | 0 papers · Pending | [7 papers](papers/2025/kdd.md) · Pending | [6 papers](papers/2024/kdd.md) · Pending |
 | AAAI | [3 papers](papers/2026/aaai.md) · Pending | 0 papers · Pending | [5 papers](papers/2024/aaai.md) · Pending |
@@ -59,6 +59,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 ## Browse by Year and Venue
 
 - **2026** · [ICML 2026](papers/2026/icml.md) — 21 papers
+- **2026** · [NeurIPS 2026](papers/2026/neurips.md) — 1 paper
 - **2026** · [ICLR 2026](papers/2026/iclr.md) — 1 paper
 - **2026** · [AAAI 2026](papers/2026/aaai.md) — 3 papers
 - **2026** · [IJCAI 2026](papers/2026/ijcai.md) — 5 papers
@@ -145,6 +146,15 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 | [Mechanism-Inspired Aggregation for Multi-Agent Alpha Discovery: Optimizing Agent Distributions in Heterogeneous LLM Markets](<https://openreview.net/forum?id=mbstEcHW0R>)<br><sub>Ajitabh Kumar</sub> | Workshop<br><sub>Poster</sub><br><sub>New Frontiers in Game-Theoretic Learning</sub> | Aggregates heterogeneous language-model agents by optimizing their population mix for multi-agent alpha discovery. | Equities · Daily | Treats agent diversity and weighting as part of the investment signal design rather than relying on simple voting. |
 | [Reflexivity as Prompt: Does Awareness of Self-Reinforcing Market Dynamics Improve LLMs as Financial Market Forecasters?](<https://arxiv.org/abs/2606.00061>)<br><sub>Eugene W Park</sub> | Workshop<br><sub>Poster</sub><br><sub>Forecasting as a New Frontier of Intelligence</sub> | Tests whether reflexivity-aware prompts improve market forecasts and evaluates an implied long/cash strategy across historical boom-bust episodes. | Multi Asset | Connects mechanism-aware forecasts to an economic strategy test through the implied strategy's Sharpe ratio. |
 | [TradeFM: A Generative Foundation Model for Trade-flow and Market Microstructure](<https://openreview.net/forum?id=anK6dppdfa>)<br><sub>Srijan Sood, Maxime Kawawa-Beaudan, Daniel Borrajo, Manuela Veloso</sub> | Workshop<br><sub>Poster</sub><br><sub>Foundation Models for Structured Data</sub> | Trains a generative trade-event model with scale-invariant features designed to transfer across equity markets. | Equities · Tick | Supports cross-market equity order-flow simulation and synthetic microstructure data without asset-specific tokenization. |
+
+
+### NeurIPS 2026
+
+#### Main Conference (1)
+
+| Paper | Track | Focus | Assets / Frequency | Why it matters |
+| --- | --- | --- | --- | --- |
+| [AlphaPareto: Formulaic Alpha Discovery with LLM-Guided Multi-Objective Reinforcement Learning](<https://openreview.net/forum?id=H8C7jHFbSI>)<br><sub>Yingbo Zhao, Zeyu Yang, Zhoufan Zhu</sub> | Main<br><sub>Poster</sub> | Builds formulaic trading signals with reinforcement learning whose state includes an LLM encoding of the evolving alpha pool. A vector reward and Pareto regularization balance prediction, temporal stability, perturbation robustness, and signal diversity. | — | Targets the construction of complementary alpha signals for quantitative trading. The design makes trade-offs among signal qualities explicit; abstract-level evidence does not establish live-market profitability, transaction-cost robustness, or out-of-sample guarantees. |
 
 
 ### ICLR 2026
