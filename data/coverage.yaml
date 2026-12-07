@@ -36,14 +36,14 @@
 - venue: NeurIPS
   year: 2026
   status: pending
-  checked_on: '2026-12-04'
-  eligible_paper_count: 1
+  checked_on: '2026-12-07'
+  eligible_paper_count: 2
   tracks_checked:
   - main
   tracks_pending:
   - track: main
     state: partial
-    note: One main-conference acceptance verified in a targeted follow-up; the complete accepted roster
+    note: Two main-conference acceptances verified in targeted follow-ups; the complete accepted roster
       has not been screened.
   - track: workshop
     state: source_mapped
@@ -59,8 +59,10 @@
   - https://neurips.cc/virtual/2026/affinity_events
   - https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json
   - https://neurips.cc/virtual/2026/poster/153971
-  notes: One official main-conference record, AlphaPareto, was screened and included on 2026-12-04; this
-    is a lower bound, not a complete venue-year audit. The full main roster, Datasets and Benchmarks roster,
+  - https://neurips.cc/virtual/2026/poster/150234
+  notes: Official main-conference records for AlphaPareto (2026-12-04) and AlphaPROBE (2026-12-07)
+    were screened and included. The two papers are a lower bound, not a complete venue-year audit.
+    The full main roster, Datasets and Benchmarks roster,
     workshop contributed-paper rosters, and affinity event/poster/joint-session mappings remain incomplete.
     Main remains partial in tracks_pending; workshop and affinity source-mapping gaps are retained.
 - venue: ICLR

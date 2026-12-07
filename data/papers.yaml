@@ -4264,3 +4264,40 @@
     poster abstract only; OpenReview API returned HTTP 403 and was not used as independent proof. Project
     link comes from the official record and was not executed. No final proceedings publication or numerical
     performance verified. One targeted addition does not complete the main roster or other tracks.
+- id: 2026-neurips-guo-alphaprobe
+  title: 'AlphaPROBE: Alpha Mining via Principled Retrieval and On-graph Biased Evolution'
+  authors:
+  - Taian Guo
+  - Haiyang Shen
+  - Junyu Luo
+  - Binqi Chen
+  - Hongjun Ding
+  - Jinsheng Huang
+  - Luchen Liu
+  - Yun Ma
+  - Ming Zhang
+  venue: NeurIPS
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://neurips.cc/virtual/2026/poster/150234
+  paper_url: https://openreview.net/forum?id=jnNAuSXHv2
+  openreview_id: jnNAuSXHv2
+  arxiv_id: '2602.11917'
+  code_url: https://github.com/gta0804/AlphaPROBE
+  topics:
+  - alpha-modeling
+  summary: Organizes alpha factors and their evolutionary relationships as a directed acyclic graph. A Bayesian
+    retriever selects promising seeds, while a graph-aware generator uses their ancestry to reduce redundant factor
+    searches.
+  why_it_matters: Directly targets trading-signal discovery and the allocation of search effort across a factor
+    pool. The authors report stock-market benchmark improvements; abstract-level evidence does not establish live
+    profitability, transaction-cost robustness, or general out-of-sample guarantees.
+  status: accepted
+  verified_on: '2026-12-07'
+  notes: Fresh official NeurIPS 2026 directory data explicitly records Accept (poster), sourceurl NeurIPS.cc/2026/Conference,
+    OpenReview jnNAuSXHv2, this title and nine authors. The official poster page was read directly (HTTP 200), establishing
+    main-conference acceptance and supplying the abstract and code URL. The older arXiv v1 describes only Chinese
+    datasets whereas the conference abstract includes US datasets; use the conference abstract without mixing numerical
+    results. Code was not run, full paper/proofs were not reviewed, and final proceedings publication was not established.
+    This targeted addition does not complete roster screening.
