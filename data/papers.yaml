@@ -4301,3 +4301,23 @@
     datasets whereas the conference abstract includes US datasets; use the conference abstract without mixing numerical
     results. Code was not run, full paper/proofs were not reviewed, and final proceedings publication was not established.
     This targeted addition does not complete roster screening.
+- id: 2026-neurips-zhang-learning-augmented-portfolio
+  title: 'Learning-Augmented Online Portfolio Selection: Optimal Robustness-Consistency Tradeoffs'
+  authors:
+  - Ziliang Zhang
+  - Tianming Zhao
+  - Albert Zomaya
+  venue: NeurIPS
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://neurips.cc/virtual/2026/poster/150779
+  paper_url: https://openreview.net/forum?id=fRxSvIiNAR
+  openreview_id: fRxSvIiNAR
+  topics:
+  - portfolio-optimization
+  summary: Studies online portfolio allocation with potentially unreliable predictions. The authors characterize a robustness–consistency tradeoff relative to a geometric-mean benchmark and examine how prediction errors and transaction costs constrain achievable guarantees.
+  why_it_matters: Directly addresses how an investor should use forecasts while retaining protection against bad advice. The official abstract describes theoretical results under specified market and cost models; it does not establish profitable live trading or robustness to every market friction.
+  status: accepted
+  verified_on: '2026-12-10'
+  notes: Fresh official NeurIPS 2026 directory data records Accept (poster), sourceurl NeurIPS.cc/2026/Conference, this title, three authors and OpenReview fRxSvIiNAR. Read the official poster abstract directly (HTTP 200); no full-paper proof audit, code execution or final proceedings publication verified. One targeted addition leaves main-roster coverage partial.

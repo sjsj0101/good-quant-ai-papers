@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-163](https://img.shields.io/badge/Papers-163-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--07](https://img.shields.io/badge/Last_verified-2026--12--07-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-164](https://img.shields.io/badge/Papers-164-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--10](https://img.shields.io/badge/Last_verified-2026--12--10-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 163 |
+| Curated papers | 164 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -45,7 +45,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | Venue | 2026 | 2025 | 2024 |
 | --- | ---: | ---: | ---: |
 | ICML | [21 papers](papers/2026/icml.md) · Pending | [5 papers](papers/2025/icml.md) · Pending | [3 papers](papers/2024/icml.md) · Pending |
-| NeurIPS | [2 papers](papers/2026/neurips.md) · Pending | [4 papers](papers/2025/neurips.md) · Pending | [14 papers](papers/2024/neurips.md) · Complete |
+| NeurIPS | [3 papers](papers/2026/neurips.md) · Pending | [4 papers](papers/2025/neurips.md) · Pending | [14 papers](papers/2024/neurips.md) · Complete |
 | ICLR | [1 paper](papers/2026/iclr.md) · Pending | [3 papers](papers/2025/iclr.md) · Pending | [3 papers](papers/2024/iclr.md) · Complete |
 | KDD | 0 papers · Pending | [7 papers](papers/2025/kdd.md) · Pending | [6 papers](papers/2024/kdd.md) · Pending |
 | AAAI | [3 papers](papers/2026/aaai.md) · Pending | 0 papers · Pending | [5 papers](papers/2024/aaai.md) · Pending |
@@ -59,7 +59,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 ## Browse by Year and Venue
 
 - **2026** · [ICML 2026](papers/2026/icml.md) — 21 papers
-- **2026** · [NeurIPS 2026](papers/2026/neurips.md) — 2 papers
+- **2026** · [NeurIPS 2026](papers/2026/neurips.md) — 3 papers
 - **2026** · [ICLR 2026](papers/2026/iclr.md) — 1 paper
 - **2026** · [AAAI 2026](papers/2026/aaai.md) — 3 papers
 - **2026** · [IJCAI 2026](papers/2026/ijcai.md) — 5 papers
@@ -150,12 +150,13 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 
 ### NeurIPS 2026
 
-#### Main Conference (2)
+#### Main Conference (3)
 
 | Paper | Track | Focus | Assets / Frequency | Why it matters |
 | --- | --- | --- | --- | --- |
 | [AlphaPareto: Formulaic Alpha Discovery with LLM-Guided Multi-Objective Reinforcement Learning](<https://openreview.net/forum?id=H8C7jHFbSI>)<br><sub>Yingbo Zhao, Zeyu Yang, Zhoufan Zhu</sub> | Main<br><sub>Poster</sub> | Builds formulaic trading signals with reinforcement learning whose state includes an LLM encoding of the evolving alpha pool. A vector reward and Pareto regularization balance prediction, temporal stability, perturbation robustness, and signal diversity. | — | Targets the construction of complementary alpha signals for quantitative trading. The design makes trade-offs among signal qualities explicit; abstract-level evidence does not establish live-market profitability, transaction-cost robustness, or out-of-sample guarantees. |
 | [AlphaPROBE: Alpha Mining via Principled Retrieval and On-graph Biased Evolution](<https://openreview.net/forum?id=jnNAuSXHv2>)<br><sub>Taian Guo, Haiyang Shen, Junyu Luo, Binqi Chen, Hongjun Ding, Jinsheng Huang, Luchen Liu, Yun Ma, Ming Zhang</sub> | Main<br><sub>Poster</sub> | Organizes alpha factors and their evolutionary relationships as a directed acyclic graph. A Bayesian retriever selects promising seeds, while a graph-aware generator uses their ancestry to reduce redundant factor searches. | — | Directly targets trading-signal discovery and the allocation of search effort across a factor pool. The authors report stock-market benchmark improvements; abstract-level evidence does not establish live profitability, transaction-cost robustness, or general out-of-sample guarantees. |
+| [Learning-Augmented Online Portfolio Selection: Optimal Robustness-Consistency Tradeoffs](<https://openreview.net/forum?id=fRxSvIiNAR>)<br><sub>Ziliang Zhang, Tianming Zhao, Albert Zomaya</sub> | Main<br><sub>Poster</sub> | Studies online portfolio allocation with potentially unreliable predictions. The authors characterize a robustness–consistency tradeoff relative to a geometric-mean benchmark and examine how prediction errors and transaction costs constrain achievable guarantees. | — | Directly addresses how an investor should use forecasts while retaining protection against bad advice. The official abstract describes theoretical results under specified market and cost models; it does not establish profitable live trading or robustness to every market friction. |
 
 
 ### ICLR 2026

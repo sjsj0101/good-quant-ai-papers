@@ -4,23 +4,23 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-12-07
+**Checked on:** 2026-12-10
 
-**Cataloged eligible papers:** 2
+**Cataloged eligible papers:** 3
 
 **Tracks checked:** Main
 
-**Tracks pending:** Main (partially screened: Two main-conference acceptances verified in targeted follow-ups; the complete accepted roster has not been screened.) · Workshop (source mapped: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
+**Tracks pending:** Main (partially screened: Three main-conference acceptances verified in targeted follow-ups; the complete accepted roster has not been screened.) · Workshop (source mapped: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
 
-**Official audit sources:** [Source 1](<https://neurips.cc/virtual/2026/papers.html>) · [Source 2](<https://proceedings.neurips.cc/paper/2026>) · [Source 3](<https://neurips.cc/Conferences/2026/DatasetsBenchmarks/AcceptedPapers>) · [Source 4](<https://neurips.cc/virtual/2026/events/workshop>) · [Source 5](<https://neurips.cc/virtual/2026/affinity_events>) · [Source 6](<https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json>) · [Source 7](<https://neurips.cc/virtual/2026/poster/153971>) · [Source 8](<https://neurips.cc/virtual/2026/poster/150234>)
+**Official audit sources:** [Source 1](<https://neurips.cc/virtual/2026/papers.html>) · [Source 2](<https://proceedings.neurips.cc/paper/2026>) · [Source 3](<https://neurips.cc/Conferences/2026/DatasetsBenchmarks/AcceptedPapers>) · [Source 4](<https://neurips.cc/virtual/2026/events/workshop>) · [Source 5](<https://neurips.cc/virtual/2026/affinity_events>) · [Source 6](<https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json>) · [Source 7](<https://neurips.cc/virtual/2026/poster/153971>) · [Source 8](<https://neurips.cc/virtual/2026/poster/150234>) · [Source 9](<https://neurips.cc/virtual/2026/poster/150779>)
 
-**Coverage notes:** Official main-conference records for AlphaPareto (2026-12-04) and AlphaPROBE (2026-12-07) were screened and included. The two papers are a lower bound, not a complete venue-year audit. The full main roster, Datasets and Benchmarks roster, workshop contributed-paper rosters, and affinity event/poster/joint-session mappings remain incomplete. Main remains partial in tracks\_pending; workshop and affinity source-mapping gaps are retained.
+**Coverage notes:** Official main-conference records for AlphaPareto, AlphaPROBE and Learning-Augmented Online Portfolio Selection are now included. Three papers are a lower bound, not a complete venue-year audit. Main remains partial; workshop and affinity gaps remain. A separately verified Evaluations and Datasets paper, Scaling Point-in-Time Language Models, is outside the current controlled track set and has not been relabeled as main.
 
-2 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
+3 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
 [← Back to the main index](../../README.md)
 
-## Main Conference (2)
+## Main Conference (3)
 
 ### [AlphaPareto: Formulaic Alpha Discovery with LLM-Guided Multi-Objective Reinforcement Learning](<https://openreview.net/forum?id=H8C7jHFbSI>)
 
@@ -75,5 +75,33 @@
 **Notes:** Fresh official NeurIPS 2026 directory data explicitly records Accept (poster), sourceurl NeurIPS.cc/2026/Conference, OpenReview jnNAuSXHv2, this title and nine authors. The official poster page was read directly (HTTP 200), establishing main-conference acceptance and supplying the abstract and code URL. The older arXiv v1 describes only Chinese datasets whereas the conference abstract includes US datasets; use the conference abstract without mixing numerical results. Code was not run, full paper/proofs were not reviewed, and final proceedings publication was not established. This targeted addition does not complete roster screening.
 
 **Links:** [Official venue record](<https://neurips.cc/virtual/2026/poster/150234>) · [Paper](<https://openreview.net/forum?id=jnNAuSXHv2>) · [Code](<https://github.com/gta0804/AlphaPROBE>)
+
+---
+
+### [Learning-Augmented Online Portfolio Selection: Optimal Robustness-Consistency Tradeoffs](<https://openreview.net/forum?id=fRxSvIiNAR>)
+
+**Catalog ID:** 2026-neurips-zhang-learning-augmented-portfolio
+
+**Authors:** Ziliang Zhang, Tianming Zhao, Albert Zomaya
+
+**Venue / year:** NeurIPS · 2026
+
+**Track / presentation:** Main · Poster
+
+**Status / verified:** Accepted · 2026-12-10
+
+**Topics:** Portfolio Optimization
+
+**Assets / frequency:** Not specified
+
+**Identifiers:** OpenReview fRxSvIiNAR
+
+**Focus:** Studies online portfolio allocation with potentially unreliable predictions. The authors characterize a robustness–consistency tradeoff relative to a geometric-mean benchmark and examine how prediction errors and transaction costs constrain achievable guarantees.
+
+**Why it matters:** Directly addresses how an investor should use forecasts while retaining protection against bad advice. The official abstract describes theoretical results under specified market and cost models; it does not establish profitable live trading or robustness to every market friction.
+
+**Notes:** Fresh official NeurIPS 2026 directory data records Accept (poster), sourceurl NeurIPS.cc/2026/Conference, this title, three authors and OpenReview fRxSvIiNAR. Read the official poster abstract directly (HTTP 200); no full-paper proof audit, code execution or final proceedings publication verified. One targeted addition leaves main-roster coverage partial.
+
+**Links:** [Official venue record](<https://neurips.cc/virtual/2026/poster/150779>) · [Paper](<https://openreview.net/forum?id=fRxSvIiNAR>)
 
 ---

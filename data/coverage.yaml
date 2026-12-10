@@ -36,15 +36,15 @@
 - venue: NeurIPS
   year: 2026
   status: pending
-  checked_on: '2026-12-07'
-  eligible_paper_count: 2
+  checked_on: '2026-12-10'
+  eligible_paper_count: 3
   tracks_checked:
   - main
   tracks_pending:
   - track: main
     state: partial
-    note: Two main-conference acceptances verified in targeted follow-ups; the complete accepted roster
-      has not been screened.
+    note: Three main-conference acceptances verified in targeted follow-ups; the complete accepted roster has not
+      been screened.
   - track: workshop
     state: source_mapped
     note: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.
@@ -60,11 +60,11 @@
   - https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json
   - https://neurips.cc/virtual/2026/poster/153971
   - https://neurips.cc/virtual/2026/poster/150234
-  notes: Official main-conference records for AlphaPareto (2026-12-04) and AlphaPROBE (2026-12-07)
-    were screened and included. The two papers are a lower bound, not a complete venue-year audit.
-    The full main roster, Datasets and Benchmarks roster,
-    workshop contributed-paper rosters, and affinity event/poster/joint-session mappings remain incomplete.
-    Main remains partial in tracks_pending; workshop and affinity source-mapping gaps are retained.
+  - https://neurips.cc/virtual/2026/poster/150779
+  notes: Official main-conference records for AlphaPareto, AlphaPROBE and Learning-Augmented Online Portfolio Selection
+    are now included. Three papers are a lower bound, not a complete venue-year audit. Main remains partial; workshop
+    and affinity gaps remain. A separately verified Evaluations and Datasets paper, Scaling Point-in-Time Language
+    Models, is outside the current controlled track set and has not been relabeled as main.
 - venue: ICLR
   year: 2026
   status: pending
