@@ -4321,3 +4321,33 @@
   status: accepted
   verified_on: '2026-12-10'
   notes: Fresh official NeurIPS 2026 directory data records Accept (poster), sourceurl NeurIPS.cc/2026/Conference, this title, three authors and OpenReview fRxSvIiNAR. Read the official poster abstract directly (HTTP 200); no full-paper proof audit, code execution or final proceedings publication verified. One targeted addition leaves main-roster coverage partial.
+- id: 2026-neurips-qiu-hermes
+  title: 'Hermes: A Multi-Scale Spatial-Temporal Hypergraph Network for Stock Time Series Forecasting'
+  authors:
+  - Xiangfei Qiu
+  - Liu Yang
+  - Xiangyu Xu
+  - Hanyin Cheng
+  - Xingjian Wu
+  - Rongjia Wu
+  - Zhang Zhigang
+  - Tu ding
+  - Chenjuan Guo
+  - Bin Yang
+  - Christian S. Jensen
+  - Jilin Hu
+  venue: NeurIPS
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://neurips.cc/virtual/2026/poster/149780
+  paper_url: https://arxiv.org/abs/2509.23668
+  arxiv_id: '2509.23668'
+  openreview_id: nMUDgtUWOF
+  topics:
+  - alpha-modeling
+  summary: Models stock-return signals with industry hyperedges, lead-lag aggregation and cross-scale information exchange; evaluates forecasts and portfolio Sharpe ratios on three US equity datasets.
+  why_it_matters: Directly supports ranking stocks for investment using predicted one-day returns. The reported benchmark gains depend on predefined relationships and historical market data; selected sections do not establish implementable returns after trading costs or performance in live markets.
+  status: accepted
+  verified_on: '2026-12-15'
+  notes: Official NeurIPS roster confirms main Conference acceptance (poster). Author spellings follow that roster, including Zhang Zhigang and Tu ding; the poster and arXiv use Zhigang Zhang and Ding Tu. Read official abstract/poster and arXiv v3 sections 3.7, 4.1 and Appendices A-B. The pre-conference version notes industry-map and scalability limits; exact accepted-text identity, final proceedings and code execution were not verified.

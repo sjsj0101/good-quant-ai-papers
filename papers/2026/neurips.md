@@ -4,23 +4,23 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-12-10
+**Checked on:** 2026-12-15
 
-**Cataloged eligible papers:** 3
+**Cataloged eligible papers:** 4
 
 **Tracks checked:** Main
 
-**Tracks pending:** Main (partially screened: Three main-conference acceptances verified in targeted follow-ups; the complete accepted roster has not been screened.) · Workshop (source mapped: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
+**Tracks pending:** Main (partially screened: Four main-conference acceptances verified in targeted follow-ups; the complete accepted roster has not been screened.) · Workshop (source mapped: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
 
-**Official audit sources:** [Source 1](<https://neurips.cc/virtual/2026/papers.html>) · [Source 2](<https://proceedings.neurips.cc/paper/2026>) · [Source 3](<https://neurips.cc/Conferences/2026/DatasetsBenchmarks/AcceptedPapers>) · [Source 4](<https://neurips.cc/virtual/2026/events/workshop>) · [Source 5](<https://neurips.cc/virtual/2026/affinity_events>) · [Source 6](<https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json>) · [Source 7](<https://neurips.cc/virtual/2026/poster/153971>) · [Source 8](<https://neurips.cc/virtual/2026/poster/150234>) · [Source 9](<https://neurips.cc/virtual/2026/poster/150779>)
+**Official audit sources:** [Source 1](<https://neurips.cc/virtual/2026/papers.html>) · [Source 2](<https://proceedings.neurips.cc/paper/2026>) · [Source 3](<https://neurips.cc/Conferences/2026/DatasetsBenchmarks/AcceptedPapers>) · [Source 4](<https://neurips.cc/virtual/2026/events/workshop>) · [Source 5](<https://neurips.cc/virtual/2026/affinity_events>) · [Source 6](<https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json>) · [Source 7](<https://neurips.cc/virtual/2026/poster/153971>) · [Source 8](<https://neurips.cc/virtual/2026/poster/150234>) · [Source 9](<https://neurips.cc/virtual/2026/poster/150779>) · [Source 10](<https://neurips.cc/virtual/2026/poster/149780>)
 
-**Coverage notes:** Official main-conference records for AlphaPareto, AlphaPROBE and Learning-Augmented Online Portfolio Selection are now included. Three papers are a lower bound, not a complete venue-year audit. Main remains partial; workshop and affinity gaps remain. A separately verified Evaluations and Datasets paper, Scaling Point-in-Time Language Models, is outside the current controlled track set and has not been relabeled as main.
+**Coverage notes:** Official main-conference records for AlphaPareto, AlphaPROBE, Learning-Augmented Online Portfolio Selection and Hermes are included. Four papers are a lower bound, not a complete venue-year audit. Main remains partial; workshop and affinity gaps remain. Scaling Point-in-Time Language Models and LiveOption have official Evaluations and Datasets identities outside the current controlled track set; neither is relabeled as main.
 
-3 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
+4 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
 [← Back to the main index](../../README.md)
 
-## Main Conference (3)
+## Main Conference (4)
 
 ### [AlphaPareto: Formulaic Alpha Discovery with LLM-Guided Multi-Objective Reinforcement Learning](<https://openreview.net/forum?id=H8C7jHFbSI>)
 
@@ -75,6 +75,34 @@
 **Notes:** Fresh official NeurIPS 2026 directory data explicitly records Accept (poster), sourceurl NeurIPS.cc/2026/Conference, OpenReview jnNAuSXHv2, this title and nine authors. The official poster page was read directly (HTTP 200), establishing main-conference acceptance and supplying the abstract and code URL. The older arXiv v1 describes only Chinese datasets whereas the conference abstract includes US datasets; use the conference abstract without mixing numerical results. Code was not run, full paper/proofs were not reviewed, and final proceedings publication was not established. This targeted addition does not complete roster screening.
 
 **Links:** [Official venue record](<https://neurips.cc/virtual/2026/poster/150234>) · [Paper](<https://openreview.net/forum?id=jnNAuSXHv2>) · [Code](<https://github.com/gta0804/AlphaPROBE>)
+
+---
+
+### [Hermes: A Multi-Scale Spatial-Temporal Hypergraph Network for Stock Time Series Forecasting](<https://arxiv.org/abs/2509.23668>)
+
+**Catalog ID:** 2026-neurips-qiu-hermes
+
+**Authors:** Xiangfei Qiu, Liu Yang, Xiangyu Xu, Hanyin Cheng, Xingjian Wu, Rongjia Wu, Zhang Zhigang, Tu ding, Chenjuan Guo, Bin Yang, Christian S. Jensen, Jilin Hu
+
+**Venue / year:** NeurIPS · 2026
+
+**Track / presentation:** Main · Poster
+
+**Status / verified:** Accepted · 2026-12-15
+
+**Topics:** Alpha Modeling
+
+**Assets / frequency:** Not specified
+
+**Identifiers:** arXiv 2509.23668 · OpenReview nMUDgtUWOF
+
+**Focus:** Models stock-return signals with industry hyperedges, lead-lag aggregation and cross-scale information exchange; evaluates forecasts and portfolio Sharpe ratios on three US equity datasets.
+
+**Why it matters:** Directly supports ranking stocks for investment using predicted one-day returns. The reported benchmark gains depend on predefined relationships and historical market data; selected sections do not establish implementable returns after trading costs or performance in live markets.
+
+**Notes:** Official NeurIPS roster confirms main Conference acceptance (poster). Author spellings follow that roster, including Zhang Zhigang and Tu ding; the poster and arXiv use Zhigang Zhang and Ding Tu. Read official abstract/poster and arXiv v3 sections 3.7, 4.1 and Appendices A-B. The pre-conference version notes industry-map and scalability limits; exact accepted-text identity, final proceedings and code execution were not verified.
+
+**Links:** [Official venue record](<https://neurips.cc/virtual/2026/poster/149780>) · [Paper](<https://arxiv.org/abs/2509.23668>)
 
 ---
 
