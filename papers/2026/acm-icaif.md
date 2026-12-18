@@ -4,23 +4,51 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-11-17
+**Checked on:** 2026-12-18
 
-**Cataloged eligible papers:** 6
+**Cataloged eligible papers:** 8
 
 **Tracks checked:** Main
 
-**Tracks pending:** Main (partially screened: Six named main papers verified in targeted batches; 209 of the current 215 main records remain unadjudicated.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
+**Tracks pending:** Main (partially screened: Eight named main papers verified in targeted batches. The other 207 of 215 records still need full screening.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
 
-**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>)
+**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>)
 
-**Coverage notes:** The official roster now lists 215 accepted main papers (52 oral,107 poster,56 proceedings only), compared with 214 in the previous checkpoint. This checks source availability and roster totals only; the six individually verified papers and eligible count remain unchanged. BookDiT has an official poster identity but readable content evidence remains pending. The other 209 main records and workshops are not a completed screen. No complete-coverage claim is made.
+**Coverage notes:** Verified poster #985 and oral #1092 against the official main roster, ACM registrations and author manuscripts. The roster lists 52 oral, 107 poster and 56 proceedings-only papers. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.
 
-6 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
+8 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
 [← Back to the main index](../../README.md)
 
-## Main Conference (6)
+## Main Conference (8)
+
+### [Adversarial Post-Training of Foundation Models for High-Frequency Trading](<https://arxiv.org/abs/2610.25604>)
+
+**Catalog ID:** 2026-acm-icaif-bismuth-adversarial-post-training
+
+**Authors:** Alexandre Bismuth, Kang Li, Aramis Marti-Shahandeh, Valentin Mohl, Jakob Foerster, Anisoara Calinescu
+
+**Venue / year:** ACM ICAIF · 2026
+
+**Track / presentation:** Main · Oral
+
+**Status / verified:** Published · 2026-12-18
+
+**Topics:** Market Simulation · Market Microstructure · Evaluation
+
+**Assets / frequency:** Not specified
+
+**Identifiers:** arXiv 2610.25604 · DOI 10.1145/3858063.3858908
+
+**Focus:** Uses a critic to score sequences of simulated orders processed by a matching engine. Low-rank updates to the generator target errors that accumulate when it feeds its own orders back into the simulation.
+
+**Why it matters:** Before comparing trading strategies in a simulator, check whether its order flow drifts over time. The authors report less drift on held-out sequences. This test does not establish realistic market impact or trading profits.
+
+**Notes:** Oral #1092. The six authors and DOI match the ACM registration and the author PDF (arXiv v1). The study also documents ways a generator can exploit the scoring rule.
+
+**Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Paper](<https://arxiv.org/abs/2610.25604>) · [Code](<https://github.com/alexandre-bismuth/WGAN-Post-Training>)
+
+---
 
 ### [FlowLOB: Efficient and Controllable Limit Order Book Generation with Flow Matching](<https://arxiv.org/abs/2608.13096>)
 
@@ -103,6 +131,34 @@
 **Notes:** Official main roster lists paper 1095 as oral and confirms all nine authors. Content and DOI checked in the author arXiv version, not independently in ACM proceedings. The paper links a code URL that redirects to the canonical lob\_impact repository; opened, not executed. Reported findings concern tested models and stocks, not universal market-impact laws.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Paper](<https://arxiv.org/abs/2610.27100>) · [Code](<https://github.com/george-nigmatulin/lob_impact>)
+
+---
+
+### [Market Impact Estimation via Causal Foundation Models](<https://arxiv.org/abs/2610.12537>)
+
+**Catalog ID:** 2026-acm-icaif-thumm-causal-market-impact
+
+**Authors:** Dennis Thumm, Ying Chen
+
+**Venue / year:** ACM ICAIF · 2026
+
+**Track / presentation:** Main · Poster
+
+**Status / verified:** Published · 2026-12-18
+
+**Topics:** Execution · Market Microstructure · Market Simulation
+
+**Assets / frequency:** Equities, Crypto
+
+**Identifiers:** arXiv 2610.12537 · DOI 10.1145/3858063.3858882
+
+**Focus:** Trains a model on simulated markets with hidden information flows to compare price paths with and without a large order. Tests its response in a limit order book simulator and on equity and crypto flow bursts.
+
+**Why it matters:** An execution desk needs to separate the price move caused by a trade from news that prompted the trade. The simulated counterfactual provides a check on impact estimates. Real flow bursts alone cannot establish that effect.
+
+**Notes:** Roster #985 lists only Dennis Thumm. The ACM DOI record and the author PDF (arXiv v2) both credit Dennis Thumm and Ying Chen. The training market omits order queues and cancellations.
+
+**Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-985>) · [Paper](<https://arxiv.org/abs/2610.12537>) · [Code](<https://github.com/thummd/causal-market-simulator>)
 
 ---
 

@@ -4351,3 +4351,56 @@
   status: accepted
   verified_on: '2026-12-15'
   notes: Official NeurIPS roster confirms main Conference acceptance (poster). Author spellings follow that roster, including Zhang Zhigang and Tu ding; the poster and arXiv use Zhigang Zhang and Ding Tu. Read official abstract/poster and arXiv v3 sections 3.7, 4.1 and Appendices A-B. The pre-conference version notes industry-map and scalability limits; exact accepted-text identity, final proceedings and code execution were not verified.
+- id: 2026-acm-icaif-thumm-causal-market-impact
+  title: Market Impact Estimation via Causal Foundation Models
+  authors:
+  - Dennis Thumm
+  - Ying Chen
+  venue: ACM ICAIF
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://icaif2026.org/accepted-papers/#paper-985
+  paper_url: https://arxiv.org/abs/2610.12537
+  arxiv_id: '2610.12537'
+  doi: 10.1145/3858063.3858882
+  code_url: https://github.com/thummd/causal-market-simulator
+  topics:
+  - execution
+  - market-microstructure
+  - market-simulation
+  asset_classes:
+  - equities
+  - crypto
+  summary: Trains a model on simulated markets with hidden information flows to compare price paths with and without a large order. Tests its response in a limit order book simulator and on equity and crypto flow bursts.
+  why_it_matters: An execution desk needs to separate the price move caused by a trade from news that prompted the trade. The simulated counterfactual provides a check on impact estimates. Real flow bursts alone cannot establish that effect.
+  status: published
+  verified_on: '2026-12-18'
+  notes: 'Roster #985 lists only Dennis Thumm. The ACM DOI record and the author PDF (arXiv v2) both credit Dennis Thumm and Ying Chen. The training market omits order queues and cancellations.'
+- id: 2026-acm-icaif-bismuth-adversarial-post-training
+  title: Adversarial Post-Training of Foundation Models for High-Frequency Trading
+  authors:
+  - Alexandre Bismuth
+  - Kang Li
+  - Aramis Marti-Shahandeh
+  - Valentin Mohl
+  - Jakob Foerster
+  - Anisoara Calinescu
+  venue: ACM ICAIF
+  year: 2026
+  track: main
+  presentation: oral
+  official_url: https://icaif2026.org/accepted-papers/#paper-1092
+  paper_url: https://arxiv.org/abs/2610.25604
+  arxiv_id: '2610.25604'
+  doi: 10.1145/3858063.3858908
+  code_url: https://github.com/alexandre-bismuth/WGAN-Post-Training
+  topics:
+  - market-simulation
+  - market-microstructure
+  - evaluation
+  summary: Uses a critic to score sequences of simulated orders processed by a matching engine. Low-rank updates to the generator target errors that accumulate when it feeds its own orders back into the simulation.
+  why_it_matters: Before comparing trading strategies in a simulator, check whether its order flow drifts over time. The authors report less drift on held-out sequences. This test does not establish realistic market impact or trading profits.
+  status: published
+  verified_on: '2026-12-18'
+  notes: 'Oral #1092. The six authors and DOI match the ACM registration and the author PDF (arXiv v1). The study also documents ways a generator can exploit the scoring rule.'
