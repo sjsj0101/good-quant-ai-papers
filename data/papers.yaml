@@ -4404,3 +4404,50 @@
   status: published
   verified_on: '2026-12-18'
   notes: 'Oral #1092. The six authors and DOI match the ACM registration and the author PDF (arXiv v1). The study also documents ways a generator can exploit the scoring rule.'
+- id: 2026-acm-icaif-acero-hawkes-market-making
+  title: Reinforcement Learning with Hawkes-Structured Networks for Market Making
+  authors:
+  - Fernando Acero
+  - Philipp Plank
+  - Yufei Zhang
+  venue: ACM ICAIF
+  year: 2026
+  track: main
+  presentation: oral
+  official_url: https://icaif2026.org/accepted-papers/#paper-696
+  paper_url: https://arxiv.org/abs/2610.16524
+  arxiv_id: '2610.16524'
+  topics:
+  - market-microstructure
+  - execution
+  summary: Learns how much weight to give recent orders at different time scales while training a market maker to set quotes. The authors compare the resulting policies under several patterns of clustered order arrivals.
+  why_it_matters: A burst of orders can change the risk of quoting at the current spread. The policy uses the timing of earlier trades to adjust quotes in single- and multi-asset settings.
+  status: accepted
+  verified_on: '2026-12-20'
+  notes: 'Oral #696 on the main roster. Evidence from the author abstract and introduction covers modeled order flows. Live execution and the archival DOI were not verified.'
+- id: 2026-acm-icaif-chen-lobgrad
+  title: Probabilistic Limit Order Book Forecasting with Conditional Diffusion Models
+  authors:
+  - Junyu Chen
+  - Franklin Liu
+  - Moshu Xu
+  - Lijian Yang
+  venue: ACM ICAIF
+  year: 2026
+  track: main
+  presentation: oral
+  official_url: https://icaif2026.org/accepted-papers/#paper-1067
+  paper_url: https://arxiv.org/abs/2610.25495
+  arxiv_id: '2610.25495'
+  topics:
+  - market-microstructure
+  - market-simulation
+  - execution
+  summary: LOBGrad encodes recent order book snapshots in a recurrent state and generates alternative paths for future queues. The authors evaluate depth forecasts on BTC/USDT, GOOGL and META.
+  why_it_matters: A seller can compare an immediate trade with several limit prices by estimating the average cost of each action across simulated paths. The BTC example uses a simplified fill rule that may miss real queue priority.
+  status: accepted
+  verified_on: '2026-12-20'
+  notes: 'Oral #1067 on the main roster. The execution example is in section 5.3 of arXiv v1. No independent verification of live fills or the archival DOI.'
+  asset_classes:
+  - crypto
+  - equities

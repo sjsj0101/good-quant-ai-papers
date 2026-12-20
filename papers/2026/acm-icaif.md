@@ -4,23 +4,23 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-12-18
+**Checked on:** 2026-12-20
 
-**Cataloged eligible papers:** 8
+**Cataloged eligible papers:** 10
 
 **Tracks checked:** Main
 
-**Tracks pending:** Main (partially screened: Eight named main papers verified in targeted batches. The other 207 of 215 records still need full screening.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
+**Tracks pending:** Main (partially screened: Ten named main papers verified in targeted batches. The other 205 of 215 records still need full screening.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
 
-**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>)
+**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Source 10](<https://icaif2026.org/accepted-papers/#paper-696>) · [Source 11](<https://icaif2026.org/accepted-papers/#paper-1067>)
 
-**Coverage notes:** Verified poster #985 and oral #1092 against the official main roster, ACM registrations and author manuscripts. The roster lists 52 oral, 107 poster and 56 proceedings-only papers. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.
+**Coverage notes:** Verified oral papers #696 and #1067 on the official main roster and reviewed their author versions. The roster lists 215 accepted main papers. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.
 
-8 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
+10 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
 [← Back to the main index](../../README.md)
 
-## Main Conference (8)
+## Main Conference (10)
 
 ### [Adversarial Post-Training of Foundation Models for High-Frequency Trading](<https://arxiv.org/abs/2610.25604>)
 
@@ -187,6 +187,62 @@
 **Notes:** Official main-conference poster roster confirms title and six authors. Content checked against arXiv abstract; code URL not confirmed. Performance is protocol- and market-phase-dependent; not independently reproduced.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-633>) · [Paper](<https://arxiv.org/abs/2611.05952>)
+
+---
+
+### [Probabilistic Limit Order Book Forecasting with Conditional Diffusion Models](<https://arxiv.org/abs/2610.25495>)
+
+**Catalog ID:** 2026-acm-icaif-chen-lobgrad
+
+**Authors:** Junyu Chen, Franklin Liu, Moshu Xu, Lijian Yang
+
+**Venue / year:** ACM ICAIF · 2026
+
+**Track / presentation:** Main · Oral
+
+**Status / verified:** Accepted · 2026-12-20
+
+**Topics:** Market Microstructure · Market Simulation · Execution
+
+**Assets / frequency:** Crypto, Equities
+
+**Identifiers:** arXiv 2610.25495
+
+**Focus:** LOBGrad encodes recent order book snapshots in a recurrent state and generates alternative paths for future queues. The authors evaluate depth forecasts on BTC/USDT, GOOGL and META.
+
+**Why it matters:** A seller can compare an immediate trade with several limit prices by estimating the average cost of each action across simulated paths. The BTC example uses a simplified fill rule that may miss real queue priority.
+
+**Notes:** Oral #1067 on the main roster. The execution example is in section 5.3 of arXiv v1. No independent verification of live fills or the archival DOI.
+
+**Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1067>) · [Paper](<https://arxiv.org/abs/2610.25495>)
+
+---
+
+### [Reinforcement Learning with Hawkes-Structured Networks for Market Making](<https://arxiv.org/abs/2610.16524>)
+
+**Catalog ID:** 2026-acm-icaif-acero-hawkes-market-making
+
+**Authors:** Fernando Acero, Philipp Plank, Yufei Zhang
+
+**Venue / year:** ACM ICAIF · 2026
+
+**Track / presentation:** Main · Oral
+
+**Status / verified:** Accepted · 2026-12-20
+
+**Topics:** Market Microstructure · Execution
+
+**Assets / frequency:** Not specified
+
+**Identifiers:** arXiv 2610.16524
+
+**Focus:** Learns how much weight to give recent orders at different time scales while training a market maker to set quotes. The authors compare the resulting policies under several patterns of clustered order arrivals.
+
+**Why it matters:** A burst of orders can change the risk of quoting at the current spread. The policy uses the timing of earlier trades to adjust quotes in single- and multi-asset settings.
+
+**Notes:** Oral #696 on the main roster. Evidence from the author abstract and introduction covers modeled order flows. Live execution and the archival DOI were not verified.
+
+**Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-696>) · [Paper](<https://arxiv.org/abs/2610.16524>)
 
 ---
 
