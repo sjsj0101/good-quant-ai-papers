@@ -4451,3 +4451,29 @@
   asset_classes:
   - crypto
   - equities
+- id: 2026-acm-icaif-hua-agentic-trading-survey
+  title: 'Agentic Quantitative Trading: A Survey of Workflows, Systems, and Evaluation'
+  authors:
+  - Fengrui Hua
+  - Hengyi Yang
+  - Xinlei Hao
+  - Haohan Zhang
+  - Bokai Cao
+  - Yiyan Qi
+  - Jia Li
+  - Jian Guo
+  venue: ACM ICAIF
+  year: 2026
+  track: main
+  presentation: oral
+  official_url: https://icaif2026.org/accepted-papers/#paper-841
+  paper_url: https://arxiv.org/abs/2608.31041
+  arxiv_id: '2608.31041'
+  topics:
+  - financial-agents
+  - evaluation
+  summary: Surveys how trading agents turn signals into positions and orders. It compares benchmarks by the decisions agents make, the information available at decision time and the treatment of execution costs and risk.
+  why_it_matters: A portfolio team can use this comparison to check whether a trading evaluation accounts for liquidity, slippage and market exposure before relying on a backtest to allocate capital.
+  status: accepted
+  verified_on: '2026-12-20'
+  notes: 'Main roster oral #841. The comparison in Table 2 and Section 4 of the author manuscript synthesizes earlier evaluations. It is not a new live trading trial. Archival DOI unconfirmed.'

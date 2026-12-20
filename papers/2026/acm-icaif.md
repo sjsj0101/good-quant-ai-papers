@@ -6,21 +6,21 @@
 
 **Checked on:** 2026-12-20
 
-**Cataloged eligible papers:** 10
+**Cataloged eligible papers:** 11
 
 **Tracks checked:** Main
 
-**Tracks pending:** Main (partially screened: Ten named main papers verified in targeted batches. The other 205 of 215 records still need full screening.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
+**Tracks pending:** Main (partially screened: Eleven main papers verified in targeted batches. The other 204 records still need full screening.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
 
-**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Source 10](<https://icaif2026.org/accepted-papers/#paper-696>) · [Source 11](<https://icaif2026.org/accepted-papers/#paper-1067>)
+**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Source 10](<https://icaif2026.org/accepted-papers/#paper-696>) · [Source 11](<https://icaif2026.org/accepted-papers/#paper-1067>) · [Source 12](<https://icaif2026.org/accepted-papers/#paper-841>)
 
-**Coverage notes:** Verified oral papers #696 and #1067 on the official main roster and reviewed their author versions. The roster lists 215 accepted main papers. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.
+**Coverage notes:** The official main roster lists 215 accepted papers. Oral #841 compares trading evaluation protocols and their execution assumptions. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.
 
-10 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
+11 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
 [← Back to the main index](../../README.md)
 
-## Main Conference (10)
+## Main Conference (11)
 
 ### [Adversarial Post-Training of Foundation Models for High-Frequency Trading](<https://arxiv.org/abs/2610.25604>)
 
@@ -47,6 +47,34 @@
 **Notes:** Oral #1092. The six authors and DOI match the ACM registration and the author PDF (arXiv v1). The study also documents ways a generator can exploit the scoring rule.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Paper](<https://arxiv.org/abs/2610.25604>) · [Code](<https://github.com/alexandre-bismuth/WGAN-Post-Training>)
+
+---
+
+### [Agentic Quantitative Trading: A Survey of Workflows, Systems, and Evaluation](<https://arxiv.org/abs/2608.31041>)
+
+**Catalog ID:** 2026-acm-icaif-hua-agentic-trading-survey
+
+**Authors:** Fengrui Hua, Hengyi Yang, Xinlei Hao, Haohan Zhang, Bokai Cao, Yiyan Qi, Jia Li, Jian Guo
+
+**Venue / year:** ACM ICAIF · 2026
+
+**Track / presentation:** Main · Oral
+
+**Status / verified:** Accepted · 2026-12-20
+
+**Topics:** Financial Agents · Evaluation
+
+**Assets / frequency:** Not specified
+
+**Identifiers:** arXiv 2608.31041
+
+**Focus:** Surveys how trading agents turn signals into positions and orders. It compares benchmarks by the decisions agents make, the information available at decision time and the treatment of execution costs and risk.
+
+**Why it matters:** A portfolio team can use this comparison to check whether a trading evaluation accounts for liquidity, slippage and market exposure before relying on a backtest to allocate capital.
+
+**Notes:** Main roster oral #841. The comparison in Table 2 and Section 4 of the author manuscript synthesizes earlier evaluations. It is not a new live trading trial. Archival DOI unconfirmed.
+
+**Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-841>) · [Paper](<https://arxiv.org/abs/2608.31041>)
 
 ---
 

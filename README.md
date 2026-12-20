@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-169](https://img.shields.io/badge/Papers-169-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--20](https://img.shields.io/badge/Last_verified-2026--12--20-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-170](https://img.shields.io/badge/Papers-170-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--20](https://img.shields.io/badge/Last_verified-2026--12--20-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 169 |
+| Curated papers | 170 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -54,7 +54,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | WSDM | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
 | SIGIR | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
 | AISTATS | 0 papers · Pending | [1 paper](papers/2025/aistats.md) · Pending | 0 papers · No eligible papers |
-| ACM ICAIF | [10 papers](papers/2026/acm-icaif.md) · Pending | 0 papers · Pending | [49 papers](papers/2024/acm-icaif.md) · Pending |
+| ACM ICAIF | [11 papers](papers/2026/acm-icaif.md) · Pending | 0 papers · Pending | [49 papers](papers/2024/acm-icaif.md) · Pending |
 
 ## Browse by Year and Venue
 
@@ -64,7 +64,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 - **2026** · [AAAI 2026](papers/2026/aaai.md) — 3 papers
 - **2026** · [IJCAI 2026](papers/2026/ijcai.md) — 5 papers
 - **2026** · [WWW 2026](papers/2026/www.md) — 7 papers
-- **2026** · [ACM ICAIF 2026](papers/2026/acm-icaif.md) — 10 papers
+- **2026** · [ACM ICAIF 2026](papers/2026/acm-icaif.md) — 11 papers
 - **2025** · [ICML 2025](papers/2025/icml.md) — 5 papers
 - **2025** · [NeurIPS 2025](papers/2025/neurips.md) — 4 papers
 - **2025** · [ICLR 2025](papers/2025/iclr.md) — 3 papers
@@ -215,11 +215,12 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 
 ### ACM ICAIF 2026
 
-#### Main Conference (10)
+#### Main Conference (11)
 
 | Paper | Track | Focus | Assets / Frequency | Why it matters |
 | --- | --- | --- | --- | --- |
 | [Adversarial Post-Training of Foundation Models for High-Frequency Trading](<https://arxiv.org/abs/2610.25604>)<br><sub>Alexandre Bismuth, Kang Li, Aramis Marti-Shahandeh, Valentin Mohl, Jakob Foerster, Anisoara Calinescu</sub> | Main<br><sub>Oral</sub> | Uses a critic to score sequences of simulated orders processed by a matching engine. Low-rank updates to the generator target errors that accumulate when it feeds its own orders back into the simulation. | — | Before comparing trading strategies in a simulator, check whether its order flow drifts over time. The authors report less drift on held-out sequences. This test does not establish realistic market impact or trading profits. |
+| [Agentic Quantitative Trading: A Survey of Workflows, Systems, and Evaluation](<https://arxiv.org/abs/2608.31041>)<br><sub>Fengrui Hua, Hengyi Yang, Xinlei Hao, Haohan Zhang, Bokai Cao, Yiyan Qi, Jia Li, Jian Guo</sub> | Main<br><sub>Oral</sub> | Surveys how trading agents turn signals into positions and orders. It compares benchmarks by the decisions agents make, the information available at decision time and the treatment of execution costs and risk. | — | A portfolio team can use this comparison to check whether a trading evaluation accounts for liquidity, slippage and market exposure before relying on a backtest to allocate capital. |
 | [FlowLOB: Efficient and Controllable Limit Order Book Generation with Flow Matching](<https://arxiv.org/abs/2608.13096>)<br><sub>Zhuohan Wang, Andreea Bacalum, Ollie Olby, Carmine Ventre, Namid Stillman</sub> | Main<br><sub>Oral</sub> | Uses conditional flow matching to synthesize limit-order-book paths, with scenario controls and transfer to held-out instruments. | — | Provides controllable synthetic market trajectories for testing market-microstructure models; the reported comparison concerns HKEX data rather than live trading profitability. |
 | [Internalizing Investment Mandates: A Neurosymbolic RL Approach to Portfolio Allocation](<https://arxiv.org/abs/2611.17329>)<br><sub>Zeynep Yıldız, Satchit Chatterji, Ercan Atam, Erman Acar</sub> | Main<br><sub>Poster</sub> | Trains a continuous portfolio policy with a differentiable Monte Carlo estimate of mandate compliance, using market-regime-dependent allocation rules rather than a separate deployment-time rule-correction layer. | — | Directly evaluates whether portfolio weights satisfy investment mandates. The reported compliance improvement is not a hard guarantee or evidence of a production-ready profitable strategy: the tested setting uses one ETF universe and omits transaction costs and slippage. |
 | [LOB-Impact Benchmark: Emergent Market Impact in Generative Limit Order Book Models](<https://arxiv.org/abs/2610.27100>)<br><sub>George Nigmatulin, Valentin Mohl, Sascha Frey, Kang Li, Aramis Marti-Shahandeh, Mihai Cucuringu, Anisoara Calinescu, Jakob Foerster, Stefan Zohren</sub> | Main<br><sub>Oral</sub> | Tests generative order-book models by injecting execution metaorders and comparing their impact and relaxation with a blind simulator control. | Equities | Checks whether trading-agent world models respond credibly to the agent’s own orders, rather than matching only historical distributions; tested models did not reproduce impact decay. |
