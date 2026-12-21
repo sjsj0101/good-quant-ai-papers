@@ -4477,3 +4477,27 @@
   status: accepted
   verified_on: '2026-12-20'
   notes: 'Main roster oral #841. The comparison in Table 2 and Section 4 of the author manuscript synthesizes earlier evaluations. It is not a new live trading trial. Archival DOI unconfirmed.'
+- id: 2026-acm-icaif-order-book-irreversibility
+  title: Neural Estimation of Irreversibility in Real and Simulated Limit Order Book Paths
+  authors:
+  - Hyeonjun Yeo
+  - Doohwi Cha
+  - Yoontae Hwang
+  venue: ACM ICAIF
+  year: 2026
+  track: main
+  presentation: oral
+  official_url: https://icaif2026.org/accepted-papers/#paper-1060
+  paper_url: https://arxiv.org/abs/2610.16151
+  arxiv_id: '2610.16151'
+  topics:
+  - market-simulation
+  - market-microstructure
+  - evaluation
+  summary: The authors compare networks that see the same order book events with and without their sequence. A calibrated simulator matches the aggregate asymmetry between forward and reversed paths but misses much of the contribution from event order.
+  why_it_matters: Before testing execution rules that react to a sequence of orders, check whether the simulator reproduces the timing structure those rules use. Matching an aggregate path statistic can hide a poor model of event ordering.
+  status: accepted
+  verified_on: '2026-12-21'
+  notes: 'Official ICAIF 2026 oral #1060. The author abstract describes three weeks of Nasdaq data and a comparison with a queue-reactive simulator. Results depend on the aggregation scale. The diagnostic does not establish execution gains.'
+  asset_classes:
+  - equities

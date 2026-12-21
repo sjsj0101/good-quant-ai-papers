@@ -246,14 +246,14 @@
 - venue: ACM ICAIF
   year: 2026
   status: pending
-  checked_on: '2026-12-20'
-  eligible_paper_count: 11
+  checked_on: '2026-12-21'
+  eligible_paper_count: 12
   tracks_checked:
   - main
   tracks_pending:
   - track: main
     state: partial
-    note: Eleven main papers verified in targeted batches. The other 204 records still need full screening.
+    note: Twelve main papers verified in targeted batches. The remaining 203 of 215 entries still need screening.
   - track: workshop
     state: source_mapped
     note: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.
@@ -270,8 +270,9 @@
   - https://icaif2026.org/accepted-papers/#paper-696
   - https://icaif2026.org/accepted-papers/#paper-1067
   - https://icaif2026.org/accepted-papers/#paper-841
-  notes: 'The official main roster lists 215 accepted papers. Oral #841 compares trading evaluation protocols and their
-    execution assumptions. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.'
+  - https://icaif2026.org/accepted-papers/#paper-1060
+  notes: 'Checked oral #1060 against the main roster and the author abstract. It tests whether an order book simulator
+    reproduces event ordering. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.'
 - venue: ICML
   year: 2025
   status: pending

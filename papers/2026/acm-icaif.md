@@ -4,23 +4,23 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-12-20
+**Checked on:** 2026-12-21
 
-**Cataloged eligible papers:** 11
+**Cataloged eligible papers:** 12
 
 **Tracks checked:** Main
 
-**Tracks pending:** Main (partially screened: Eleven main papers verified in targeted batches. The other 204 records still need full screening.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
+**Tracks pending:** Main (partially screened: Twelve main papers verified in targeted batches. The remaining 203 of 215 entries still need screening.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
 
-**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Source 10](<https://icaif2026.org/accepted-papers/#paper-696>) · [Source 11](<https://icaif2026.org/accepted-papers/#paper-1067>) · [Source 12](<https://icaif2026.org/accepted-papers/#paper-841>)
+**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Source 10](<https://icaif2026.org/accepted-papers/#paper-696>) · [Source 11](<https://icaif2026.org/accepted-papers/#paper-1067>) · [Source 12](<https://icaif2026.org/accepted-papers/#paper-841>) · [Source 13](<https://icaif2026.org/accepted-papers/#paper-1060>)
 
-**Coverage notes:** The official main roster lists 215 accepted papers. Oral #841 compares trading evaluation protocols and their execution assumptions. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.
+**Coverage notes:** Checked oral #1060 against the main roster and the author abstract. It tests whether an order book simulator reproduces event ordering. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.
 
-11 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
+12 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
 [← Back to the main index](../../README.md)
 
-## Main Conference (11)
+## Main Conference (12)
 
 ### [Adversarial Post-Training of Foundation Models for High-Frequency Trading](<https://arxiv.org/abs/2610.25604>)
 
@@ -187,6 +187,34 @@
 **Notes:** Roster #985 lists only Dennis Thumm. The ACM DOI record and the author PDF (arXiv v2) both credit Dennis Thumm and Ying Chen. The training market omits order queues and cancellations.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-985>) · [Paper](<https://arxiv.org/abs/2610.12537>) · [Code](<https://github.com/thummd/causal-market-simulator>)
+
+---
+
+### [Neural Estimation of Irreversibility in Real and Simulated Limit Order Book Paths](<https://arxiv.org/abs/2610.16151>)
+
+**Catalog ID:** 2026-acm-icaif-order-book-irreversibility
+
+**Authors:** Hyeonjun Yeo, Doohwi Cha, Yoontae Hwang
+
+**Venue / year:** ACM ICAIF · 2026
+
+**Track / presentation:** Main · Oral
+
+**Status / verified:** Accepted · 2026-12-21
+
+**Topics:** Market Simulation · Market Microstructure · Evaluation
+
+**Assets / frequency:** Equities
+
+**Identifiers:** arXiv 2610.16151
+
+**Focus:** The authors compare networks that see the same order book events with and without their sequence. A calibrated simulator matches the aggregate asymmetry between forward and reversed paths but misses much of the contribution from event order.
+
+**Why it matters:** Before testing execution rules that react to a sequence of orders, check whether the simulator reproduces the timing structure those rules use. Matching an aggregate path statistic can hide a poor model of event ordering.
+
+**Notes:** Official ICAIF 2026 oral #1060. The author abstract describes three weeks of Nasdaq data and a comparison with a queue-reactive simulator. Results depend on the aggregation scale. The diagnostic does not establish execution gains.
+
+**Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1060>) · [Paper](<https://arxiv.org/abs/2610.16151>)
 
 ---
 

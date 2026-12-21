@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-170](https://img.shields.io/badge/Papers-170-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--20](https://img.shields.io/badge/Last_verified-2026--12--20-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-171](https://img.shields.io/badge/Papers-171-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--21](https://img.shields.io/badge/Last_verified-2026--12--21-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 170 |
+| Curated papers | 171 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -54,7 +54,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | WSDM | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
 | SIGIR | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
 | AISTATS | 0 papers · Pending | [1 paper](papers/2025/aistats.md) · Pending | 0 papers · No eligible papers |
-| ACM ICAIF | [11 papers](papers/2026/acm-icaif.md) · Pending | 0 papers · Pending | [49 papers](papers/2024/acm-icaif.md) · Pending |
+| ACM ICAIF | [12 papers](papers/2026/acm-icaif.md) · Pending | 0 papers · Pending | [49 papers](papers/2024/acm-icaif.md) · Pending |
 
 ## Browse by Year and Venue
 
@@ -64,7 +64,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 - **2026** · [AAAI 2026](papers/2026/aaai.md) — 3 papers
 - **2026** · [IJCAI 2026](papers/2026/ijcai.md) — 5 papers
 - **2026** · [WWW 2026](papers/2026/www.md) — 7 papers
-- **2026** · [ACM ICAIF 2026](papers/2026/acm-icaif.md) — 11 papers
+- **2026** · [ACM ICAIF 2026](papers/2026/acm-icaif.md) — 12 papers
 - **2025** · [ICML 2025](papers/2025/icml.md) — 5 papers
 - **2025** · [NeurIPS 2025](papers/2025/neurips.md) — 4 papers
 - **2025** · [ICLR 2025](papers/2025/iclr.md) — 3 papers
@@ -215,7 +215,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 
 ### ACM ICAIF 2026
 
-#### Main Conference (11)
+#### Main Conference (12)
 
 | Paper | Track | Focus | Assets / Frequency | Why it matters |
 | --- | --- | --- | --- | --- |
@@ -225,6 +225,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 | [Internalizing Investment Mandates: A Neurosymbolic RL Approach to Portfolio Allocation](<https://arxiv.org/abs/2611.17329>)<br><sub>Zeynep Yıldız, Satchit Chatterji, Ercan Atam, Erman Acar</sub> | Main<br><sub>Poster</sub> | Trains a continuous portfolio policy with a differentiable Monte Carlo estimate of mandate compliance, using market-regime-dependent allocation rules rather than a separate deployment-time rule-correction layer. | — | Directly evaluates whether portfolio weights satisfy investment mandates. The reported compliance improvement is not a hard guarantee or evidence of a production-ready profitable strategy: the tested setting uses one ETF universe and omits transaction costs and slippage. |
 | [LOB-Impact Benchmark: Emergent Market Impact in Generative Limit Order Book Models](<https://arxiv.org/abs/2610.27100>)<br><sub>George Nigmatulin, Valentin Mohl, Sascha Frey, Kang Li, Aramis Marti-Shahandeh, Mihai Cucuringu, Anisoara Calinescu, Jakob Foerster, Stefan Zohren</sub> | Main<br><sub>Oral</sub> | Tests generative order-book models by injecting execution metaorders and comparing their impact and relaxation with a blind simulator control. | Equities | Checks whether trading-agent world models respond credibly to the agent’s own orders, rather than matching only historical distributions; tested models did not reproduce impact decay. |
 | [Market Impact Estimation via Causal Foundation Models](<https://arxiv.org/abs/2610.12537>)<br><sub>Dennis Thumm, Ying Chen</sub> | Main<br><sub>Poster</sub> | Trains a model on simulated markets with hidden information flows to compare price paths with and without a large order. Tests its response in a limit order book simulator and on equity and crypto flow bursts. | Equities, Crypto | An execution desk needs to separate the price move caused by a trade from news that prompted the trade. The simulated counterfactual provides a check on impact estimates. Real flow bursts alone cannot establish that effect. |
+| [Neural Estimation of Irreversibility in Real and Simulated Limit Order Book Paths](<https://arxiv.org/abs/2610.16151>)<br><sub>Hyeonjun Yeo, Doohwi Cha, Yoontae Hwang</sub> | Main<br><sub>Oral</sub> | The authors compare networks that see the same order book events with and without their sequence. A calibrated simulator matches the aggregate asymmetry between forward and reversed paths but misses much of the contribution from event order. | Equities | Before testing execution rules that react to a sequence of orders, check whether the simulator reproduces the timing structure those rules use. Matching an aggregate path statistic can hide a poor model of event ordering. |
 | [One Basket, Many Experts: Decorrelated Re-ranking for Financial Asset Recommendation](<https://arxiv.org/abs/2611.05952>)<br><sub>Ryuki Unno, Keigo Sakurai, Koshi Watanabe, Keisuke Maeda, Takahiro Ogawa, Miki Haseyama</sub> | Main<br><sub>Poster</sub> | Re-ranks an expert-following asset list by retaining leading recommendations and replacing selected positions with less-correlated alternatives. | — | Makes the recommendation-relevance versus portfolio-performance trade-off explicit; the authors attribute gains in their dataset to return differences rather than a general reduction in basket volatility. |
 | [Probabilistic Limit Order Book Forecasting with Conditional Diffusion Models](<https://arxiv.org/abs/2610.25495>)<br><sub>Junyu Chen, Franklin Liu, Moshu Xu, Lijian Yang</sub> | Main<br><sub>Oral</sub> | LOBGrad encodes recent order book snapshots in a recurrent state and generates alternative paths for future queues. The authors evaluate depth forecasts on BTC/USDT, GOOGL and META. | Crypto, Equities | A seller can compare an immediate trade with several limit prices by estimating the average cost of each action across simulated paths. The BTC example uses a simplified fill rule that may miss real queue priority. |
 | [Reinforcement Learning with Hawkes-Structured Networks for Market Making](<https://arxiv.org/abs/2610.16524>)<br><sub>Fernando Acero, Philipp Plank, Yufei Zhang</sub> | Main<br><sub>Oral</sub> | Learns how much weight to give recent orders at different time scales while training a market maker to set quotes. The authors compare the resulting policies under several patterns of clustered order arrivals. | — | A burst of orders can change the risk of quoting at the current spread. The policy uses the timing of earlier trades to adjust quotes in single- and multi-asset settings. |
