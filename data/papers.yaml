@@ -4036,10 +4036,11 @@
     instruments.
   why_it_matters: Provides controllable synthetic market trajectories for testing market-microstructure models; the reported
     comparison concerns HKEX data rather than live trading profitability.
-  status: accepted
-  verified_on: '2026-11-10'
-  notes: Official main-conference oral roster confirms title and five authors. Content checked against arXiv abstract; code
-    URL not confirmed. This targeted check does not complete ICAIF 2026 coverage.
+  doi: 10.1145/3858063.3858825
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main oral #772. ACM proceedings metadata via Crossref, pp. 1276-1284, published online 13 November
+    2026. The author abstract covers controllable generation. No code link verified.'
 - id: 2026-acm-icaif-unno-one-basket-many-experts
   title: 'One Basket, Many Experts: Decorrelated Re-ranking for Financial Asset Recommendation'
   authors:
@@ -4064,10 +4065,11 @@
     less-correlated alternatives.
   why_it_matters: Makes the recommendation-relevance versus portfolio-performance trade-off explicit; the authors attribute
     gains in their dataset to return differences rather than a general reduction in basket volatility.
-  status: accepted
-  verified_on: '2026-11-10'
-  notes: Official main-conference poster roster confirms title and six authors. Content checked against arXiv abstract; code
-    URL not confirmed. Performance is protocol- and market-phase-dependent; not independently reproduced.
+  doi: 10.1145/3858063.3858783
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main poster #633. ACM proceedings metadata via Crossref, pp. 1427-1435, published online 13 November
+    2026. Results in the author abstract depend on the evaluation protocol and market phase. No code link verified.'
 - id: 2026-acm-icaif-chionas-saife-gym
   title: 'SAiFE-gym: Model-based Environments for Automated Market Making with Concentrated Liquidity'
   authors:
@@ -4095,11 +4097,11 @@
     markets with concentrated liquidity.
   why_it_matters: Makes liquidity ranges, market frictions and uncertain market parameters explicit when evaluating
     reinforcement-learning market makers; simulation results do not establish live trading profitability.
-  status: accepted
-  verified_on: '2026-11-11'
-  notes: Official ICAIF main-conference roster lists paper 797 in the poster group, not oral. Five authors and author
-    order verified; arXiv abstract and introduction read. The paper directly links the public SAiFE_gym code repository;
-    code was not executed.
+  doi: 10.1145/3858063.3858833
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main poster #797. ACM proceedings metadata via Crossref, pp. 604-612, published online 13 November
+    2026. The author abstract and introduction describe the environment. The paper links SAiFE_gym. Code was not run.'
 - id: 2026-acm-icaif-nigmatulin-lob-impact
   title: 'LOB-Impact Benchmark: Emergent Market Impact in Generative Limit Order Book Models'
   authors:
@@ -4132,12 +4134,11 @@
     with a blind simulator control.
   why_it_matters: Checks whether trading-agent world models respond credibly to the agent’s own orders, rather than
     matching only historical distributions; tested models did not reproduce impact decay.
-  status: accepted
-  verified_on: '2026-11-12'
-  notes: Official main roster lists paper 1095 as oral and confirms all nine authors. Content and DOI checked in
-    the author arXiv version, not independently in ACM proceedings. The paper links a code URL that redirects to
-    the canonical lob_impact repository; opened, not executed. Reported findings concern tested models and stocks,
-    not universal market-impact laws.
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main oral #1095. ACM proceedings metadata via Crossref, pp. 1375-1383, published online 13 November
+    2026. The author manuscript links the lob_impact repository. Findings apply to the tested models and stocks. Code
+    was not run.'
 
 - id: 2026-acm-icaif-yildiz-investment-mandates
   title: 'Internalizing Investment Mandates: A Neurosymbolic RL Approach to Portfolio Allocation'
@@ -4164,20 +4165,18 @@
   why_it_matters: 'Directly evaluates whether portfolio weights satisfy investment mandates. The reported compliance improvement
     is not a hard guarantee or evidence of a production-ready profitable strategy: the tested setting uses one ETF universe
     and omits transaction costs and slippage.'
-  status: accepted
-  verified_on: '2026-11-14'
-  notes: Official ICAIF main-conference poster roster confirms title and four authors. Content checked against the author
-    arXiv abstract and selected method/limitations sections; DOI transcribed from the author manuscript, not independently
-    used to claim ACM proceedings publication. Compliance concerns deterministic mean actions; stochastic actions can violate
-    more rules. Code URL not confirmed; no independent reproduction. One targeted addition does not complete the 212-paper
-    roster screen.
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main poster #1068. ACM proceedings metadata via Crossref, pp. 1495-1503, published online 13 November
+    2026. The author manuscript evaluates compliance for deterministic mean actions. Stochastic actions can violate
+    more rules. No code link verified.'
 
 - id: 2026-acm-icaif-primavera-signature-market-making
   title: Signature Methods for Optimal Market Making
   authors:
-  - Francesca Primavera
-  - Thibaut Mastrolia
   - Alberto Gennaro
+  - Thibaut Mastrolia
+  - Francesca Primavera
   venue: ACM ICAIF
   year: 2026
   track: main
@@ -4193,13 +4192,12 @@
     Sig-REINFORCE algorithm.
   why_it_matters: Directly studies quote selection and inventory-risk trade-offs for a market maker; the reported evaluation
     uses simulated Poisson and self-exciting Hawkes order arrivals against PPO, not live trading profitability.
-  status: accepted
-  verified_on: '2026-11-15'
-  notes: Official ICAIF main-conference oral roster confirms title and three authors. Author order follows that roster (Primavera,
-    Mastrolia, Gennaro); the arXiv v2 metadata lists Gennaro, Mastrolia, Primavera. Same title and author set identify the
-    version relation; not counted twice. Content checked at abstract level only. Code URL and formal ACM publication status
-    not independently confirmed; no reproduction. Current official roster has 214 main papers, up from 212 in the previous
-    checkpoint; this one-paper check does not complete its screening.
+  doi: 10.1145/3858063.3858709
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main oral #329. ACM proceedings metadata via Crossref, pp. 1214-1222, published online 13 November
+    2026. The proceedings and arXiv v2 list Gennaro first. The conference roster lists Primavera first. This entry follows
+    the proceedings. Only the abstract was reviewed for content.'
 
 - id: 2026-icml-ma-decoupledmarket
   title: Evolving Quantitative Reasoning through Self-Play in Digital Twin Markets
@@ -4422,9 +4420,11 @@
   - execution
   summary: Learns how much weight to give recent orders at different time scales while training a market maker to set quotes. The authors compare the resulting policies under several patterns of clustered order arrivals.
   why_it_matters: A burst of orders can change the risk of quoting at the current spread. The policy uses the timing of earlier trades to adjust quotes in single- and multi-asset settings.
-  status: accepted
-  verified_on: '2026-12-20'
-  notes: 'Oral #696 on the main roster. Evidence from the author abstract and introduction covers modeled order flows. Live execution and the archival DOI were not verified.'
+  doi: 10.1145/3858063.3858806
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main oral #696. ACM proceedings metadata via Crossref, pp. 1250-1258, published online 13 November
+    2026. The author abstract and introduction describe modeled order flows. Live execution was not verified.'
 - id: 2026-acm-icaif-chen-lobgrad
   title: Probabilistic Limit Order Book Forecasting with Conditional Diffusion Models
   authors:
@@ -4445,9 +4445,11 @@
   - execution
   summary: LOBGrad encodes recent order book snapshots in a recurrent state and generates alternative paths for future queues. The authors evaluate depth forecasts on BTC/USDT, GOOGL and META.
   why_it_matters: A seller can compare an immediate trade with several limit prices by estimating the average cost of each action across simulated paths. The BTC example uses a simplified fill rule that may miss real queue priority.
-  status: accepted
-  verified_on: '2026-12-20'
-  notes: 'Oral #1067 on the main roster. The execution example is in section 5.3 of arXiv v1. No independent verification of live fills or the archival DOI.'
+  doi: 10.1145/3858063.3858903
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main oral #1067. ACM proceedings metadata via Crossref, pp. 1357-1365, published online 13 November
+    2026. Section 5.3 of arXiv v1 provides an execution example. Live fills were not verified.'
   asset_classes:
   - crypto
   - equities
@@ -4474,9 +4476,11 @@
   - evaluation
   summary: Surveys how trading agents turn signals into positions and orders. It compares benchmarks by the decisions agents make, the information available at decision time and the treatment of execution costs and risk.
   why_it_matters: A portfolio team can use this comparison to check whether a trading evaluation accounts for liquidity, slippage and market exposure before relying on a backtest to allocate capital.
-  status: accepted
-  verified_on: '2026-12-20'
-  notes: 'Main roster oral #841. The comparison in Table 2 and Section 4 of the author manuscript synthesizes earlier evaluations. It is not a new live trading trial. Archival DOI unconfirmed.'
+  doi: 10.1145/3858063.3858844
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main oral #841. ACM proceedings metadata via Crossref, pp. 93-101, published online 13 November
+    2026. Table 2 and Section 4 of the manuscript summarize prior evaluations. The survey reports no new live trial.'
 - id: 2026-acm-icaif-order-book-irreversibility
   title: Neural Estimation of Irreversibility in Real and Simulated Limit Order Book Paths
   authors:
@@ -4496,8 +4500,11 @@
   - evaluation
   summary: The authors compare networks that see the same order book events with and without their sequence. A calibrated simulator matches the aggregate asymmetry between forward and reversed paths but misses much of the contribution from event order.
   why_it_matters: Before testing execution rules that react to a sequence of orders, check whether the simulator reproduces the timing structure those rules use. Matching an aggregate path statistic can hide a poor model of event ordering.
-  status: accepted
-  verified_on: '2026-12-21'
-  notes: 'Official ICAIF 2026 oral #1060. The author abstract describes three weeks of Nasdaq data and a comparison with a queue-reactive simulator. Results depend on the aggregation scale. The diagnostic does not establish execution gains.'
+  doi: 10.1145/3858063.3858900
+  status: published
+  verified_on: '2026-12-23'
+  notes: 'ICAIF 2026 main oral #1060. ACM proceedings metadata via Crossref, pp. 1348-1356, published online 13 November
+    2026. The author abstract compares Nasdaq paths with a queue-reactive simulator. The result depends on aggregation
+    scale and does not establish execution gains.'
   asset_classes:
   - equities

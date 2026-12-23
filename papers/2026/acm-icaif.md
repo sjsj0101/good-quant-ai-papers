@@ -4,7 +4,7 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-12-21
+**Checked on:** 2026-12-23
 
 **Cataloged eligible papers:** 12
 
@@ -12,9 +12,9 @@
 
 **Tracks pending:** Main (partially screened: Twelve main papers verified in targeted batches. The remaining 203 of 215 entries still need screening.) · Workshop (source mapped: Official workshop-paper entry point is linked from the main roster; individual workshop records remain unscreened.)
 
-**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Source 10](<https://icaif2026.org/accepted-papers/#paper-696>) · [Source 11](<https://icaif2026.org/accepted-papers/#paper-1067>) · [Source 12](<https://icaif2026.org/accepted-papers/#paper-841>) · [Source 13](<https://icaif2026.org/accepted-papers/#paper-1060>)
+**Official audit sources:** [Source 1](<https://icaif2026.org/accepted-papers/>) · [Source 2](<https://icaif2026.org/accepted-papers/#paper-772>) · [Source 3](<https://icaif2026.org/accepted-papers/#paper-633>) · [Source 4](<https://icaif2026.org/accepted-papers/#paper-797>) · [Source 5](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Source 6](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Source 7](<https://icaif2026.org/accepted-papers/#paper-329>) · [Source 8](<https://icaif2026.org/accepted-papers/#paper-985>) · [Source 9](<https://icaif2026.org/accepted-papers/#paper-1092>) · [Source 10](<https://icaif2026.org/accepted-papers/#paper-696>) · [Source 11](<https://icaif2026.org/accepted-papers/#paper-1067>) · [Source 12](<https://icaif2026.org/accepted-papers/#paper-841>) · [Source 13](<https://icaif2026.org/accepted-papers/#paper-1060>) · [Source 14](<https://doi.org/10.1145/3858063.3858825>) · [Source 15](<https://doi.org/10.1145/3858063.3858783>) · [Source 16](<https://doi.org/10.1145/3858063.3858833>) · [Source 17](<https://doi.org/10.1145/3858063.3858909>) · [Source 18](<https://doi.org/10.1145/3858063.3858904>) · [Source 19](<https://doi.org/10.1145/3858063.3858709>) · [Source 20](<https://doi.org/10.1145/3858063.3858806>) · [Source 21](<https://doi.org/10.1145/3858063.3858903>) · [Source 22](<https://doi.org/10.1145/3858063.3858844>) · [Source 23](<https://doi.org/10.1145/3858063.3858900>)
 
-**Coverage notes:** Checked oral #1060 against the main roster and the author abstract. It tests whether an order book simulator reproduces event ordering. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.
+**Coverage notes:** The current 12 selections match ACM proceedings metadata by title and author set. Ten previously accepted records now have publication details. The remaining main papers and workshops still need content screening.
 
 12 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
@@ -60,19 +60,19 @@
 
 **Track / presentation:** Main · Oral
 
-**Status / verified:** Accepted · 2026-12-20
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Financial Agents · Evaluation
 
 **Assets / frequency:** Not specified
 
-**Identifiers:** arXiv 2608.31041
+**Identifiers:** arXiv 2608.31041 · DOI 10.1145/3858063.3858844
 
 **Focus:** Surveys how trading agents turn signals into positions and orders. It compares benchmarks by the decisions agents make, the information available at decision time and the treatment of execution costs and risk.
 
 **Why it matters:** A portfolio team can use this comparison to check whether a trading evaluation accounts for liquidity, slippage and market exposure before relying on a backtest to allocate capital.
 
-**Notes:** Main roster oral #841. The comparison in Table 2 and Section 4 of the author manuscript synthesizes earlier evaluations. It is not a new live trading trial. Archival DOI unconfirmed.
+**Notes:** ICAIF 2026 main oral #841. ACM proceedings metadata via Crossref, pp. 93-101, published online 13 November 2026. Table 2 and Section 4 of the manuscript summarize prior evaluations. The survey reports no new live trial.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-841>) · [Paper](<https://arxiv.org/abs/2608.31041>)
 
@@ -88,19 +88,19 @@
 
 **Track / presentation:** Main · Oral
 
-**Status / verified:** Accepted · 2026-11-10
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Market Simulation · Synthetic Data · Market Microstructure
 
 **Assets / frequency:** Not specified
 
-**Identifiers:** arXiv 2608.13096
+**Identifiers:** arXiv 2608.13096 · DOI 10.1145/3858063.3858825
 
 **Focus:** Uses conditional flow matching to synthesize limit-order-book paths, with scenario controls and transfer to held-out instruments.
 
 **Why it matters:** Provides controllable synthetic market trajectories for testing market-microstructure models; the reported comparison concerns HKEX data rather than live trading profitability.
 
-**Notes:** Official main-conference oral roster confirms title and five authors. Content checked against arXiv abstract; code URL not confirmed. This targeted check does not complete ICAIF 2026 coverage.
+**Notes:** ICAIF 2026 main oral #772. ACM proceedings metadata via Crossref, pp. 1276-1284, published online 13 November 2026. The author abstract covers controllable generation. No code link verified.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-772>) · [Paper](<https://arxiv.org/abs/2608.13096>)
 
@@ -116,7 +116,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-11-14
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Asset Allocation · Portfolio Optimization · Risk Management · Market Regimes
 
@@ -128,7 +128,7 @@
 
 **Why it matters:** Directly evaluates whether portfolio weights satisfy investment mandates. The reported compliance improvement is not a hard guarantee or evidence of a production-ready profitable strategy: the tested setting uses one ETF universe and omits transaction costs and slippage.
 
-**Notes:** Official ICAIF main-conference poster roster confirms title and four authors. Content checked against the author arXiv abstract and selected method/limitations sections; DOI transcribed from the author manuscript, not independently used to claim ACM proceedings publication. Compliance concerns deterministic mean actions; stochastic actions can violate more rules. Code URL not confirmed; no independent reproduction. One targeted addition does not complete the 212-paper roster screen.
+**Notes:** ICAIF 2026 main poster #1068. ACM proceedings metadata via Crossref, pp. 1495-1503, published online 13 November 2026. The author manuscript evaluates compliance for deterministic mean actions. Stochastic actions can violate more rules. No code link verified.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1068>) · [Paper](<https://arxiv.org/abs/2611.17329>)
 
@@ -144,7 +144,7 @@
 
 **Track / presentation:** Main · Oral
 
-**Status / verified:** Accepted · 2026-11-12
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Market Simulation · Market Microstructure · Execution · Evaluation
 
@@ -156,7 +156,7 @@
 
 **Why it matters:** Checks whether trading-agent world models respond credibly to the agent’s own orders, rather than matching only historical distributions; tested models did not reproduce impact decay.
 
-**Notes:** Official main roster lists paper 1095 as oral and confirms all nine authors. Content and DOI checked in the author arXiv version, not independently in ACM proceedings. The paper links a code URL that redirects to the canonical lob\_impact repository; opened, not executed. Reported findings concern tested models and stocks, not universal market-impact laws.
+**Notes:** ICAIF 2026 main oral #1095. ACM proceedings metadata via Crossref, pp. 1375-1383, published online 13 November 2026. The author manuscript links the lob\_impact repository. Findings apply to the tested models and stocks. Code was not run.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1095>) · [Paper](<https://arxiv.org/abs/2610.27100>) · [Code](<https://github.com/george-nigmatulin/lob_impact>)
 
@@ -200,19 +200,19 @@
 
 **Track / presentation:** Main · Oral
 
-**Status / verified:** Accepted · 2026-12-21
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Market Simulation · Market Microstructure · Evaluation
 
 **Assets / frequency:** Equities
 
-**Identifiers:** arXiv 2610.16151
+**Identifiers:** arXiv 2610.16151 · DOI 10.1145/3858063.3858900
 
 **Focus:** The authors compare networks that see the same order book events with and without their sequence. A calibrated simulator matches the aggregate asymmetry between forward and reversed paths but misses much of the contribution from event order.
 
 **Why it matters:** Before testing execution rules that react to a sequence of orders, check whether the simulator reproduces the timing structure those rules use. Matching an aggregate path statistic can hide a poor model of event ordering.
 
-**Notes:** Official ICAIF 2026 oral #1060. The author abstract describes three weeks of Nasdaq data and a comparison with a queue-reactive simulator. Results depend on the aggregation scale. The diagnostic does not establish execution gains.
+**Notes:** ICAIF 2026 main oral #1060. ACM proceedings metadata via Crossref, pp. 1348-1356, published online 13 November 2026. The author abstract compares Nasdaq paths with a queue-reactive simulator. The result depends on aggregation scale and does not establish execution gains.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1060>) · [Paper](<https://arxiv.org/abs/2610.16151>)
 
@@ -228,19 +228,19 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-11-10
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Asset Allocation · Portfolio Optimization · Evaluation
 
 **Assets / frequency:** Not specified
 
-**Identifiers:** arXiv 2611.05952
+**Identifiers:** arXiv 2611.05952 · DOI 10.1145/3858063.3858783
 
 **Focus:** Re-ranks an expert-following asset list by retaining leading recommendations and replacing selected positions with less-correlated alternatives.
 
 **Why it matters:** Makes the recommendation-relevance versus portfolio-performance trade-off explicit; the authors attribute gains in their dataset to return differences rather than a general reduction in basket volatility.
 
-**Notes:** Official main-conference poster roster confirms title and six authors. Content checked against arXiv abstract; code URL not confirmed. Performance is protocol- and market-phase-dependent; not independently reproduced.
+**Notes:** ICAIF 2026 main poster #633. ACM proceedings metadata via Crossref, pp. 1427-1435, published online 13 November 2026. Results in the author abstract depend on the evaluation protocol and market phase. No code link verified.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-633>) · [Paper](<https://arxiv.org/abs/2611.05952>)
 
@@ -256,19 +256,19 @@
 
 **Track / presentation:** Main · Oral
 
-**Status / verified:** Accepted · 2026-12-20
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Market Microstructure · Market Simulation · Execution
 
 **Assets / frequency:** Crypto, Equities
 
-**Identifiers:** arXiv 2610.25495
+**Identifiers:** arXiv 2610.25495 · DOI 10.1145/3858063.3858903
 
 **Focus:** LOBGrad encodes recent order book snapshots in a recurrent state and generates alternative paths for future queues. The authors evaluate depth forecasts on BTC/USDT, GOOGL and META.
 
 **Why it matters:** A seller can compare an immediate trade with several limit prices by estimating the average cost of each action across simulated paths. The BTC example uses a simplified fill rule that may miss real queue priority.
 
-**Notes:** Oral #1067 on the main roster. The execution example is in section 5.3 of arXiv v1. No independent verification of live fills or the archival DOI.
+**Notes:** ICAIF 2026 main oral #1067. ACM proceedings metadata via Crossref, pp. 1357-1365, published online 13 November 2026. Section 5.3 of arXiv v1 provides an execution example. Live fills were not verified.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-1067>) · [Paper](<https://arxiv.org/abs/2610.25495>)
 
@@ -284,19 +284,19 @@
 
 **Track / presentation:** Main · Oral
 
-**Status / verified:** Accepted · 2026-12-20
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Market Microstructure · Execution
 
 **Assets / frequency:** Not specified
 
-**Identifiers:** arXiv 2610.16524
+**Identifiers:** arXiv 2610.16524 · DOI 10.1145/3858063.3858806
 
 **Focus:** Learns how much weight to give recent orders at different time scales while training a market maker to set quotes. The authors compare the resulting policies under several patterns of clustered order arrivals.
 
 **Why it matters:** A burst of orders can change the risk of quoting at the current spread. The policy uses the timing of earlier trades to adjust quotes in single- and multi-asset settings.
 
-**Notes:** Oral #696 on the main roster. Evidence from the author abstract and introduction covers modeled order flows. Live execution and the archival DOI were not verified.
+**Notes:** ICAIF 2026 main oral #696. ACM proceedings metadata via Crossref, pp. 1250-1258, published online 13 November 2026. The author abstract and introduction describe modeled order flows. Live execution was not verified.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-696>) · [Paper](<https://arxiv.org/abs/2610.16524>)
 
@@ -312,19 +312,19 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-11-11
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Market Simulation · Market Microstructure · Asset Allocation · Evaluation
 
 **Assets / frequency:** Crypto
 
-**Identifiers:** arXiv 2609.17788
+**Identifiers:** arXiv 2609.17788 · DOI 10.1145/3858063.3858833
 
 **Focus:** Provides modular, vectorized environments for learning liquidity-allocation policies in constant-product markets with concentrated liquidity.
 
 **Why it matters:** Makes liquidity ranges, market frictions and uncertain market parameters explicit when evaluating reinforcement-learning market makers; simulation results do not establish live trading profitability.
 
-**Notes:** Official ICAIF main-conference roster lists paper 797 in the poster group, not oral. Five authors and author order verified; arXiv abstract and introduction read. The paper directly links the public SAiFE\_gym code repository; code was not executed.
+**Notes:** ICAIF 2026 main poster #797. ACM proceedings metadata via Crossref, pp. 604-612, published online 13 November 2026. The author abstract and introduction describe the environment. The paper links SAiFE\_gym. Code was not run.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-797>) · [Paper](<https://arxiv.org/abs/2609.17788>) · [Code](<https://github.com/giorgoschionas/SAiFE_gym>)
 
@@ -334,25 +334,25 @@
 
 **Catalog ID:** 2026-acm-icaif-primavera-signature-market-making
 
-**Authors:** Francesca Primavera, Thibaut Mastrolia, Alberto Gennaro
+**Authors:** Alberto Gennaro, Thibaut Mastrolia, Francesca Primavera
 
 **Venue / year:** ACM ICAIF · 2026
 
 **Track / presentation:** Main · Oral
 
-**Status / verified:** Accepted · 2026-11-15
+**Status / verified:** Published · 2026-12-23
 
 **Topics:** Market Microstructure · Execution · Risk Management
 
 **Assets / frequency:** Not specified
 
-**Identifiers:** arXiv 2606.19772
+**Identifiers:** arXiv 2606.19772 · DOI 10.1145/3858063.3858709
 
 **Focus:** Uses path signatures to express a mean-variance market-making objective and learns bid and ask quotes with the Sig-REINFORCE algorithm.
 
 **Why it matters:** Directly studies quote selection and inventory-risk trade-offs for a market maker; the reported evaluation uses simulated Poisson and self-exciting Hawkes order arrivals against PPO, not live trading profitability.
 
-**Notes:** Official ICAIF main-conference oral roster confirms title and three authors. Author order follows that roster (Primavera, Mastrolia, Gennaro); the arXiv v2 metadata lists Gennaro, Mastrolia, Primavera. Same title and author set identify the version relation; not counted twice. Content checked at abstract level only. Code URL and formal ACM publication status not independently confirmed; no reproduction. Current official roster has 214 main papers, up from 212 in the previous checkpoint; this one-paper check does not complete its screening.
+**Notes:** ICAIF 2026 main oral #329. ACM proceedings metadata via Crossref, pp. 1214-1222, published online 13 November 2026. The proceedings and arXiv v2 list Gennaro first. The conference roster lists Primavera first. This entry follows the proceedings. Only the abstract was reviewed for content.
 
 **Links:** [Official venue record](<https://icaif2026.org/accepted-papers/#paper-329>) · [Paper](<https://arxiv.org/abs/2606.19772>)
 

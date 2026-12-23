@@ -246,7 +246,7 @@
 - venue: ACM ICAIF
   year: 2026
   status: pending
-  checked_on: '2026-12-21'
+  checked_on: '2026-12-23'
   eligible_paper_count: 12
   tracks_checked:
   - main
@@ -271,8 +271,18 @@
   - https://icaif2026.org/accepted-papers/#paper-1067
   - https://icaif2026.org/accepted-papers/#paper-841
   - https://icaif2026.org/accepted-papers/#paper-1060
-  notes: 'Checked oral #1060 against the main roster and the author abstract. It tests whether an order book simulator
-    reproduces event ordering. BookDiT and Min-Max Schrödinger Bridge still need content checks. Workshops remain unscreened.'
+  - https://doi.org/10.1145/3858063.3858825
+  - https://doi.org/10.1145/3858063.3858783
+  - https://doi.org/10.1145/3858063.3858833
+  - https://doi.org/10.1145/3858063.3858909
+  - https://doi.org/10.1145/3858063.3858904
+  - https://doi.org/10.1145/3858063.3858709
+  - https://doi.org/10.1145/3858063.3858806
+  - https://doi.org/10.1145/3858063.3858903
+  - https://doi.org/10.1145/3858063.3858844
+  - https://doi.org/10.1145/3858063.3858900
+  notes: The current 12 selections match ACM proceedings metadata by title and author set. Ten previously accepted records
+    now have publication details. The remaining main papers and workshops still need content screening.
 - venue: ICML
   year: 2025
   status: pending
