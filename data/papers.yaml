@@ -4508,3 +4508,27 @@
     scale and does not establish execution gains.'
   asset_classes:
   - equities
+- id: 2026-aaai-shi-alpha-jungle
+  title: 'Navigating the Alpha Jungle: An LLM-Powered MCTS Framework for Formulaic Alpha Factor Mining'
+  authors:
+  - Yu Shi
+  - Yitong Duan
+  - Jian Li
+  venue: AAAI
+  year: 2026
+  track: main
+  presentation: oral
+  official_url: https://ojs.aaai.org/index.php/AAAI/article/view/37069
+  paper_url: https://ojs.aaai.org/index.php/AAAI/article/download/37069/41031
+  arxiv_id: '2505.11122'
+  doi: 10.1609/aaai.v40i2.37069
+  topics:
+  - alpha-modeling
+  - financial-forecasting
+  asset_classes:
+  - equities
+  summary: A language model proposes stock signal formulas while Monte Carlo tree search uses backtest feedback to decide which expressions to refine. The search discourages repeated formula fragments to diversify the signals considered for a strategy.
+  why_it_matters: The method changes which signals enter an equity strategy. The authors report stronger prediction and trading performance in historical tests. Repeated selection on backtests makes evaluation on untouched periods important.
+  status: published
+  verified_on: '2026-12-24'
+  notes: AAAI-26 main-track oral list, paper 10840, p. 25. Proceedings 40(2), pp. 997–1005. The published paper links arXiv:2505.11122 as an extended version with a shorter title. Checked the program, indexed proceedings text, DOI record and author abstract. No independent backtest.

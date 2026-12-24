@@ -124,14 +124,15 @@
 - venue: AAAI
   year: 2026
   status: pending
-  checked_on: 2026-08-12
-  eligible_paper_count: 3
+  checked_on: '2026-12-24'
+  eligible_paper_count: 4
   tracks_checked:
   - main
   tracks_pending:
   - track: main
     state: partial
-    note: OJS technical-track article pages were partially screened, but the full AAAI-26 issue and section map was not exhaustively adjudicated.
+    note: OJS technical-track article pages were partially screened, but the full AAAI-26 issue and section map was not
+      exhaustively adjudicated.
   - track: workshop
     state: blocked
     note: Workshop or organizer paper roster remains blocked by an access or source-availability boundary.
@@ -139,10 +140,10 @@
   - https://aaai.org/conference/aaai/aaai-26/
   - https://aaai.org/conference/aaai/aaai-26/main-technical-track/
   - https://ojs.aaai.org/index.php/AAAI/issue/archive
-  notes: Three eligible AAAI-26 proceedings papers were cataloged from official OJS article pages on 2026-08-12. The full
-    OJS volume, issue, section, and article map; workshop programs; demonstrations; student, undergraduate, and doctoral
-    consortium programs; IAAI and EAAI sections; and presentation and duplicate mappings remain unresolved; AAAI 2026
-    therefore stays pending.
+  - https://ojs.aaai.org/index.php/AAAI/article/view/37069
+  - https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf
+  notes: The fourth selection is main-track oral 10840, verified against the AAAI-26 oral program and conference proceedings.
+    Other issues, sections, workshops, auxiliary programs and presentation mappings remain partially screened or unverified.
 - venue: IJCAI
   year: 2026
   status: pending

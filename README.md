@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-171](https://img.shields.io/badge/Papers-171-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--23](https://img.shields.io/badge/Last_verified-2026--12--23-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-172](https://img.shields.io/badge/Papers-172-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--24](https://img.shields.io/badge/Last_verified-2026--12--24-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 171 |
+| Curated papers | 172 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -48,7 +48,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | NeurIPS | [4 papers](papers/2026/neurips.md) · Pending | [4 papers](papers/2025/neurips.md) · Pending | [14 papers](papers/2024/neurips.md) · Complete |
 | ICLR | [1 paper](papers/2026/iclr.md) · Pending | [3 papers](papers/2025/iclr.md) · Pending | [3 papers](papers/2024/iclr.md) · Complete |
 | KDD | 0 papers · Pending | [7 papers](papers/2025/kdd.md) · Pending | [6 papers](papers/2024/kdd.md) · Pending |
-| AAAI | [3 papers](papers/2026/aaai.md) · Pending | 0 papers · Pending | [5 papers](papers/2024/aaai.md) · Pending |
+| AAAI | [4 papers](papers/2026/aaai.md) · Pending | 0 papers · Pending | [5 papers](papers/2024/aaai.md) · Pending |
 | IJCAI | [5 papers](papers/2026/ijcai.md) · Pending | 0 papers · Pending | [14 papers](papers/2024/ijcai.md) · Pending |
 | WWW | [7 papers](papers/2026/www.md) · Pending | 0 papers · Pending | [4 papers](papers/2024/www.md) · Complete |
 | WSDM | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
@@ -61,7 +61,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 - **2026** · [ICML 2026](papers/2026/icml.md) — 21 papers
 - **2026** · [NeurIPS 2026](papers/2026/neurips.md) — 4 papers
 - **2026** · [ICLR 2026](papers/2026/iclr.md) — 1 paper
-- **2026** · [AAAI 2026](papers/2026/aaai.md) — 3 papers
+- **2026** · [AAAI 2026](papers/2026/aaai.md) — 4 papers
 - **2026** · [IJCAI 2026](papers/2026/ijcai.md) — 5 papers
 - **2026** · [WWW 2026](papers/2026/www.md) — 7 papers
 - **2026** · [ACM ICAIF 2026](papers/2026/acm-icaif.md) — 12 papers
@@ -171,13 +171,14 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 
 ### AAAI 2026
 
-#### Main Conference (3)
+#### Main Conference (4)
 
 | Paper | Track | Focus | Assets / Frequency | Why it matters |
 | --- | --- | --- | --- | --- |
 | [FinRpt: Dataset, Evaluation System and LLM-based Multi-agent Framework for Equity Research Report Generation](<https://ojs.aaai.org/index.php/AAAI/article/view/37014>)<br><sub>Song Jin, Shuqi Li, Shukun Zhang, Rui Yan</sub> | Main<br><sub>Not Specified</sub><br><sub>AAAI Technical Track on Application Domains I</sub> | Introduces an equity-research-report benchmark, evaluation system, and LLM multi-agent framework using multiple financial data types. | Equities · Mixed | Moves LLM finance evaluation toward analyst-style research artifacts that can inform equity investment decisions and recommendations. |
 | [MARS: A Meta-Adaptive Reinforcement Learning Framework for Risk-Aware Multi-Agent Portfolio Management](<https://ojs.aaai.org/index.php/AAAI/article/view/39095>)<br><sub>Jiayi Chen, Jing Li, Guiling Wang</sub> | Main<br><sub>Not Specified</sub><br><sub>AAAI Technical Track on Machine Learning I</sub> | Combines heterogeneous portfolio-management agents with a safety critic and meta-adaptive controller to trade off return and downside risk. | Equities | Puts drawdown and volatility control directly into an RL allocation framework, which is closer to asset-management deployment constraints. |
 | [MetaTrader: Learning to Generalize RL Trading Policies Beyond Offline Data](<https://ojs.aaai.org/index.php/AAAI/article/view/40027>)<br><sub>Haochen Yuan, Minting Pan, Yunbo Wang, Siyu Gao, Xiaokang Yang</sub> | Main<br><sub>Not Specified</sub><br><sub>AAAI Technical Track on Machine Learning X</sub> | Learns offline reinforcement-learning trading policies for sequential portfolio optimization with transformation-based conservative temporal-difference updates. | Equities | Targets the offline-to-live generalization gap that often causes backtested RL trading policies to fail under new market conditions. |
+| [Navigating the Alpha Jungle: An LLM-Powered MCTS Framework for Formulaic Alpha Factor Mining](<https://ojs.aaai.org/index.php/AAAI/article/download/37069/41031>)<br><sub>Yu Shi, Yitong Duan, Jian Li</sub> | Main<br><sub>Oral</sub> | A language model proposes stock signal formulas while Monte Carlo tree search uses backtest feedback to decide which expressions to refine. The search discourages repeated formula fragments to diversify the signals considered for a strategy. | Equities | The method changes which signals enter an equity strategy. The authors report stronger prediction and trading performance in historical tests. Repeated selection on backtests makes evaluation on untouched periods important. |
 
 
 ### IJCAI 2026

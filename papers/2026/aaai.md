@@ -4,23 +4,23 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-08-12
+**Checked on:** 2026-12-24
 
-**Cataloged eligible papers:** 3
+**Cataloged eligible papers:** 4
 
 **Tracks checked:** Main
 
 **Tracks pending:** Main (partially screened: OJS technical-track article pages were partially screened, but the full AAAI-26 issue and section map was not exhaustively adjudicated.) · Workshop (blocked: Workshop or organizer paper roster remains blocked by an access or source-availability boundary.)
 
-**Official audit sources:** [Source 1](<https://aaai.org/conference/aaai/aaai-26/>) · [Source 2](<https://aaai.org/conference/aaai/aaai-26/main-technical-track/>) · [Source 3](<https://ojs.aaai.org/index.php/AAAI/issue/archive>)
+**Official audit sources:** [Source 1](<https://aaai.org/conference/aaai/aaai-26/>) · [Source 2](<https://aaai.org/conference/aaai/aaai-26/main-technical-track/>) · [Source 3](<https://ojs.aaai.org/index.php/AAAI/issue/archive>) · [Source 4](<https://ojs.aaai.org/index.php/AAAI/article/view/37069>) · [Source 5](<https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf>)
 
-**Coverage notes:** Three eligible AAAI-26 proceedings papers were cataloged from official OJS article pages on 2026-08-12. The full OJS volume, issue, section, and article map; workshop programs; demonstrations; student, undergraduate, and doctoral consortium programs; IAAI and EAAI sections; and presentation and duplicate mappings remain unresolved; AAAI 2026 therefore stays pending.
+**Coverage notes:** The fourth selection is main-track oral 10840, verified against the AAAI-26 oral program and conference proceedings. Other issues, sections, workshops, auxiliary programs and presentation mappings remain partially screened or unverified.
 
-3 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
+4 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
 [← Back to the main index](../../README.md)
 
-## Main Conference (3)
+## Main Conference (4)
 
 ### [FinRpt: Dataset, Evaluation System and LLM-based Multi-agent Framework for Equity Research Report Generation](<https://ojs.aaai.org/index.php/AAAI/article/view/37014>)
 
@@ -117,5 +117,33 @@
 **Why it matters:** Targets the offline-to-live generalization gap that often causes backtested RL trading policies to fail under new market conditions.
 
 **Links:** [Official venue record](<https://ojs.aaai.org/index.php/AAAI/article/view/40027>) · [Paper](<https://ojs.aaai.org/index.php/AAAI/article/view/40027>)
+
+---
+
+### [Navigating the Alpha Jungle: An LLM-Powered MCTS Framework for Formulaic Alpha Factor Mining](<https://ojs.aaai.org/index.php/AAAI/article/download/37069/41031>)
+
+**Catalog ID:** 2026-aaai-shi-alpha-jungle
+
+**Authors:** Yu Shi, Yitong Duan, Jian Li
+
+**Venue / year:** AAAI · 2026
+
+**Track / presentation:** Main · Oral
+
+**Status / verified:** Published · 2026-12-24
+
+**Topics:** Alpha Modeling · Financial Forecasting
+
+**Assets / frequency:** Equities
+
+**Identifiers:** arXiv 2505.11122 · DOI 10.1609/aaai.v40i2.37069
+
+**Focus:** A language model proposes stock signal formulas while Monte Carlo tree search uses backtest feedback to decide which expressions to refine. The search discourages repeated formula fragments to diversify the signals considered for a strategy.
+
+**Why it matters:** The method changes which signals enter an equity strategy. The authors report stronger prediction and trading performance in historical tests. Repeated selection on backtests makes evaluation on untouched periods important.
+
+**Notes:** AAAI-26 main-track oral list, paper 10840, p. 25. Proceedings 40(2), pp. 997–1005. The published paper links arXiv:2505.11122 as an extended version with a shorter title. Checked the program, indexed proceedings text, DOI record and author abstract. No independent backtest.
+
+**Links:** [Official venue record](<https://ojs.aaai.org/index.php/AAAI/article/view/37069>) · [Paper](<https://ojs.aaai.org/index.php/AAAI/article/download/37069/41031>)
 
 ---
