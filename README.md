@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-172](https://img.shields.io/badge/Papers-172-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--24](https://img.shields.io/badge/Last_verified-2026--12--24-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-173](https://img.shields.io/badge/Papers-173-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--25](https://img.shields.io/badge/Last_verified-2026--12--25-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 172 |
+| Curated papers | 173 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -48,7 +48,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | NeurIPS | [4 papers](papers/2026/neurips.md) · Pending | [4 papers](papers/2025/neurips.md) · Pending | [14 papers](papers/2024/neurips.md) · Complete |
 | ICLR | [1 paper](papers/2026/iclr.md) · Pending | [3 papers](papers/2025/iclr.md) · Pending | [3 papers](papers/2024/iclr.md) · Complete |
 | KDD | 0 papers · Pending | [7 papers](papers/2025/kdd.md) · Pending | [6 papers](papers/2024/kdd.md) · Pending |
-| AAAI | [4 papers](papers/2026/aaai.md) · Pending | 0 papers · Pending | [5 papers](papers/2024/aaai.md) · Pending |
+| AAAI | [4 papers](papers/2026/aaai.md) · Pending | [1 paper](papers/2025/aaai.md) · Pending | [5 papers](papers/2024/aaai.md) · Pending |
 | IJCAI | [5 papers](papers/2026/ijcai.md) · Pending | 0 papers · Pending | [14 papers](papers/2024/ijcai.md) · Pending |
 | WWW | [7 papers](papers/2026/www.md) · Pending | 0 papers · Pending | [4 papers](papers/2024/www.md) · Complete |
 | WSDM | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
@@ -69,6 +69,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 - **2025** · [NeurIPS 2025](papers/2025/neurips.md) — 4 papers
 - **2025** · [ICLR 2025](papers/2025/iclr.md) — 3 papers
 - **2025** · [KDD 2025](papers/2025/kdd.md) — 7 papers
+- **2025** · [AAAI 2025](papers/2025/aaai.md) — 1 paper
 - **2025** · [AISTATS 2025](papers/2025/aistats.md) — 1 paper
 - **2024** · [ICML 2024](papers/2024/icml.md) — 3 papers
 - **2024** · [NeurIPS 2024](papers/2024/neurips.md) — 14 papers
@@ -283,6 +284,15 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 | [Multi-period Learning for Financial Time Series Forecasting](<https://doi.org/10.1145/3690624.3709422>)<br><sub>Xu Zhang, Zhengang Huang, Yunzhi Wu, Xun Lu, Erpeng Qi, Yunkai Chen, Zhongya Xue, Qitong Wang, Peng Wang, Wei Wang</sub> | Main<br><sub>Not Specified</sub><br><sub>Applied Data Science Track</sub> | Learns from short-, medium-, and long-horizon financial time-series signals for forecasting under changing market and policy conditions. | — | Helps investment and risk systems combine fast market changes with slower trend information in a single forecasting workflow. |
 | [Pre-training Time Series Models with Stock Data Customization](<https://doi.org/10.1145/3711896.3737005>)<br><sub>Mengyu Wang, Tiejun Ma, Shay B. Cohen</sub> | Main<br><sub>Not Specified</sub><br><sub>Research Track</sub> | Introduces stock-specific pretraining tasks for time-series transformers and evaluates downstream stock selection across multiple equity markets. | Equities · Daily | Improves return- and Sharpe-oriented stock selection by tailoring representation learning to market data structure. |
 | [Timing is important: Risk-aware Fund Allocation based on Time-Series Forecasting](<https://doi.org/10.1145/3711896.3737268>)<br><sub>Fuyuan Lyu, Linfeng Du, Yunpeng Weng, Qiufang Ying, Zhiyan Xu, Wen Zou, Haolun Wu, Xiuqiang He, Xing Tang</sub> | Main<br><sub>Not Specified</sub><br><sub>Applied Data Science Track</sub> | Uses time-series forecasting to drive timing-sensitive, risk-aware fund allocation decisions. | — | Maps forecasts into fund-allocation choices under risk constraints rather than optimizing prediction error alone. |
+
+
+### AAAI 2025
+
+#### Main Conference (1)
+
+| Paper | Track | Focus | Assets / Frequency | Why it matters |
+| --- | --- | --- | --- | --- |
+| [AlphaForge: A Framework to Mine and Dynamically Combine Formulaic Alpha Factors](<https://ojs.aaai.org/index.php/AAAI/article/download/33365/35520>)<br><sub>Hao Shi, Weili Song, Xinting Zhang, Jiahe Shi, Cuicui Luo, Xiang Ao, Hamid Arian, Luis Angel Seco</sub> | Main<br><sub>Poster</sub> | AlphaForge trains a neural network to generate diverse formulas for equity signals. It then uses recent factor performance to choose signals and adjust their weights as market data arrive. | Equities | A portfolio manager must decide when to reduce the weight of a once useful signal. The authors report gains from adaptive combinations in historical CSI 300 and CSI 500 tests. Turnover and trading costs can change the value of frequent reweighting. |
 
 
 ### AISTATS 2025

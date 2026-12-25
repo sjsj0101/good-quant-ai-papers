@@ -402,13 +402,14 @@
 - venue: AAAI
   year: 2025
   status: pending
-  checked_on: 2026-07-12
-  eligible_paper_count: 0
-  tracks_checked: []
+  checked_on: '2026-12-25'
+  eligible_paper_count: 1
+  tracks_checked:
+  - main
   tracks_pending:
   - track: main
-    state: blocked
-    note: Main accepted-paper roster remains blocked by an access or source-availability boundary.
+    state: partial
+    note: Targeted verification of one main-track poster. The full program remains to be screened.
   - track: workshop
     state: blocked
     note: Workshop or organizer paper roster remains blocked by an access or source-availability boundary.
@@ -416,9 +417,10 @@
   - https://aaai.org/conference/aaai/aaai-25/
   - https://aaai.org/conference/aaai/aaai-25/main-technical-track/
   - https://ojs.aaai.org/index.php/AAAI/issue/archive
-  notes: Zero official rows were screened under the explicit AAAI/OJS access boundary. Exact proceedings issues and sections,
-    named co-programs, demos, student, consortium, and Bridge programs, and all workshop rosters remain missing; main is not
-    complete. main is represented in tracks_pending rather than tracks_checked.
+  - https://ojs.aaai.org/index.php/AAAI/article/view/33365
+  - https://aaai.org/wp-content/uploads/2025/01/AAAI-25-Friday-Poster-Session-Main-Technical-Track-Only.pdf
+  notes: Verified AlphaForge in the Friday main technical track poster schedule (p. 32, entry 2415) and the proceedings.
+    Other sessions, issues and workshop programs remain unscreened.
 - venue: IJCAI
   year: 2025
   status: pending

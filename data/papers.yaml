@@ -4532,3 +4532,32 @@
   status: published
   verified_on: '2026-12-24'
   notes: AAAI-26 main-track oral list, paper 10840, p. 25. Proceedings 40(2), pp. 997–1005. The published paper links arXiv:2505.11122 as an extended version with a shorter title. Checked the program, indexed proceedings text, DOI record and author abstract. No independent backtest.
+- id: 2025-aaai-shi-alphaforge
+  title: 'AlphaForge: A Framework to Mine and Dynamically Combine Formulaic Alpha Factors'
+  authors:
+  - Hao Shi
+  - Weili Song
+  - Xinting Zhang
+  - Jiahe Shi
+  - Cuicui Luo
+  - Xiang Ao
+  - Hamid Arian
+  - Luis Angel Seco
+  venue: AAAI
+  year: 2025
+  track: main
+  presentation: poster
+  official_url: https://ojs.aaai.org/index.php/AAAI/article/view/33365
+  paper_url: https://ojs.aaai.org/index.php/AAAI/article/download/33365/35520
+  arxiv_id: '2406.18394'
+  doi: 10.1609/aaai.v39i12.33365
+  topics:
+  - alpha-modeling
+  - financial-forecasting
+  asset_classes:
+  - equities
+  summary: AlphaForge trains a neural network to generate diverse formulas for equity signals. It then uses recent factor performance to choose signals and adjust their weights as market data arrive.
+  why_it_matters: A portfolio manager must decide when to reduce the weight of a once useful signal. The authors report gains from adaptive combinations in historical CSI 300 and CSI 500 tests. Turnover and trading costs can change the value of frequent reweighting.
+  status: published
+  verified_on: '2026-12-25'
+  notes: AAAI-25 main technical track, Friday poster schedule, p. 32, entry 2415. Proceedings 39(12), pp. 12524–12532. Checked the schedule, indexed proceedings excerpts, DOI record and related preprint. No independent backtest.
