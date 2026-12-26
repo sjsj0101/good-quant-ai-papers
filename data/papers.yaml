@@ -4561,3 +4561,49 @@
   status: published
   verified_on: '2026-12-25'
   notes: AAAI-25 main technical track, Friday poster schedule, p. 32, entry 2415. Proceedings 39(12), pp. 12524–12532. Checked the schedule, indexed proceedings excerpts, DOI record and related preprint. No independent backtest.
+- id: 2025-aaai-chen-dhmoe
+  title: 'DHMoE: Diffusion Generated Hierarchical Multi-Granular Expertise for Stock Prediction'
+  authors:
+  - Weijun Chen
+  - Yanze Wang
+  venue: AAAI
+  year: 2025
+  track: main
+  presentation: poster
+  official_url: https://ojs.aaai.org/index.php/AAAI/article/view/33250
+  paper_url: https://ojs.aaai.org/index.php/AAAI/article/download/33250/35405
+  doi: 10.1609/aaai.v39i11.33250
+  topics:
+  - alpha-modeling
+  - financial-forecasting
+  asset_classes:
+  - equities
+  summary: DHMoE uses a diffusion model to assign parameters to specialized predictors for different sources of stock information. The model combines their forecasts into a trading signal.
+  why_it_matters: An equity manager can test whether combining these signals improves stock selection. The authors report higher cumulative and risk-adjusted returns on their historical datasets. Costs and input availability at the trading decision still need checking.
+  status: published
+  verified_on: '2026-12-26'
+  notes: AAAI-25 main technical track, Saturday poster schedule, p. 21, entry 2277. Proceedings 39(11), pp. 11490–11499. Checked the main poster schedule, indexed paper excerpts and publisher DOI deposit. No independent backtest.
+- id: 2025-aaai-duan-factorgcl
+  title: 'FactorGCL: A Hypergraph-Based Factor Model with Temporal Residual Contrastive Learning for Stock Returns Prediction'
+  authors:
+  - Yitong Duan
+  - Weiran Wang
+  - Jian Li
+  venue: AAAI
+  year: 2025
+  track: main
+  presentation: poster
+  official_url: https://ojs.aaai.org/index.php/AAAI/article/view/31993
+  paper_url: https://ojs.aaai.org/index.php/AAAI/article/download/31993/34148
+  doi: 10.1609/aaai.v39i1.31993
+  topics:
+  - alpha-modeling
+  - financial-forecasting
+  asset_classes:
+  - equities
+  summary: FactorGCL models links between stocks through known factors, then searches the remaining variation for hidden exposures. Comparing stock-specific residuals across time guides the search.
+  why_it_matters: The authors report better stock return forecasts in their market tests. The residual step offers a way to check whether a new signal contributes beyond existing factors. A separate portfolio test would be needed to establish returns after costs.
+  status: published
+  verified_on: '2026-12-26'
+  notes: AAAI-25 main technical track, Thursday poster schedule, p. 2, entry 2315. Proceedings 39(1), pp. 173–181. Checked the main poster schedule, indexed paper excerpts and publisher DOI deposit. No independent backtest.
+  arxiv_id: '2502.05218'

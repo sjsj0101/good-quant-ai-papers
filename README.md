@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-173](https://img.shields.io/badge/Papers-173-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--25](https://img.shields.io/badge/Last_verified-2026--12--25-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-175](https://img.shields.io/badge/Papers-175-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--26](https://img.shields.io/badge/Last_verified-2026--12--26-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 173 |
+| Curated papers | 175 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -48,7 +48,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | NeurIPS | [4 papers](papers/2026/neurips.md) · Pending | [4 papers](papers/2025/neurips.md) · Pending | [14 papers](papers/2024/neurips.md) · Complete |
 | ICLR | [1 paper](papers/2026/iclr.md) · Pending | [3 papers](papers/2025/iclr.md) · Pending | [3 papers](papers/2024/iclr.md) · Complete |
 | KDD | 0 papers · Pending | [7 papers](papers/2025/kdd.md) · Pending | [6 papers](papers/2024/kdd.md) · Pending |
-| AAAI | [4 papers](papers/2026/aaai.md) · Pending | [1 paper](papers/2025/aaai.md) · Pending | [5 papers](papers/2024/aaai.md) · Pending |
+| AAAI | [4 papers](papers/2026/aaai.md) · Pending | [3 papers](papers/2025/aaai.md) · Pending | [5 papers](papers/2024/aaai.md) · Pending |
 | IJCAI | [5 papers](papers/2026/ijcai.md) · Pending | 0 papers · Pending | [14 papers](papers/2024/ijcai.md) · Pending |
 | WWW | [7 papers](papers/2026/www.md) · Pending | 0 papers · Pending | [4 papers](papers/2024/www.md) · Complete |
 | WSDM | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
@@ -69,7 +69,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 - **2025** · [NeurIPS 2025](papers/2025/neurips.md) — 4 papers
 - **2025** · [ICLR 2025](papers/2025/iclr.md) — 3 papers
 - **2025** · [KDD 2025](papers/2025/kdd.md) — 7 papers
-- **2025** · [AAAI 2025](papers/2025/aaai.md) — 1 paper
+- **2025** · [AAAI 2025](papers/2025/aaai.md) — 3 papers
 - **2025** · [AISTATS 2025](papers/2025/aistats.md) — 1 paper
 - **2024** · [ICML 2024](papers/2024/icml.md) — 3 papers
 - **2024** · [NeurIPS 2024](papers/2024/neurips.md) — 14 papers
@@ -288,11 +288,13 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 
 ### AAAI 2025
 
-#### Main Conference (1)
+#### Main Conference (3)
 
 | Paper | Track | Focus | Assets / Frequency | Why it matters |
 | --- | --- | --- | --- | --- |
 | [AlphaForge: A Framework to Mine and Dynamically Combine Formulaic Alpha Factors](<https://ojs.aaai.org/index.php/AAAI/article/download/33365/35520>)<br><sub>Hao Shi, Weili Song, Xinting Zhang, Jiahe Shi, Cuicui Luo, Xiang Ao, Hamid Arian, Luis Angel Seco</sub> | Main<br><sub>Poster</sub> | AlphaForge trains a neural network to generate diverse formulas for equity signals. It then uses recent factor performance to choose signals and adjust their weights as market data arrive. | Equities | A portfolio manager must decide when to reduce the weight of a once useful signal. The authors report gains from adaptive combinations in historical CSI 300 and CSI 500 tests. Turnover and trading costs can change the value of frequent reweighting. |
+| [DHMoE: Diffusion Generated Hierarchical Multi-Granular Expertise for Stock Prediction](<https://ojs.aaai.org/index.php/AAAI/article/download/33250/35405>)<br><sub>Weijun Chen, Yanze Wang</sub> | Main<br><sub>Poster</sub> | DHMoE uses a diffusion model to assign parameters to specialized predictors for different sources of stock information. The model combines their forecasts into a trading signal. | Equities | An equity manager can test whether combining these signals improves stock selection. The authors report higher cumulative and risk-adjusted returns on their historical datasets. Costs and input availability at the trading decision still need checking. |
+| [FactorGCL: A Hypergraph-Based Factor Model with Temporal Residual Contrastive Learning for Stock Returns Prediction](<https://ojs.aaai.org/index.php/AAAI/article/download/31993/34148>)<br><sub>Yitong Duan, Weiran Wang, Jian Li</sub> | Main<br><sub>Poster</sub> | FactorGCL models links between stocks through known factors, then searches the remaining variation for hidden exposures. Comparing stock-specific residuals across time guides the search. | Equities | The authors report better stock return forecasts in their market tests. The residual step offers a way to check whether a new signal contributes beyond existing factors. A separate portfolio test would be needed to establish returns after costs. |
 
 
 ### AISTATS 2025

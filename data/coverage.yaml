@@ -402,14 +402,14 @@
 - venue: AAAI
   year: 2025
   status: pending
-  checked_on: '2026-12-25'
-  eligible_paper_count: 1
+  checked_on: '2026-12-26'
+  eligible_paper_count: 3
   tracks_checked:
   - main
   tracks_pending:
   - track: main
     state: partial
-    note: Targeted verification of one main-track poster. The full program remains to be screened.
+    note: Targeted verification of three main posters. Other entries still require screening.
   - track: workshop
     state: blocked
     note: Workshop or organizer paper roster remains blocked by an access or source-availability boundary.
@@ -419,8 +419,13 @@
   - https://ojs.aaai.org/index.php/AAAI/issue/archive
   - https://ojs.aaai.org/index.php/AAAI/article/view/33365
   - https://aaai.org/wp-content/uploads/2025/01/AAAI-25-Friday-Poster-Session-Main-Technical-Track-Only.pdf
-  notes: Verified AlphaForge in the Friday main technical track poster schedule (p. 32, entry 2415) and the proceedings.
-    Other sessions, issues and workshop programs remain unscreened.
+  - https://ojs.aaai.org/index.php/AAAI/article/view/33250
+  - https://ojs.aaai.org/index.php/AAAI/article/view/31993
+  - https://aaai.org/wp-content/uploads/2025/01/AAAI-25-Saturday-Poster-Session-Main-Technical-Track-Only.pdf
+  - https://aaai.org/wp-content/uploads/2025/01/AAAI-25-Thursday-Poster-Session-Main-Technical-Track-Only.pdf
+  notes: Verified FactorGCL (Thursday, p. 2, entry 2315), AlphaForge (Friday, p. 32, entry 2415) and DHMoE (Saturday,
+    p. 21, entry 2277) in main technical track poster schedules and proceedings. The full set of sessions, issues and
+    workshops has not been screened.
 - venue: IJCAI
   year: 2025
   status: pending
