@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-175](https://img.shields.io/badge/Papers-175-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--26](https://img.shields.io/badge/Last_verified-2026--12--26-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-177](https://img.shields.io/badge/Papers-177-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--27](https://img.shields.io/badge/Last_verified-2026--12--27-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 175 |
+| Curated papers | 177 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -49,7 +49,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | ICLR | [1 paper](papers/2026/iclr.md) · Pending | [3 papers](papers/2025/iclr.md) · Pending | [3 papers](papers/2024/iclr.md) · Complete |
 | KDD | 0 papers · Pending | [7 papers](papers/2025/kdd.md) · Pending | [6 papers](papers/2024/kdd.md) · Pending |
 | AAAI | [4 papers](papers/2026/aaai.md) · Pending | [3 papers](papers/2025/aaai.md) · Pending | [5 papers](papers/2024/aaai.md) · Pending |
-| IJCAI | [5 papers](papers/2026/ijcai.md) · Pending | 0 papers · Pending | [14 papers](papers/2024/ijcai.md) · Pending |
+| IJCAI | [5 papers](papers/2026/ijcai.md) · Pending | [2 papers](papers/2025/ijcai.md) · Pending | [14 papers](papers/2024/ijcai.md) · Pending |
 | WWW | [7 papers](papers/2026/www.md) · Pending | 0 papers · Pending | [4 papers](papers/2024/www.md) · Complete |
 | WSDM | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
 | SIGIR | 0 papers · Pending | 0 papers · Pending | 0 papers · Pending |
@@ -70,6 +70,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 - **2025** · [ICLR 2025](papers/2025/iclr.md) — 3 papers
 - **2025** · [KDD 2025](papers/2025/kdd.md) — 7 papers
 - **2025** · [AAAI 2025](papers/2025/aaai.md) — 3 papers
+- **2025** · [IJCAI 2025](papers/2025/ijcai.md) — 2 papers
 - **2025** · [AISTATS 2025](papers/2025/aistats.md) — 1 paper
 - **2024** · [ICML 2024](papers/2024/icml.md) — 3 papers
 - **2024** · [NeurIPS 2024](papers/2024/neurips.md) — 14 papers
@@ -188,11 +189,11 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 
 | Paper | Track | Focus | Assets / Frequency | Why it matters |
 | --- | --- | --- | --- | --- |
-| [Beyond Isolated Investor: Predicting Startup Success via Roleplay-Based Collective Agents](<https://2026.ijcai.org/accepted-papers/#:~:text=%23AI4T79>)<br><sub>Zhongyang Liu, Haoyu Pei, Xiangyi Xiao, Xiaocong Du, Yihui Li, Suting Hong, Kunpeng Zhang, Haipeng Zhang</sub> | Main<br><sub>Oral</sub><br><sub>Special Track on AI4Tech: AI Enabling Critical Technologies</sub> | Models venture-capital financing decisions as interactions among heterogeneous investor agents and compares their decisions with observed investor choices. | Not Applicable | Evaluates collective agents on a real private-market investment-screening decision rather than generic company prediction alone. |
-| [DiffLOB: Diffusion Models for Counterfactual Generation in Limit Order Books](<https://2026.ijcai.org/accepted-papers/#:~:text=%23AI4T199>)<br><sub>Zhuohan Wang, Carmine Ventre</sub> | Main<br><sub>Oral</sub><br><sub>Special Track on AI4Tech: AI Enabling Critical Technologies</sub> | Generates regime-conditioned counterfactual limit-order-book trajectories and tests realism, intervention validity, and downstream predictive usefulness. | — | Supports market stress and scenario analysis with controllable synthetic microstructure paths. |
-| [Dual-Adversarial Dynamic Variational Asset Pricing with Adaptive Spatio-Temporal Feature Clustering for Portfolio Recommendation](<https://2026.ijcai.org/accepted-papers/#:~:text=%235993>)<br><sub>Yupeng Fang, Ruirui Liu, Xinyu Xia, Huichou Huang, Johannes Ruf, Qingyao Wu</sub> | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Learns dynamic risk factors and exposures with variational, adversarial, and spatio-temporal components in a joint asset-pricing and portfolio-recommendation model. | Equities | Turns nonlinear risk-factor estimation into a directly evaluated stock recommendation decision under noisy returns and changing conditions. |
-| [TransAlpha: Lightweight Design Empowers Stock Return Forecasting](<https://2026.ijcai.org/accepted-papers/#:~:text=%23943>)<br><sub>Xiao Yang</sub> | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Builds a lightweight cross-sectional Transformer for 15-minute A-share return signals and evaluates predictive power and portfolio profitability across broad equity-index segments. | Equities · Intraday | Links intraday return forecasts to portfolio profitability rather than stopping at statistical prediction accuracy. |
-| [Vector-Quantized Discrete Latent Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction for Portfolio Construction](<https://2026.ijcai.org/accepted-papers/#:~:text=%232878>)<br><sub>Namhyoung Kim, Jae Wook Song</sub> | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Combines prior factors, vector-quantized latent factors, and regime-conditioned experts to rank CSI 300 and S&amp;P 500 stocks and evaluate constructed portfolios. | Equities | Connects interpretable financial priors and latent market structure to security ranking and portfolio outcomes. |
+| [Beyond Isolated Investor: Predicting Startup Success via Roleplay-Based Collective Agents](<https://ijcai.org/proceedings/2026/721>)<br><sub>Zhongyang Liu, Haoyu Pei, Xiangyi Xiao, Xiaocong Du, Yihui Li, Suting Hong, Kunpeng Zhang, Haipeng Zhang</sub> | Main<br><sub>Oral</sub><br><sub>Special Track on AI4Tech: AI Enabling Critical Technologies</sub> | Models venture-capital financing decisions as interactions among heterogeneous investor agents and compares their decisions with observed investor choices. | Not Applicable | Evaluates collective agents on a real private-market investment-screening decision rather than generic company prediction alone. |
+| [DiffLOB: Diffusion Models for Counterfactual Generation in Limit Order Books](<https://ijcai.org/proceedings/2026/730>)<br><sub>Zhuohan Wang, Carmine Ventre</sub> | Main<br><sub>Oral</sub><br><sub>Special Track on AI4Tech: AI Enabling Critical Technologies</sub> | Generates regime-conditioned counterfactual limit-order-book trajectories and tests realism, intervention validity, and downstream predictive usefulness. | — | Supports market stress and scenario analysis with controllable synthetic microstructure paths. |
+| [Dual-Adversarial Dynamic Variational Asset Pricing with Adaptive Spatio-Temporal Feature Clustering for Portfolio Recommendation](<https://ijcai.org/proceedings/2026/288>)<br><sub>Yupeng Fang, Ruirui Liu, Xinyu Xia, Huichou Huang, Johannes Ruf, Qingyao Wu</sub> | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Learns dynamic risk factors and exposures with variational, adversarial, and spatio-temporal components in a joint asset-pricing and portfolio-recommendation model. | Equities | Turns nonlinear risk-factor estimation into a directly evaluated stock recommendation decision under noisy returns and changing conditions. |
+| [TransAlpha: Lightweight Design Empowers Stock Return Forecasting](<https://ijcai.org/proceedings/2026/580>)<br><sub>Xiao Yang</sub> | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Builds a lightweight cross-sectional Transformer for 15-minute A-share return signals and evaluates predictive power and portfolio profitability across broad equity-index segments. | Equities · Intraday | Links intraday return forecasts to portfolio profitability rather than stopping at statistical prediction accuracy. |
+| [Vector-Quantized Discrete Latent Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction for Portfolio Construction](<https://ijcai.org/proceedings/2026/492>)<br><sub>Namhyoung Kim, Jae Wook Song</sub> | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Combines prior factors, vector-quantized latent factors, and regime-conditioned experts to rank CSI 300 and S&amp;P 500 stocks and evaluate constructed portfolios. | Equities | Connects interpretable financial priors and latent market structure to security ranking and portfolio outcomes. |
 
 
 ### WWW 2026
@@ -295,6 +296,16 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 | [AlphaForge: A Framework to Mine and Dynamically Combine Formulaic Alpha Factors](<https://ojs.aaai.org/index.php/AAAI/article/download/33365/35520>)<br><sub>Hao Shi, Weili Song, Xinting Zhang, Jiahe Shi, Cuicui Luo, Xiang Ao, Hamid Arian, Luis Angel Seco</sub> | Main<br><sub>Poster</sub> | AlphaForge trains a neural network to generate diverse formulas for equity signals. It then uses recent factor performance to choose signals and adjust their weights as market data arrive. | Equities | A portfolio manager must decide when to reduce the weight of a once useful signal. The authors report gains from adaptive combinations in historical CSI 300 and CSI 500 tests. Turnover and trading costs can change the value of frequent reweighting. |
 | [DHMoE: Diffusion Generated Hierarchical Multi-Granular Expertise for Stock Prediction](<https://ojs.aaai.org/index.php/AAAI/article/download/33250/35405>)<br><sub>Weijun Chen, Yanze Wang</sub> | Main<br><sub>Poster</sub> | DHMoE uses a diffusion model to assign parameters to specialized predictors for different sources of stock information. The model combines their forecasts into a trading signal. | Equities | An equity manager can test whether combining these signals improves stock selection. The authors report higher cumulative and risk-adjusted returns on their historical datasets. Costs and input availability at the trading decision still need checking. |
 | [FactorGCL: A Hypergraph-Based Factor Model with Temporal Residual Contrastive Learning for Stock Returns Prediction](<https://ojs.aaai.org/index.php/AAAI/article/download/31993/34148>)<br><sub>Yitong Duan, Weiran Wang, Jian Li</sub> | Main<br><sub>Poster</sub> | FactorGCL models links between stocks through known factors, then searches the remaining variation for hidden exposures. Comparing stock-specific residuals across time guides the search. | Equities | The authors report better stock return forecasts in their market tests. The residual step offers a way to check whether a new signal contributes beyond existing factors. A separate portfolio test would be needed to establish returns after costs. |
+
+
+### IJCAI 2025
+
+#### Main Conference (2)
+
+| Paper | Track | Focus | Assets / Frequency | Why it matters |
+| --- | --- | --- | --- | --- |
+| [AlphaGAT: A Two-Stage Learning Approach for Adaptive Portfolio Selection](<https://ijcai.org/proceedings/2025/834>)<br><sub>Shicheng Li, Jinshan Zhang, Feng Wang</sub> | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | AlphaGAT first extracts signals at several time scales and across assets. A reinforcement learning policy then uses graph attention to adjust the influence of each signal when allocating the portfolio. | — | The method links factor selection to changes in portfolio weights. The authors report improvements in their historical tests. Turnover and trading costs are important when assessing whether to change weights this frequently. |
+| [Enhancing Portfolio Optimization via Heuristic-Guided Inverse Reinforcement Learning with Multi-Objective Reward and Graph-based Policy Learning](<https://ijcai.org/proceedings/2025/1054>)<br><sub>Wenyi Zhang, Renjun Jia, Yanhao Wang, Dawei Cheng, Minghao Zhao, Cen Chen</sub> | Main<br><sub>Oral</sub><br><sub>Special Track on AI4Tech: AI Enabling Critical Technologies</sub> | The authors generate example portfolios with sector diversification and correlation constraints. An inverse reinforcement learning model learns a reward from these examples and uses a graph of stock relationships to select portfolio weights. | — | The approach makes the initial diversification assumptions explicit. The authors report higher risk-adjusted returns than the tested baselines. The results depend on the example strategies and may change under different trading constraints. |
 
 
 ### AISTATS 2025

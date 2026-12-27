@@ -527,8 +527,9 @@
   track: main
   subvenue: Main Track
   presentation: oral
-  official_url: https://2026.ijcai.org/accepted-papers/#:~:text=%23943
-  paper_url: https://2026.ijcai.org/accepted-papers/#:~:text=%23943
+  official_url: https://ijcai.org/proceedings/2026/580
+  paper_url: https://ijcai.org/proceedings/2026/580
+  doi: 10.24963/ijcai.2026/580
   topics:
     - financial-forecasting
     - alpha-modeling
@@ -541,9 +542,9 @@
     - portfolio profitability evaluation
   summary: Builds a lightweight cross-sectional Transformer for 15-minute A-share return signals and evaluates predictive power and portfolio profitability across broad equity-index segments.
   why_it_matters: Links intraday return forecasts to portfolio profitability rather than stopping at statistical prediction accuracy.
-  notes: "The visible official paper ID is #943. The URL points to the shared accepted-paper roster via a text fragment rather than a standalone paper page. IJCAI also schedules a poster."
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "The visible official paper ID is #943. IJCAI 2026, Main Track, pp. 5209–5217. The conference schedules both an oral presentation and a poster. Verified the proceedings page and DOI deposit."
+  status: published
+  verified_on: "2026-12-27"
 
 - id: 2026-ijcai-kim-prism-vq
   title: "Vector-Quantized Discrete Latent Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction for Portfolio Construction"
@@ -555,9 +556,11 @@
   track: main
   subvenue: Main Track
   presentation: oral
-  official_url: https://2026.ijcai.org/accepted-papers/#:~:text=%232878
-  paper_url: https://2026.ijcai.org/accepted-papers/#:~:text=%232878
+  official_url: https://ijcai.org/proceedings/2026/492
+  paper_url: https://ijcai.org/proceedings/2026/492
   code_url: https://github.com/finxlab/PRISM-VQ
+  doi: 10.24963/ijcai.2026/492
+  arxiv_id: "2605.13407"
   topics:
     - factor-investing
     - alpha-modeling
@@ -569,9 +572,9 @@
     - portfolio construction
   summary: Combines prior factors, vector-quantized latent factors, and regime-conditioned experts to rank CSI 300 and S&P 500 stocks and evaluate constructed portfolios.
   why_it_matters: Connects interpretable financial priors and latent market structure to security ranking and portfolio outcomes.
-  notes: "The visible official paper ID is #2878. The URL points to the shared accepted-paper roster via a text fragment rather than a standalone paper page. IJCAI also schedules a poster."
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "The visible official paper ID is #2878. IJCAI 2026, Main Track, pp. 4421–4429. The conference schedules both an oral presentation and a poster. Verified the proceedings page and DOI deposit."
+  status: published
+  verified_on: "2026-12-27"
 
 - id: 2026-ijcai-fang-dual-adversarial-asset-pricing
   title: Dual-Adversarial Dynamic Variational Asset Pricing with Adaptive Spatio-Temporal Feature Clustering for Portfolio Recommendation
@@ -587,8 +590,9 @@
   track: main
   subvenue: Main Track
   presentation: oral
-  official_url: https://2026.ijcai.org/accepted-papers/#:~:text=%235993
-  paper_url: https://2026.ijcai.org/accepted-papers/#:~:text=%235993
+  official_url: https://ijcai.org/proceedings/2026/288
+  paper_url: https://ijcai.org/proceedings/2026/288
+  doi: 10.24963/ijcai.2026/288
   topics:
     - factor-investing
     - alpha-modeling
@@ -600,9 +604,9 @@
     - portfolio recommendation
   summary: Learns dynamic risk factors and exposures with variational, adversarial, and spatio-temporal components in a joint asset-pricing and portfolio-recommendation model.
   why_it_matters: Turns nonlinear risk-factor estimation into a directly evaluated stock recommendation decision under noisy returns and changing conditions.
-  notes: "The visible official paper ID is #5993. The URL points to the shared accepted-paper roster via a text fragment rather than a standalone paper page. IJCAI also schedules a poster."
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "The visible official paper ID is #5993. IJCAI 2026, Main Track, pp. 2590–2598. The conference schedules both an oral presentation and a poster. Verified the proceedings page and DOI deposit."
+  status: published
+  verified_on: "2026-12-27"
 
 - id: 2026-ijcai-liu-beyond-isolated-investor
   title: "Beyond Isolated Investor: Predicting Startup Success via Roleplay-Based Collective Agents"
@@ -620,9 +624,10 @@
   track: main
   subvenue: "Special Track on AI4Tech: AI Enabling Critical Technologies"
   presentation: oral
-  official_url: https://2026.ijcai.org/accepted-papers/#:~:text=%23AI4T79
-  paper_url: https://2026.ijcai.org/accepted-papers/#:~:text=%23AI4T79
+  official_url: https://ijcai.org/proceedings/2026/721
+  paper_url: https://ijcai.org/proceedings/2026/721
   code_url: https://github.com/ZhangDataLab/SimVC-CAS
+  doi: 10.24963/ijcai.2026/721
   topics:
     - financial-agents
     - evaluation
@@ -632,9 +637,9 @@
     - venture-capital group-decision simulation
   summary: Models venture-capital financing decisions as interactions among heterogeneous investor agents and compares their decisions with observed investor choices.
   why_it_matters: Evaluates collective agents on a real private-market investment-screening decision rather than generic company prediction alone.
-  notes: "The visible official paper ID is #AI4T79 and the official subject tag is AI4Finance. The URL points to the shared accepted-paper roster via a text fragment rather than a standalone paper page. IJCAI also schedules a poster."
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "The visible official paper ID is #AI4T79 and the official subject tag is AI4Finance. IJCAI 2026, AI4Tech special track, pp. 6480–6490. The conference schedules both an oral presentation and a poster. Verified the proceedings page and DOI deposit."
+  status: published
+  verified_on: "2026-12-27"
 
 - id: 2026-ijcai-wang-difflob
   title: "DiffLOB: Diffusion Models for Counterfactual Generation in Limit Order Books"
@@ -646,8 +651,10 @@
   track: main
   subvenue: "Special Track on AI4Tech: AI Enabling Critical Technologies"
   presentation: oral
-  official_url: https://2026.ijcai.org/accepted-papers/#:~:text=%23AI4T199
-  paper_url: https://2026.ijcai.org/accepted-papers/#:~:text=%23AI4T199
+  official_url: https://ijcai.org/proceedings/2026/730
+  paper_url: https://ijcai.org/proceedings/2026/730
+  doi: 10.24963/ijcai.2026/730
+  arxiv_id: "2602.03776"
   topics:
     - market-microstructure
     - market-simulation
@@ -659,9 +666,9 @@
     - future market-regime prediction evaluation
   summary: Generates regime-conditioned counterfactual limit-order-book trajectories and tests realism, intervention validity, and downstream predictive usefulness.
   why_it_matters: Supports market stress and scenario analysis with controllable synthetic microstructure paths.
-  notes: "The visible official paper ID is #AI4T199 and the official subject tag is AI4Finance. The URL points to the shared accepted-paper roster via a text fragment rather than a standalone paper page. IJCAI also schedules a poster."
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "The visible official paper ID is #AI4T199 and the official subject tag is AI4Finance. IJCAI 2026, AI4Tech special track, pp. 6564–6572. The conference schedules both an oral presentation and a poster. Verified the proceedings page and DOI deposit."
+  status: published
+  verified_on: "2026-12-27"
 
 - id: 2026-www-ladoczki-cex-dex-arbitrage
   title: Analysis of CEX-DEX Arbitrage Opportunities with Hidden Markov Models
@@ -4607,3 +4614,52 @@
   verified_on: '2026-12-26'
   notes: AAAI-25 main technical track, Thursday poster schedule, p. 2, entry 2315. Proceedings 39(1), pp. 173–181. Checked the main poster schedule, indexed paper excerpts and publisher DOI deposit. No independent backtest.
   arxiv_id: '2502.05218'
+- id: 2025-ijcai-li-alphagat
+  title: 'AlphaGAT: A Two-Stage Learning Approach for Adaptive Portfolio Selection'
+  authors:
+  - Shicheng Li
+  - Jinshan Zhang
+  - Feng Wang
+  official_url: https://ijcai.org/proceedings/2025/834
+  paper_url: https://ijcai.org/proceedings/2025/834
+  doi: 10.24963/ijcai.2025/834
+  status: published
+  verified_on: '2026-12-27'
+  venue: IJCAI
+  year: 2025
+  track: main
+  subvenue: Main Track
+  presentation: oral
+  topics:
+  - portfolio-optimization
+  - alpha-modeling
+  - asset-allocation
+  summary: AlphaGAT first extracts signals at several time scales and across assets. A reinforcement learning policy then uses graph attention to adjust the influence of each signal when allocating the portfolio.
+  why_it_matters: The method links factor selection to changes in portfolio weights. The authors report improvements in their historical tests. Turnover and trading costs are important when assessing whether to change weights this frequently.
+  notes: IJCAI 2025, Main Track, pp. 7500–7508. The venue requires both oral and poster presentations for this track. Verified the proceedings abstract and DOI record. No independent backtest.
+- id: 2025-ijcai-zhang-heuristic-guided-portfolio
+  title: Enhancing Portfolio Optimization via Heuristic-Guided Inverse Reinforcement Learning with Multi-Objective Reward and Graph-based Policy Learning
+  authors:
+  - Wenyi Zhang
+  - Renjun Jia
+  - Yanhao Wang
+  - Dawei Cheng
+  - Minghao Zhao
+  - Cen Chen
+  official_url: https://ijcai.org/proceedings/2025/1054
+  paper_url: https://ijcai.org/proceedings/2025/1054
+  doi: 10.24963/ijcai.2025/1054
+  status: published
+  verified_on: '2026-12-27'
+  venue: IJCAI
+  year: 2025
+  track: main
+  subvenue: 'Special Track on AI4Tech: AI Enabling Critical Technologies'
+  presentation: oral
+  topics:
+  - portfolio-optimization
+  - risk-management
+  - asset-allocation
+  summary: The authors generate example portfolios with sector diversification and correlation constraints. An inverse reinforcement learning model learns a reward from these examples and uses a graph of stock relationships to select portfolio weights.
+  why_it_matters: The approach makes the initial diversification assumptions explicit. The authors report higher risk-adjusted returns than the tested baselines. The results depend on the example strategies and may change under different trading constraints.
+  notes: 'IJCAI 2025, Special Track on AI4Tech: AI Enabling Critical Technologies, pp. 9483–9491. The venue requires both oral and poster presentations for this track. Verified the proceedings abstract and DOI record. No independent backtest.'

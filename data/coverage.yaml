@@ -147,7 +147,7 @@
 - venue: IJCAI
   year: 2026
   status: pending
-  checked_on: 2026-07-12
+  checked_on: '2026-12-27'
   eligible_paper_count: 5
   tracks_checked:
   - main
@@ -161,10 +161,16 @@
   - https://2026.ijcai.org/program/
   - https://2026.ijcai.org/accepted-workshops/
   - https://2026.ijcai.org/wp-json/wp/v2/pages/2567
+  - https://ijcai.org/proceedings/2026/580
+  - https://ijcai.org/proceedings/2026/492
+  - https://ijcai.org/proceedings/2026/288
+  - https://ijcai.org/proceedings/2026/721
+  - https://ijcai.org/proceedings/2026/730
   notes: All 990 of 990 central accepted rows across eleven categories were screened and five eligible papers were cataloged.
-    Every centrally accepted paper has a six-minute oral plus a poster. All 40 workshop index rows were mapped, but zero organizer
-    accepted or contributed-paper rows were screened; WS23 FinLLM is the priority unresolved roster. Workshop is therefore
-    recorded as pending in tracks_pending.
+    Every centrally accepted paper has a six-minute oral plus a poster. All 40 workshop index rows were mapped, but zero
+    organizer accepted or contributed-paper rows were screened; WS23 FinLLM is the priority unresolved roster. Workshop
+    is therefore recorded as pending in tracks_pending. Matched all five cataloged papers to the proceedings and DOI
+    records. Three are in the Main Track and two in AI4Tech. The workshop inventory has not been rechecked.
 - venue: WWW
   year: 2026
   status: pending
@@ -429,22 +435,26 @@
 - venue: IJCAI
   year: 2025
   status: pending
-  checked_on: 2026-07-12
-  eligible_paper_count: 0
-  tracks_checked: []
+  checked_on: '2026-12-27'
+  eligible_paper_count: 2
+  tracks_checked:
+  - main
   tracks_pending:
   - track: main
-    state: source_mapped
-    note: Main accepted-paper roster was source-mapped but not fully screened at paper level.
+    state: partial
+    note: Two proceedings papers checked. The remaining accepted papers still need screening.
   - track: workshop
     state: source_mapped
     note: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.
   official_sources:
   - https://2025.ijcai.org/
   - https://www.ijcai.org/proceedings/2025/
-  notes: Zero official rows were screened; a 1,280-title secondary mirror was discovery only and cannot prove acceptance.
-    The official central track records, presentation metadata, workshop and special-program inventory, and accepted rosters
-    remain missing; main is not complete. main is represented in tracks_pending rather than tracks_checked.
+  - https://ijcai.org/proceedings/2025/834
+  - https://ijcai.org/proceedings/2025/1054
+  - https://2025.ijcai.org/author-presentation-requirements/
+  notes: Two targeted checks in the central proceedings. AlphaGAT is in the Main Track and the heuristic-guided portfolio
+    paper is in AI4Tech. The latter is identified by its special track in subvenue. The conference requires oral and
+    poster presentations for both tracks. Other proceedings and workshop records remain unscreened.
 - venue: WWW
   year: 2025
   status: pending
