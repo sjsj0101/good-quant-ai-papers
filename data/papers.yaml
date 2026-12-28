@@ -8,7 +8,7 @@
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/62694
-  paper_url: https://openreview.net/forum?id=eBM5ALLJNx
+  paper_url: https://proceedings.mlr.press/v306/hwang26j.html
   openreview_id: eBM5ALLJNx
   topics:
     - asset-allocation
@@ -16,8 +16,9 @@
     - risk-management
   summary: Learns multi-asset allocations end to end using path-signature features and a downside-risk objective.
   why_it_matters: Connects market-path geometry directly to portfolio decisions instead of optimizing an intermediate forecast loss.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 49209–49232. Earlier version: https://openreview.net/forum?id=eBM5ALLJNx"
 
 - id: 2026-icml-jeon-decision-focused-sparse-tangent
   title: Decision-focused Sparse Tangent Portfolio Optimization
@@ -32,7 +33,7 @@
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/64722
-  paper_url: https://openreview.net/forum?id=KV7XHF0IbK
+  paper_url: https://proceedings.mlr.press/v306/jeon26a.html
   openreview_id: KV7XHF0IbK
   topics:
     - asset-allocation
@@ -41,8 +42,9 @@
     - equities
   summary: Trains a return model through differentiable asset selection and sparse tangency-portfolio reoptimization.
   why_it_matters: Targets risk-adjusted portfolio quality under a fixed holding budget rather than forecast accuracy in isolation.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 51108–51125. Earlier version: https://openreview.net/forum?id=KV7XHF0IbK"
 
 - id: 2026-icml-yao-linearly-convergent-proximal
   title: A Linearly Convergent Proximal Subgradient Algorithm for Sparse Portfolio Optimization with Transaction Cost
@@ -54,7 +56,7 @@
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/60601
-  paper_url: https://openreview.net/forum?id=yZAo4TPqhE
+  paper_url: https://proceedings.mlr.press/v306/yao26s.html
   openreview_id: yZAo4TPqhE
   topics:
     - portfolio-optimization
@@ -62,8 +64,9 @@
     - risk-management
   summary: Solves transaction-cost-aware sparse online portfolios through a difference-of-convex reformulation and proximal updates.
   why_it_matters: Adds a convergence-backed route to controlling both turnover costs and the number of active positions.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 147788–147811. Earlier version: https://openreview.net/forum?id=yZAo4TPqhE"
 
 - id: 2026-icml-jajal-global-merger-arbitrage
   title: Global Merger-Arbitrage Forecasting with Language Models
@@ -79,53 +82,55 @@
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/60833
-  paper_url: https://icml.cc/virtual/2026/poster/60833
+  paper_url: https://proceedings.mlr.press/v306/jajal26a.html
   topics:
     - alpha-modeling
     - evaluation
   summary: Predicts announced merger outcomes for global merger-arbitrage selection and scores deal-closing probabilities with P&L-weighted Brier loss.
   why_it_matters: Aligns language-model probability forecasts with the economic impact of concrete merger-arbitrage decisions across more than 400 deals.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 50490–50514."
 
 - id: 2026-icml-chen-adversarially-robust-cvar
-  title: Adversarially Robust Control of Conditional Value-at-Risk via Kelly Conformal Inference
+  title: "Adversarially Robust Control of Conditional Value-at-Risk via Rockafellar-Uryasev Conformal Inference"
   authors:
     - Catherine Chen
     - Jingyan Shen
-    - Xinyu Yang
+    - Zhun Deng
     - Lihua Lei
   venue: ICML
   year: 2026
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/63594
-  paper_url: https://openreview.net/forum?id=Vhesstbfg6
+  paper_url: https://proceedings.mlr.press/v306/chen26ds.html
   openreview_id: Vhesstbfg6
   topics:
     - risk-management
     - evaluation
-  summary: Controls empirical conditional value-at-risk online with distribution-free guarantees under shifting or adversarial data.
+  summary: "The paper links online learning with the Rockafellar-Uryasev representation of conditional value-at-risk to track tail losses under changing or adversarial conditions."
   why_it_matters: Offers tail-risk safeguards for adaptive portfolio decisions without assuming a stationary return process.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 16581–16608. The proceedings record and published PDF list Zhun Deng as third author. The ICML poster lists Xinyu Yang. The poster and proceedings use Rockafellar-Uryasev in the title, previously cataloged with Kelly. Earlier version: https://openreview.net/forum?id=Vhesstbfg6"
 
 - id: 2026-icml-piao-marketsim-generative-agents
   title: "MarketSim: Simulating Stock Markets with Large-Scale Generative Agents"
   authors:
     - Jinghua Piao
-    - zhentao liu
+    - Zhentao Liu
     - Cheng Huang
-    - Huang Jiarui
+    - Jiarui Huang
     - Songwei Li
-    - Wang Ranran
+    - Ranran Wang
     - Yong Li
   venue: ICML
   year: 2026
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/65297
-  paper_url: https://openreview.net/forum?id=EzpJxPDqXB
+  paper_url: https://proceedings.mlr.press/v306/piao26b.html
   openreview_id: EzpJxPDqXB
   topics:
     - market-simulation
@@ -139,8 +144,9 @@
     - synthetic high-frequency market dynamics
   summary: Simulates stock-market dynamics through a large population of generative agents with heterogeneous behaviors.
   why_it_matters: Creates an experimental environment for studying emergent market outcomes and stress scenarios before live deployment.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 98730–98777. Author names follow the published PDF and proceedings record. Earlier version: https://openreview.net/forum?id=EzpJxPDqXB"
 
 - id: 2026-icml-pimparkhede-learning-esg-geometry
   title: Learning the ESG Geometry with Domain Aware Language Models
@@ -148,13 +154,13 @@
     - Kunal Pradeep Pimparkhede
     - Chirayu Chaurasia
     - Jatin Roy
-    - Mahesh Mohan Mohanachandran Radhamany
+    - Mahesh Mohan M R
   venue: ICML
   year: 2026
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/65502
-  paper_url: https://icml.cc/virtual/2026/poster/65502
+  paper_url: https://proceedings.mlr.press/v306/pimparkhede26a.html
   topics:
     - alternative-data
     - asset-allocation
@@ -164,8 +170,9 @@
     - portfolio rebalancing
   summary: Learns domain-aware ESG representations and uses latent-space search for asset selection and downstream portfolio rebalancing.
   why_it_matters: Connects unstructured sustainability information to explicit security-selection and portfolio-rebalancing decisions.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 98827–98844. Author names follow the published PDF and proceedings record."
 
 - id: 2026-icml-della-vecchia-error-propagation
   title: "Error Propagation in Dynamic Programming: From Stochastic Control to American Option Pricing"
@@ -177,7 +184,7 @@
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/65273
-  paper_url: https://icml.cc/virtual/2026/poster/65273
+  paper_url: https://proceedings.mlr.press/v306/della-vecchia26a.html
   topics:
     - derivatives
   data_frequency: not-applicable
@@ -185,8 +192,9 @@
     - American option pricing
   summary: Analyzes how approximation errors accumulate through dynamic programs, including learned American-option valuation schemes.
   why_it_matters: Clarifies when local model errors remain controlled in sequential pricing and exercise decisions.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 23637–23652."
 
 - id: 2026-icml-pachebat-tail-annealing
   title: Tail Annealing for Heavy-Tailed Flow Matching
@@ -197,7 +205,7 @@
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/60665
-  paper_url: https://arxiv.org/abs/2605.20068
+  paper_url: https://proceedings.mlr.press/v306/pachebat26a.html
   arxiv_id: "2605.20068"
   topics:
     - synthetic-data
@@ -214,8 +222,9 @@
     - Fama–French factors
   summary: Evaluates extreme-tail and CVaR99 fidelity on controlled heavy-tailed benchmarks, then validates generation on real Fama–French equity-factor returns.
   why_it_matters: Combining CVaR99 fidelity with Fama–French validation makes the generator directly relevant to tail-sensitive market-risk scenario analysis.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 95461–95478. Earlier version: https://arxiv.org/abs/2605.20068"
 
 - id: 2026-icml-linghu-penalty-black-box-qp
   title: A Penalty Approach For Differentiation Through Black-box Quadratic Programming Solvers
@@ -228,7 +237,7 @@
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/66543
-  paper_url: https://arxiv.org/abs/2602.14154
+  paper_url: https://proceedings.mlr.press/v306/linghu26b.html
   arxiv_id: "2602.14154"
   topics:
     - portfolio-optimization
@@ -238,25 +247,26 @@
     - multi-period portfolio optimization
   summary: Differentiates through black-box quadratic-program solvers using a smooth penalty surrogate and evaluates the method on multi-period portfolio optimization.
   why_it_matters: Connects solver-agnostic differentiation to a real portfolio decision while avoiding solver-specific KKT differentiation.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 75262–75277. Earlier version: https://arxiv.org/abs/2602.14154"
 
 - id: 2026-icml-yan-linear-constrained-neural-layers
   title: Design Linear Constrained Neural Layers with Implicit Convex Optimization
   authors:
     - Junchi Yan
-    - Liangliang Shi
     - Jiaxi Liu
+    - Yihui Tu
     - Fangyuan Zhou
     - Wenzheng Pan
     - Zhongteng Gui
-    - Yihui Tu
+    - Liangliang Shi
   venue: ICML
   year: 2026
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/64648
-  paper_url: https://openreview.net/forum?id=85vAL51Gmu
+  paper_url: https://proceedings.mlr.press/v306/yan26m.html
   openreview_id: 85vAL51Gmu
   topics:
     - asset-allocation
@@ -266,11 +276,12 @@
     - portfolio allocation with discrete constraints
   summary: Enforces general linear constraints through implicit convex neural layers and evaluates the resulting constrained predictor on real portfolio allocation.
   why_it_matters: Lets neural systems honor hard portfolio-allocation constraints through a differentiable optimization layer.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 143861–143885. The author order follows the published PDF and proceedings record. Earlier version: https://openreview.net/forum?id=85vAL51Gmu"
 
 - id: 2026-icml-ohnemus-loss-aware-dro
-  title: Loss-aware distributionally robust optimization via trainable optimal transport ambiguity sets
+  title: "Loss-Aware Distributionally Robust Optimization via Trainable Optimal Transport Ambiguity Sets"
   authors:
     - Jonas Ohnemus
     - Marta Fochesato
@@ -281,7 +292,7 @@
   track: main
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/64772
-  paper_url: https://arxiv.org/abs/2509.12689
+  paper_url: https://proceedings.mlr.press/v306/ohnemus26a.html
   arxiv_id: "2509.12689"
   topics:
     - portfolio-optimization
@@ -291,8 +302,9 @@
     - robust portfolio optimization
   summary: Learns loss-aware optimal-transport ambiguity sets end to end and tests whether they reduce conservatism in robust portfolio optimization.
   why_it_matters: Targets less conservative distributionally robust portfolio decisions by learning ambiguity sets for the downstream loss.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 94344–94382. Earlier version: https://arxiv.org/abs/2509.12689"
 
 - id: 2026-icml-kong-evaluating-finance-bias
   title: "Position: Evaluating LLMs in Finance Requires Explicit Bias Consideration"
@@ -304,7 +316,7 @@
     - Bradford Levy
     - Dhagash Mehta
     - Qingsong Wen
-    - CHANYEOL CHOI
+    - Chanyeol Choi
     - Yongjae Lee
     - Stefan Zohren
   venue: ICML
@@ -312,15 +324,16 @@
   track: position
   presentation: poster
   official_url: https://icml.cc/virtual/2026/poster/67204
-  paper_url: https://icml.cc/virtual/2026/poster/67204
+  paper_url: https://proceedings.mlr.press/v306/kong26i.html
   topics:
     - evaluation
     - financial-agents
   data_frequency: not-applicable
   summary: Argues that finance LLM evaluation must explicitly control look-ahead, survivorship, and trading-cost biases.
   why_it_matters: Point-in-time universes and realistic trading frictions determine whether reported forecasting and investment performance is valid.
-  status: accepted
-  verified_on: 2026-07-12
+  status: published
+  verified_on: "2026-12-28"
+  notes: "Published in PMLR 306, pp. 171089–171110."
 
 - id: 2026-icml-zhao-forecast-to-trade
   title: "Forecast-to-Trade: Hierarchical Reinforcement Learning for Decision-Aware Financial Forecasting"
@@ -4663,3 +4676,123 @@
   summary: The authors generate example portfolios with sector diversification and correlation constraints. An inverse reinforcement learning model learns a reward from these examples and uses a graph of stock relationships to select portfolio weights.
   why_it_matters: The approach makes the initial diversification assumptions explicit. The authors report higher risk-adjusted returns than the tested baselines. The results depend on the example strategies and may change under different trading constraints.
   notes: 'IJCAI 2025, Special Track on AI4Tech: AI Enabling Critical Technologies, pp. 9483–9491. The venue requires both oral and poster presentations for this track. Verified the proceedings abstract and DOI record. No independent backtest.'
+
+- id: 2025-ijcai-song-mstnn
+  title: Multi-Scale Temporal Neural Network for Stock Trend Prediction Enhanced by Temporal Hyepredge Learning
+  authors:
+  - 【20†Lingyun Song】
+  - 【21†Haodong Li】
+  - 【22†Siyu Chen】
+  - 【23†Xinbiao Gan】
+  - 【24†Binze Shi】
+  - 【25†Jie Ma】
+  - 【26†Yudai Pan】
+  - 【27†Xiaoqi Wang】
+  - 【28†Xuequn Shang】
+  venue: IJCAI
+  year: 2025
+  track: main
+  subvenue: Main Track
+  presentation: oral
+  official_url: https://ijcai.org/proceedings/2025/364
+  paper_url: https://ijcai.org/proceedings/2025/364
+  doi: 10.24963/ijcai.2025/364
+  code_url: https://github.com/sunlitsong/MSTNN
+  topics:
+  - financial-forecasting
+  - alpha-modeling
+  summary: MSTNN combines convolutions over periodic price patterns with a temporal hypergraph connecting stocks in the same industries. The authors report better direction classification on two US stock datasets.
+  why_it_matters: Direction forecasts can inform which stocks to buy or sell. The classification tests leave open how signal turnover and trading costs affect returns.
+  notes: IJCAI 2025, Main Track, pp. 3272–3280. The conference specifies oral and poster presentations. Checked the proceedings abstract and selected text. No independent backtest.
+  status: published
+  verified_on: '2026-12-28'
+- id: 2025-ijcai-lai-sparse-spectrum
+  title: Linear Trading Position with Sparse Spectrum
+  authors:
+  - 【20†Zhao-Rong Lai】
+  - 【21†Haisheng Yang】
+  venue: IJCAI
+  year: 2025
+  track: main
+  subvenue: Main Track
+  presentation: oral
+  official_url: https://ijcai.org/proceedings/2025/618
+  paper_url: https://ijcai.org/proceedings/2025/618
+  doi: 10.24963/ijcai.2025/618
+  topics:
+  - portfolio-optimization
+  - alpha-modeling
+  summary: The method learns how strongly to weight individual components of a signal matrix when translating forecasts into trading positions. The authors report robust results for a sparse weighting rule in their experiments.
+  why_it_matters: A portfolio manager can compare this approach with keeping a fixed number of principal portfolios. The choice affects how much exposure goes to each predictive direction.
+  notes: IJCAI 2025, Main Track, pp. 5554–5562. The conference specifies oral and poster presentations. Checked the proceedings abstract and selected text. No independent backtest.
+  status: published
+  verified_on: '2026-12-28'
+- id: 2025-ijcai-park-dynamic-higher-order
+  title: Dynamic Higher-Order Relations and Event-Driven Temporal Modeling for Stock Price Forecasting
+  authors:
+  - 【20†Kijeong Park】
+  - 【21†Sungchul Hong】
+  - 【22†Jong-June Jeon】
+  venue: IJCAI
+  year: 2025
+  track: main
+  subvenue: Main Track
+  presentation: oral
+  official_url: https://ijcai.org/proceedings/2025/673
+  paper_url: https://ijcai.org/proceedings/2025/673
+  doi: 10.24963/ijcai.2025/673
+  topics:
+  - financial-forecasting
+  - risk-management
+  summary: The model tracks changing groups of stocks with a dynamic hypergraph and uses a Hawkes process to represent bursts of simultaneous price moves. The authors evaluate both forecast quality and portfolio stability.
+  why_it_matters: When several holdings move together abruptly, a portfolio formed from individual stock forecasts can be concentrated in a single risk. The benchmarks give a way to test whether modeling these events affects portfolio stability.
+  notes: IJCAI 2025, Main Track, pp. 6048–6056. The conference specifies oral and poster presentations. Checked the proceedings abstract and selected text. No independent backtest.
+  status: published
+  verified_on: '2026-12-28'
+- id: 2025-ijcai-li-cograsp
+  title: 'COGRASP: Co-Occurrence Graph Based Stock Price Forecasting'
+  authors:
+  - 【20†Zhengze Li】
+  - 【21†Zilin Song】
+  - 【22†Tingting Yuan】
+  - 【23†Xiaoming Fu】
+  venue: IJCAI
+  year: 2025
+  track: main
+  subvenue: Main Track
+  presentation: oral
+  official_url: https://ijcai.org/proceedings/2025/837
+  paper_url: https://ijcai.org/proceedings/2025/837
+  doi: 10.24963/ijcai.2025/837
+  topics:
+  - financial-forecasting
+  - alpha-modeling
+  - alternative-data
+  summary: COGRASP links stocks mentioned together in text and combines forecasts across several time horizons. The authors report stronger correlations between signals and returns on their historical benchmarks.
+  why_it_matters: The graph offers a way to update the relationships used in stock ranking as new reports arrive. A trading test would need to respect the time each mention became available.
+  notes: IJCAI 2025, Main Track, pp. 7527–7535. The conference specifies oral and poster presentations. Checked the proceedings abstract and selected text. No independent backtest.
+  status: published
+  verified_on: '2026-12-28'
+- id: 2025-ijcai-liu-cavb
+  title: Asset Pricing with Contrastive Adversarial Variational Bayes
+  authors:
+  - 【20†Ruirui Liu】
+  - 【21†Huichou Huang】
+  - 【22†Johannes Ruf】
+  venue: IJCAI
+  year: 2025
+  track: main
+  subvenue: Main Track
+  presentation: oral
+  official_url: https://ijcai.org/proceedings/2025/842
+  paper_url: https://ijcai.org/proceedings/2025/842
+  doi: 10.24963/ijcai.2025/842
+  topics:
+  - factor-investing
+  - alpha-modeling
+  - portfolio-optimization
+  summary: The model uses adversarial estimation for latent factors and a contrastive objective for factor exposures conditioned on firm characteristics. The authors report higher Sharpe ratios after modeled costs for long-only and long-short portfolios.
+  why_it_matters: The portfolio tests connect cross-sectional pricing errors to decisions about which stocks to hold. Their interpretation depends on the return sample and the transaction cost assumptions.
+  notes: IJCAI 2025, Main Track, pp. 7572–7579. The conference specifies oral and poster presentations. Checked the proceedings abstract and selected text. No independent backtest.
+  status: published
+  verified_on: '2026-12-28'

@@ -4,17 +4,17 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-11-20
+**Checked on:** 2026-12-28
 
 **Cataloged eligible papers:** 21
 
 **Tracks checked:** Main · Workshop · Position
 
-**Tracks pending:** Main (partially screened: One additional proceedings paper verified in a targeted follow-up; the historical main-roster screening was not re-audited for present completeness.) · Workshop (partially screened: Workshop or organizer paper roster was partially screened but still has unresolved paper-level artifacts.) · Position (partially screened: Position-paper roster was partially screened but still has unresolved paper-level artifacts.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
+**Tracks pending:** Main (partially screened: Publication records checked for 13 cataloged main papers. The full roster has not been re-audited.) · Workshop (partially screened: Workshop or organizer paper roster was partially screened but still has unresolved paper-level artifacts.) · Position (partially screened: Position-paper roster was partially screened but still has unresolved paper-level artifacts.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
 
-**Official audit sources:** [Source 1](<https://icml.cc/Downloads/2026>) · [Source 2](<https://icml.cc/virtual/2026/papers.html>) · [Source 3](<https://icml.cc/virtual/2026/events/workshop>) · [Source 4](<https://icml.cc/virtual/2026/affinity_events>) · [Source 5](<https://icml.cc/virtual/2026/events/2026-Expo>) · [Source 6](<https://proceedings.mlr.press/v306/ma26m.html>)
+**Official audit sources:** [Source 1](<https://icml.cc/Downloads/2026>) · [Source 2](<https://icml.cc/virtual/2026/papers.html>) · [Source 3](<https://icml.cc/virtual/2026/events/workshop>) · [Source 4](<https://icml.cc/virtual/2026/affinity_events>) · [Source 5](<https://icml.cc/virtual/2026/events/2026-Expo>) · [Source 6](<https://proceedings.mlr.press/v306/ma26m.html>) · [Source 7](<https://proceedings.mlr.press/v306/hwang26j.html>) · [Source 8](<https://proceedings.mlr.press/v306/jeon26a.html>) · [Source 9](<https://proceedings.mlr.press/v306/yao26s.html>) · [Source 10](<https://proceedings.mlr.press/v306/jajal26a.html>) · [Source 11](<https://proceedings.mlr.press/v306/chen26ds.html>) · [Source 12](<https://proceedings.mlr.press/v306/piao26b.html>) · [Source 13](<https://proceedings.mlr.press/v306/pimparkhede26a.html>) · [Source 14](<https://proceedings.mlr.press/v306/della-vecchia26a.html>) · [Source 15](<https://proceedings.mlr.press/v306/pachebat26a.html>) · [Source 16](<https://proceedings.mlr.press/v306/linghu26b.html>) · [Source 17](<https://proceedings.mlr.press/v306/yan26m.html>) · [Source 18](<https://proceedings.mlr.press/v306/ohnemus26a.html>) · [Source 19](<https://proceedings.mlr.press/v306/kong26i.html>)
 
-**Coverage notes:** Earlier checkpoint reported screening 6,415 main and 213 Position poster records and cataloged twenty papers (12 main,one Position,seven workshop). This run adds DecoupledMarket from official PMLR proceedings, bringing the lower bound to 21 (13 main,one Position,seven workshop). The newly found omission means the historical screen must not be treated as a current exhaustive eligibility finding; main is retained as partial pending re-audit. The prior mapping of 44 workshop containers and missing complete rosters for 40 containers,plus affinity mappings,are not resolved by this one-paper check.
+**Coverage notes:** Earlier checkpoint reported screening 6,415 main and 213 Position poster records and cataloged twenty papers (12 main,one Position,seven workshop). This run adds DecoupledMarket from official PMLR proceedings, bringing the lower bound to 21 (13 main,one Position,seven workshop). The newly found omission means the historical screen must not be treated as a current exhaustive eligibility finding; main is retained as partial pending re-audit. The prior mapping of 44 workshop containers and missing complete rosters for 40 containers,plus affinity mappings,are not resolved by this one-paper check. In December, 12 existing main papers and one Position paper were matched to their posters and PMLR volume 306. The catalog now has publication records for all 13 main papers and the Position paper. Workshop statuses are unchanged.
 
 21 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
@@ -22,7 +22,7 @@
 
 ## Main Conference (13)
 
-### [A Linearly Convergent Proximal Subgradient Algorithm for Sparse Portfolio Optimization with Transaction Cost](<https://openreview.net/forum?id=yZAo4TPqhE>)
+### [A Linearly Convergent Proximal Subgradient Algorithm for Sparse Portfolio Optimization with Transaction Cost](<https://proceedings.mlr.press/v306/yao26s.html>)
 
 **Catalog ID:** 2026-icml-yao-linearly-convergent-proximal
 
@@ -32,7 +32,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Portfolio Optimization · Asset Allocation · Risk Management
 
@@ -44,11 +44,13 @@
 
 **Why it matters:** Adds a convergence-backed route to controlling both turnover costs and the number of active positions.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/60601>) · [Paper](<https://openreview.net/forum?id=yZAo4TPqhE>)
+**Notes:** Published in PMLR 306, pp. 147788–147811. Earlier version: https://openreview.net/forum?id=yZAo4TPqhE
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/60601>) · [Paper](<https://proceedings.mlr.press/v306/yao26s.html>)
 
 ---
 
-### [A Penalty Approach For Differentiation Through Black-box Quadratic Programming Solvers](<https://arxiv.org/abs/2602.14154>)
+### [A Penalty Approach For Differentiation Through Black-box Quadratic Programming Solvers](<https://proceedings.mlr.press/v306/linghu26b.html>)
 
 **Catalog ID:** 2026-icml-linghu-penalty-black-box-qp
 
@@ -58,7 +60,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Portfolio Optimization · Asset Allocation · Evaluation
 
@@ -72,21 +74,23 @@
 
 **Why it matters:** Connects solver-agnostic differentiation to a real portfolio decision while avoiding solver-specific KKT differentiation.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/66543>) · [Paper](<https://arxiv.org/abs/2602.14154>)
+**Notes:** Published in PMLR 306, pp. 75262–75277. Earlier version: https://arxiv.org/abs/2602.14154
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/66543>) · [Paper](<https://proceedings.mlr.press/v306/linghu26b.html>)
 
 ---
 
-### [Adversarially Robust Control of Conditional Value-at-Risk via Kelly Conformal Inference](<https://openreview.net/forum?id=Vhesstbfg6>)
+### [Adversarially Robust Control of Conditional Value-at-Risk via Rockafellar-Uryasev Conformal Inference](<https://proceedings.mlr.press/v306/chen26ds.html>)
 
 **Catalog ID:** 2026-icml-chen-adversarially-robust-cvar
 
-**Authors:** Catherine Chen, Jingyan Shen, Xinyu Yang, Lihua Lei
+**Authors:** Catherine Chen, Jingyan Shen, Zhun Deng, Lihua Lei
 
 **Venue / year:** ICML · 2026
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Risk Management · Evaluation
 
@@ -94,15 +98,17 @@
 
 **Identifiers:** OpenReview Vhesstbfg6
 
-**Focus:** Controls empirical conditional value-at-risk online with distribution-free guarantees under shifting or adversarial data.
+**Focus:** The paper links online learning with the Rockafellar-Uryasev representation of conditional value-at-risk to track tail losses under changing or adversarial conditions.
 
 **Why it matters:** Offers tail-risk safeguards for adaptive portfolio decisions without assuming a stationary return process.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/63594>) · [Paper](<https://openreview.net/forum?id=Vhesstbfg6>)
+**Notes:** Published in PMLR 306, pp. 16581–16608. The proceedings record and published PDF list Zhun Deng as third author. The ICML poster lists Xinyu Yang. The poster and proceedings use Rockafellar-Uryasev in the title, previously cataloged with Kelly. Earlier version: https://openreview.net/forum?id=Vhesstbfg6
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/63594>) · [Paper](<https://proceedings.mlr.press/v306/chen26ds.html>)
 
 ---
 
-### [Decision-focused Sparse Tangent Portfolio Optimization](<https://openreview.net/forum?id=KV7XHF0IbK>)
+### [Decision-focused Sparse Tangent Portfolio Optimization](<https://proceedings.mlr.press/v306/jeon26a.html>)
 
 **Catalog ID:** 2026-icml-jeon-decision-focused-sparse-tangent
 
@@ -112,7 +118,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Asset Allocation · Portfolio Optimization
 
@@ -124,21 +130,23 @@
 
 **Why it matters:** Targets risk-adjusted portfolio quality under a fixed holding budget rather than forecast accuracy in isolation.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/64722>) · [Paper](<https://openreview.net/forum?id=KV7XHF0IbK>)
+**Notes:** Published in PMLR 306, pp. 51108–51125. Earlier version: https://openreview.net/forum?id=KV7XHF0IbK
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/64722>) · [Paper](<https://proceedings.mlr.press/v306/jeon26a.html>)
 
 ---
 
-### [Design Linear Constrained Neural Layers with Implicit Convex Optimization](<https://openreview.net/forum?id=85vAL51Gmu>)
+### [Design Linear Constrained Neural Layers with Implicit Convex Optimization](<https://proceedings.mlr.press/v306/yan26m.html>)
 
 **Catalog ID:** 2026-icml-yan-linear-constrained-neural-layers
 
-**Authors:** Junchi Yan, Liangliang Shi, Jiaxi Liu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Yihui Tu
+**Authors:** Junchi Yan, Jiaxi Liu, Yihui Tu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Liangliang Shi
 
 **Venue / year:** ICML · 2026
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Asset Allocation · Portfolio Optimization · Evaluation
 
@@ -152,11 +160,13 @@
 
 **Why it matters:** Lets neural systems honor hard portfolio-allocation constraints through a differentiable optimization layer.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/64648>) · [Paper](<https://openreview.net/forum?id=85vAL51Gmu>)
+**Notes:** Published in PMLR 306, pp. 143861–143885. The author order follows the published PDF and proceedings record. Earlier version: https://openreview.net/forum?id=85vAL51Gmu
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/64648>) · [Paper](<https://proceedings.mlr.press/v306/yan26m.html>)
 
 ---
 
-### [Error Propagation in Dynamic Programming: From Stochastic Control to American Option Pricing](<https://icml.cc/virtual/2026/poster/65273>)
+### [Error Propagation in Dynamic Programming: From Stochastic Control to American Option Pricing](<https://proceedings.mlr.press/v306/della-vecchia26a.html>)
 
 **Catalog ID:** 2026-icml-della-vecchia-error-propagation
 
@@ -166,7 +176,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Derivatives
 
@@ -178,7 +188,9 @@
 
 **Why it matters:** Clarifies when local model errors remain controlled in sequential pricing and exercise decisions.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/65273>) · [Paper](<https://icml.cc/virtual/2026/poster/65273>)
+**Notes:** Published in PMLR 306, pp. 23637–23652.
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/65273>) · [Paper](<https://proceedings.mlr.press/v306/della-vecchia26a.html>)
 
 ---
 
@@ -210,7 +222,7 @@
 
 ---
 
-### [Global Merger-Arbitrage Forecasting with Language Models](<https://icml.cc/virtual/2026/poster/60833>)
+### [Global Merger-Arbitrage Forecasting with Language Models](<https://proceedings.mlr.press/v306/jajal26a.html>)
 
 **Catalog ID:** 2026-icml-jajal-global-merger-arbitrage
 
@@ -220,7 +232,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Alpha Modeling · Evaluation
 
@@ -230,21 +242,23 @@
 
 **Why it matters:** Aligns language-model probability forecasts with the economic impact of concrete merger-arbitrage decisions across more than 400 deals.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/60833>) · [Paper](<https://icml.cc/virtual/2026/poster/60833>)
+**Notes:** Published in PMLR 306, pp. 50490–50514.
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/60833>) · [Paper](<https://proceedings.mlr.press/v306/jajal26a.html>)
 
 ---
 
-### [Learning the ESG Geometry with Domain Aware Language Models](<https://icml.cc/virtual/2026/poster/65502>)
+### [Learning the ESG Geometry with Domain Aware Language Models](<https://proceedings.mlr.press/v306/pimparkhede26a.html>)
 
 **Catalog ID:** 2026-icml-pimparkhede-learning-esg-geometry
 
-**Authors:** Kunal Pradeep Pimparkhede, Chirayu Chaurasia, Jatin Roy, Mahesh Mohan Mohanachandran Radhamany
+**Authors:** Kunal Pradeep Pimparkhede, Chirayu Chaurasia, Jatin Roy, Mahesh Mohan M R
 
 **Venue / year:** ICML · 2026
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Alternative Data · Asset Allocation · Alpha Modeling
 
@@ -256,11 +270,13 @@
 
 **Why it matters:** Connects unstructured sustainability information to explicit security-selection and portfolio-rebalancing decisions.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/65502>) · [Paper](<https://icml.cc/virtual/2026/poster/65502>)
+**Notes:** Published in PMLR 306, pp. 98827–98844. Author names follow the published PDF and proceedings record.
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/65502>) · [Paper](<https://proceedings.mlr.press/v306/pimparkhede26a.html>)
 
 ---
 
-### [Loss-aware distributionally robust optimization via trainable optimal transport ambiguity sets](<https://arxiv.org/abs/2509.12689>)
+### [Loss-Aware Distributionally Robust Optimization via Trainable Optimal Transport Ambiguity Sets](<https://proceedings.mlr.press/v306/ohnemus26a.html>)
 
 **Catalog ID:** 2026-icml-ohnemus-loss-aware-dro
 
@@ -270,7 +286,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Portfolio Optimization · Risk Management · Evaluation
 
@@ -284,21 +300,23 @@
 
 **Why it matters:** Targets less conservative distributionally robust portfolio decisions by learning ambiguity sets for the downstream loss.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/64772>) · [Paper](<https://arxiv.org/abs/2509.12689>)
+**Notes:** Published in PMLR 306, pp. 94344–94382. Earlier version: https://arxiv.org/abs/2509.12689
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/64772>) · [Paper](<https://proceedings.mlr.press/v306/ohnemus26a.html>)
 
 ---
 
-### [MarketSim: Simulating Stock Markets with Large-Scale Generative Agents](<https://openreview.net/forum?id=EzpJxPDqXB>)
+### [MarketSim: Simulating Stock Markets with Large-Scale Generative Agents](<https://proceedings.mlr.press/v306/piao26b.html>)
 
 **Catalog ID:** 2026-icml-piao-marketsim-generative-agents
 
-**Authors:** Jinghua Piao, zhentao liu, Cheng Huang, Huang Jiarui, Songwei Li, Wang Ranran, Yong Li
+**Authors:** Jinghua Piao, Zhentao Liu, Cheng Huang, Jiarui Huang, Songwei Li, Ranran Wang, Yong Li
 
 **Venue / year:** ICML · 2026
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Market Simulation · Synthetic Data · Financial Agents
 
@@ -312,11 +330,13 @@
 
 **Why it matters:** Creates an experimental environment for studying emergent market outcomes and stress scenarios before live deployment.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/65297>) · [Paper](<https://openreview.net/forum?id=EzpJxPDqXB>)
+**Notes:** Published in PMLR 306, pp. 98730–98777. Author names follow the published PDF and proceedings record. Earlier version: https://openreview.net/forum?id=EzpJxPDqXB
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/65297>) · [Paper](<https://proceedings.mlr.press/v306/piao26b.html>)
 
 ---
 
-### [Signature-Informed Transformer for Asset Allocation](<https://openreview.net/forum?id=eBM5ALLJNx>)
+### [Signature-Informed Transformer for Asset Allocation](<https://proceedings.mlr.press/v306/hwang26j.html>)
 
 **Catalog ID:** 2026-icml-hwang-signature-informed-transformer
 
@@ -326,7 +346,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Asset Allocation · Portfolio Optimization · Risk Management
 
@@ -338,11 +358,13 @@
 
 **Why it matters:** Connects market-path geometry directly to portfolio decisions instead of optimizing an intermediate forecast loss.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/62694>) · [Paper](<https://openreview.net/forum?id=eBM5ALLJNx>)
+**Notes:** Published in PMLR 306, pp. 49209–49232. Earlier version: https://openreview.net/forum?id=eBM5ALLJNx
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/62694>) · [Paper](<https://proceedings.mlr.press/v306/hwang26j.html>)
 
 ---
 
-### [Tail Annealing for Heavy-Tailed Flow Matching](<https://arxiv.org/abs/2605.20068>)
+### [Tail Annealing for Heavy-Tailed Flow Matching](<https://proceedings.mlr.press/v306/pachebat26a.html>)
 
 **Catalog ID:** 2026-icml-pachebat-tail-annealing
 
@@ -352,7 +374,7 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Synthetic Data · Risk Management · Evaluation
 
@@ -370,23 +392,25 @@
 
 **Why it matters:** Combining CVaR99 fidelity with Fama–French validation makes the generator directly relevant to tail-sensitive market-risk scenario analysis.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/60665>) · [Paper](<https://arxiv.org/abs/2605.20068>)
+**Notes:** Published in PMLR 306, pp. 95461–95478. Earlier version: https://arxiv.org/abs/2605.20068
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/60665>) · [Paper](<https://proceedings.mlr.press/v306/pachebat26a.html>)
 
 ---
 
 ## Position Papers (1)
 
-### [Position: Evaluating LLMs in Finance Requires Explicit Bias Consideration](<https://icml.cc/virtual/2026/poster/67204>)
+### [Position: Evaluating LLMs in Finance Requires Explicit Bias Consideration](<https://proceedings.mlr.press/v306/kong26i.html>)
 
 **Catalog ID:** 2026-icml-kong-evaluating-finance-bias
 
-**Authors:** Yaxuan Kong, Hoyoung Lee, Yoontae Hwang, Alejandro Lopez-Lira, Bradford Levy, Dhagash Mehta, Qingsong Wen, CHANYEOL CHOI, Yongjae Lee, Stefan Zohren
+**Authors:** Yaxuan Kong, Hoyoung Lee, Yoontae Hwang, Alejandro Lopez-Lira, Bradford Levy, Dhagash Mehta, Qingsong Wen, Chanyeol Choi, Yongjae Lee, Stefan Zohren
 
 **Venue / year:** ICML · 2026
 
 **Track / presentation:** Position · Poster
 
-**Status / verified:** Accepted · 2026-07-12
+**Status / verified:** Published · 2026-12-28
 
 **Topics:** Evaluation · Financial Agents
 
@@ -396,7 +420,9 @@
 
 **Why it matters:** Point-in-time universes and realistic trading frictions determine whether reported forecasting and investment performance is valid.
 
-**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/67204>) · [Paper](<https://icml.cc/virtual/2026/poster/67204>)
+**Notes:** Published in PMLR 306, pp. 171089–171110.
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/67204>) · [Paper](<https://proceedings.mlr.press/v306/kong26i.html>)
 
 ---
 

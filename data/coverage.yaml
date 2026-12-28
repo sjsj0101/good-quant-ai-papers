@@ -1,7 +1,7 @@
 - venue: ICML
   year: 2026
   status: pending
-  checked_on: '2026-11-20'
+  checked_on: '2026-12-28'
   eligible_paper_count: 21
   tracks_checked:
   - main
@@ -10,8 +10,7 @@
   tracks_pending:
   - track: main
     state: partial
-    note: One additional proceedings paper verified in a targeted follow-up; the historical main-roster screening was not
-      re-audited for present completeness.
+    note: Publication records checked for 13 cataloged main papers. The full roster has not been re-audited.
   - track: workshop
     state: partial
     note: Workshop or organizer paper roster was partially screened but still has unresolved paper-level artifacts.
@@ -28,11 +27,27 @@
   - https://icml.cc/virtual/2026/affinity_events
   - https://icml.cc/virtual/2026/events/2026-Expo
   - https://proceedings.mlr.press/v306/ma26m.html
-  notes: Earlier checkpoint reported screening 6,415 main and 213 Position poster records and cataloged twenty papers (12
-    main,one Position,seven workshop). This run adds DecoupledMarket from official PMLR proceedings, bringing the lower bound
-    to 21 (13 main,one Position,seven workshop). The newly found omission means the historical screen must not be treated
-    as a current exhaustive eligibility finding; main is retained as partial pending re-audit. The prior mapping of 44 workshop
-    containers and missing complete rosters for 40 containers,plus affinity mappings,are not resolved by this one-paper check.
+  - https://proceedings.mlr.press/v306/hwang26j.html
+  - https://proceedings.mlr.press/v306/jeon26a.html
+  - https://proceedings.mlr.press/v306/yao26s.html
+  - https://proceedings.mlr.press/v306/jajal26a.html
+  - https://proceedings.mlr.press/v306/chen26ds.html
+  - https://proceedings.mlr.press/v306/piao26b.html
+  - https://proceedings.mlr.press/v306/pimparkhede26a.html
+  - https://proceedings.mlr.press/v306/della-vecchia26a.html
+  - https://proceedings.mlr.press/v306/pachebat26a.html
+  - https://proceedings.mlr.press/v306/linghu26b.html
+  - https://proceedings.mlr.press/v306/yan26m.html
+  - https://proceedings.mlr.press/v306/ohnemus26a.html
+  - https://proceedings.mlr.press/v306/kong26i.html
+  notes: Earlier checkpoint reported screening 6,415 main and 213 Position poster records and cataloged twenty papers
+    (12 main,one Position,seven workshop). This run adds DecoupledMarket from official PMLR proceedings, bringing the
+    lower bound to 21 (13 main,one Position,seven workshop). The newly found omission means the historical screen must
+    not be treated as a current exhaustive eligibility finding; main is retained as partial pending re-audit. The prior
+    mapping of 44 workshop containers and missing complete rosters for 40 containers,plus affinity mappings,are not resolved
+    by this one-paper check. In December, 12 existing main papers and one Position paper were matched to their posters
+    and PMLR volume 306. The catalog now has publication records for all 13 main papers and the Position paper. Workshop
+    statuses are unchanged.
 - venue: NeurIPS
   year: 2026
   status: pending
@@ -435,14 +450,14 @@
 - venue: IJCAI
   year: 2025
   status: pending
-  checked_on: '2026-12-27'
-  eligible_paper_count: 2
+  checked_on: '2026-12-28'
+  eligible_paper_count: 7
   tracks_checked:
   - main
   tracks_pending:
   - track: main
     state: partial
-    note: Two proceedings papers checked. The remaining accepted papers still need screening.
+    note: Targeted screening of six main papers and one AI4Tech paper. Other accepted papers remain to be checked.
   - track: workshop
     state: source_mapped
     note: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.
@@ -452,9 +467,13 @@
   - https://ijcai.org/proceedings/2025/834
   - https://ijcai.org/proceedings/2025/1054
   - https://2025.ijcai.org/author-presentation-requirements/
-  notes: Two targeted checks in the central proceedings. AlphaGAT is in the Main Track and the heuristic-guided portfolio
-    paper is in AI4Tech. The latter is identified by its special track in subvenue. The conference requires oral and
-    poster presentations for both tracks. Other proceedings and workshop records remain unscreened.
+  - https://ijcai.org/proceedings/2025/364
+  - https://ijcai.org/proceedings/2025/618
+  - https://ijcai.org/proceedings/2025/673
+  - https://ijcai.org/proceedings/2025/837
+  - https://ijcai.org/proceedings/2025/842
+  notes: Seven papers checked in the proceedings, six in the Main Track and one in AI4Tech. This update covers stock
+    forecasting, signal allocation and asset pricing. The remaining proceedings and workshops still require screening.
 - venue: WWW
   year: 2025
   status: pending

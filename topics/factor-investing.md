@@ -2,7 +2,7 @@
 
 # Factor Investing
 
-8 verified papers tagged `factor-investing`.
+9 verified papers tagged `factor-investing`.
 
 [← Back to the main index](../README.md)
 
@@ -12,6 +12,7 @@
 | [Dual-Adversarial Dynamic Variational Asset Pricing with Adaptive Spatio-Temporal Feature Clustering for Portfolio Recommendation](<https://ijcai.org/proceedings/2026/288>)<br><sub>Yupeng Fang, Ruirui Liu, Xinyu Xia, Huichou Huang, Johannes Ruf, Qingyao Wu</sub> | [IJCAI 2026](<../papers/2026/ijcai.md>) | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Learns dynamic risk factors and exposures with variational, adversarial, and spatio-temporal components in a joint asset-pricing and portfolio-recommendation model. |
 | [Vector-Quantized Discrete Latent Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction for Portfolio Construction](<https://ijcai.org/proceedings/2026/492>)<br><sub>Namhyoung Kim, Jae Wook Song</sub> | [IJCAI 2026](<../papers/2026/ijcai.md>) | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Combines prior factors, vector-quantized latent factors, and regime-conditioned experts to rank CSI 300 and S&amp;P 500 stocks and evaluate constructed portfolios. |
 | [AlphaAgent: LLM-Driven Alpha Mining with Regularized Exploration to Counteract Alpha Decay](<https://doi.org/10.1145/3711896.3736838>)<br><sub>Ziyi Tang, Zechuan Chen, Jiarui Yang, Jiayao Mai, Yongsen Zheng, Keze Wang, Jinrui Chen, Liang Lin</sub> | [KDD 2025](<../papers/2025/kdd.md>) | Main<br><sub>Not Specified</sub><br><sub>Research Track</sub> | Builds an autonomous LLM-agent framework for generating, testing, and regularizing alpha factors to reduce crowding and decay. |
+| [Asset Pricing with Contrastive Adversarial Variational Bayes](<https://ijcai.org/proceedings/2025/842>)<br><sub>【20†Ruirui Liu】, 【21†Huichou Huang】, 【22†Johannes Ruf】</sub> | [IJCAI 2025](<../papers/2025/ijcai.md>) | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | The model uses adversarial estimation for latent factors and a contrastive objective for factor exposures conditioned on firm characteristics. The authors report higher Sharpe ratios after modeled costs for long-only and long-short portfolios. |
 | [RSAP-DFM: Regime-Shifting Adaptive Posterior Dynamic Factor Model for Stock Returns Prediction](<https://www.ijcai.org/proceedings/2024/676>)<br><sub>Quanzhou Xiang, Zhan Chen, Qi Sun, Rujun Jiang</sub> | [IJCAI 2024](<../papers/2024/ijcai.md>) | Main<br><sub>Not Specified</sub> | Adapts a dynamic stock-return factor model when latent market regimes shift. |
 | [Augmenting Equity Factor Investing with Global Macro Regimes](<https://doi.org/10.1145/3677052.3698620>)<br><sub>Dmitriy Nuriyev, Songyun Duan, Lingjie Yi</sub> | [ACM ICAIF 2024](<../papers/2024/acm-icaif.md>) | Main<br><sub>Poster</sub> | Conditions equity-factor strategies on learned global macroeconomic regimes. |
 | [NeuralFactors: A Novel Factor Learning Approach to Generative Modeling of Equities](<https://doi.org/10.1145/3677052.3698647>)<br><sub>Achintya Gopal</sub> | [ACM ICAIF 2024](<../papers/2024/acm-icaif.md>) | Main<br><sub>Not Specified</sub> | Learns latent equity factors inside a generative model of cross-sectional return behavior. |

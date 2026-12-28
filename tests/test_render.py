@@ -99,7 +99,7 @@ class ReadmeRenderingTests(unittest.TestCase):
 
         self.assertIn(
             "[Signature-Informed Transformer for Asset Allocation]"
-            "(<https://openreview.net/forum?id=eBM5ALLJNx>)",
+            "(<https://proceedings.mlr.press/v306/hwang26j.html>)",
             rendered,
         )
         self.assertIn("<sub>Yoontae Hwang, Stefan Zohren</sub>", rendered)
