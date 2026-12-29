@@ -705,8 +705,9 @@
     - arbitrage trade and profit estimation
   summary: Uses hidden Markov models to characterize CEX-DEX price gaps and estimate arbitrage-trade counts and profits in Ethereum markets.
   why_it_matters: Measures cross-venue crypto arbitrage opportunities and their economic value.
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "Proceedings of the ACM Web Conference 2026, starting on p. 63. The published contents confirm the byline and DOI. The official acceptance list identifies the track."
+  status: published
+  verified_on: "2026-12-29"
 
 - id: 2026-www-chen-liquiditypool
   title: "LiquidityPool: Game-Theoretic Analysis of Stakeholder Revenue in Ranking-Dependent DeFi"
@@ -731,8 +732,9 @@
     - stakeholder revenue analysis
   summary: Analyzes how a ranking-dependent DeFi pooling mechanism changes participant revenue, concentration, welfare, and access on Ethereum.
   why_it_matters: Provides a market-structure analysis of fund participation and revenue distribution in a crypto protocol.
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "Proceedings of the ACM Web Conference 2026, starting on p. 111. The published contents confirm the byline and DOI. The official acceptance list identifies the track."
+  status: published
+  verified_on: "2026-12-29"
 
 - id: 2026-www-luo-meme-coin-copy-trading
   title: "Resisting Manipulative Bots in Meme Coin Copy Trading: A Multi-Agent Approach with Chain-of-Thought Reasoning"
@@ -747,7 +749,7 @@
   subvenue: Security and Privacy
   presentation: not-specified
   official_url: https://github.com/thewebconf2026/www2026/blob/beba571d4f3056bb2e137d245802b3c3ebf235eb/accepted/Accepted%20papers%20-%20Main%20proceedings%20-%20Main%20Research%20track%20-%20rfp.csv#L523
-  paper_url: https://arxiv.org/abs/2601.08641
+  paper_url: https://doi.org/10.1145/3774904.3792635
   arxiv_id: "2601.08641"
   doi: 10.1145/3774904.3792635
   topics:
@@ -762,8 +764,9 @@
     - realized-return evaluation
   summary: Develops a multi-agent defense for meme-coin copy trading and evaluates trading returns under manipulative bots and market frictions.
   why_it_matters: Tests whether an automated trading decision can remain economically robust to adversarial manipulation.
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "Proceedings of the ACM Web Conference 2026, starting on p. 3414. The published contents confirm the byline and DOI. The official acceptance list identifies the track. Preprint: https://arxiv.org/abs/2601.08641"
+  status: published
+  verified_on: "2026-12-29"
 
 - id: 2026-www-qian-when-agents-trade
   title: "When Agents Trade: Live Multi-Market Trading Arena for LLM Agents"
@@ -791,7 +794,7 @@
   subvenue: Industry
   presentation: not-specified
   official_url: https://github.com/thewebconf2026/www2026/blob/beba571d4f3056bb2e137d245802b3c3ebf235eb/accepted/Accepted%20papers%20-%20Main%20proceedings%20-%20Industry.csv#L15
-  paper_url: https://arxiv.org/abs/2510.11695
+  paper_url: https://doi.org/10.1145/3774904.3792821
   arxiv_id: "2510.11695"
   topics:
     - financial-agents
@@ -805,9 +808,10 @@
     - LLM trading-agent evaluation
   summary: Builds a live arena that continuously evaluates LLM agents making stock and cryptocurrency trades under distinct risk styles.
   why_it_matters: Moves financial-agent evaluation from static answers to realized multi-market trading decisions and outcomes.
-  notes: The official accepted title and author order differ from the later arXiv title and order; this record preserves the conference CSV metadata.
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "Proceedings of the ACM Web Conference 2026, starting on p. 7833. The published contents confirm the byline and DOI. The official acceptance list identifies the track. The later arXiv title and author order differ. This entry follows the proceedings. Preprint: https://arxiv.org/abs/2510.11695"
+  doi: 10.1145/3774904.3792821
+  status: published
+  verified_on: "2026-12-29"
 
 - id: 2026-www-cao-financial-wind-tunnel
   title: "Financial Wind Tunnel: A Retrieval-Augmented Market Simulator"
@@ -824,7 +828,7 @@
   subvenue: Industry
   presentation: not-specified
   official_url: https://github.com/thewebconf2026/www2026/blob/beba571d4f3056bb2e137d245802b3c3ebf235eb/accepted/Accepted%20papers%20-%20Main%20proceedings%20-%20Industry.csv#L38
-  paper_url: https://arxiv.org/abs/2503.17909
+  paper_url: https://doi.org/10.1145/3774904.3792839
   arxiv_id: "2503.17909"
   topics:
     - market-simulation
@@ -838,8 +842,10 @@
     - risk-aware downstream optimization
   summary: Generates controllable cross-frequency market scenarios and uses them to stress-test and optimize downstream quantitative models under return and risk objectives.
   why_it_matters: Provides decision-relevant synthetic scenarios for robustness testing and risk-aware model selection.
-  status: accepted
-  verified_on: 2026-07-12
+  doi: 10.1145/3774904.3792839
+  notes: "Proceedings of the ACM Web Conference 2026, starting on p. 8083. The published contents confirm the byline and DOI. The official acceptance list identifies the track. Preprint: https://arxiv.org/abs/2503.17909"
+  status: published
+  verified_on: "2026-12-29"
 
 - id: 2026-www-liu-liquidity-fragility-amms
   title: "Structure Over Scale: Diagnosing Liquidity Fragility in Concentrated-Liquidity AMMs"
@@ -856,7 +862,7 @@
   subvenue: Short Papers
   presentation: not-specified
   official_url: https://github.com/thewebconf2026/www2026/blob/beba571d4f3056bb2e137d245802b3c3ebf235eb/accepted/Accepted%20papers%20-%20Main%20proceedings%20-%20Short%20Papers.csv#L24
-  paper_url: https://github.com/thewebconf2026/www2026/blob/beba571d4f3056bb2e137d245802b3c3ebf235eb/accepted/Accepted%20papers%20-%20Main%20proceedings%20-%20Short%20Papers.csv#L24
+  paper_url: https://doi.org/10.1145/3774904.3792867
   topics:
     - market-microstructure
     - risk-management
@@ -866,9 +872,10 @@
     - concentrated-liquidity AMM fragility diagnosis
   summary: Diagnoses structural sources of liquidity fragility in concentrated-liquidity automated market makers.
   why_it_matters: Identifies crypto market-design conditions that affect liquidity resilience and market risk.
-  notes: The official accepted-paper ID is srp228; no standalone public manuscript or identifier was verified.
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "Proceedings of the ACM Web Conference 2026, starting on p. 8389. The published contents confirm the byline and DOI. The official acceptance list identifies the track. Short paper srp228. The author-hosted proceedings PDF confirms the DOI."
+  doi: 10.1145/3774904.3792867
+  status: published
+  verified_on: "2026-12-29"
 
 - id: 2026-www-faiz-atomic-arbitrage
   title: Learning-Based Optimization of Atomic Arbitrage in Decentralized Financial Systems
@@ -896,9 +903,9 @@
     - decentralized trade execution
   summary: Applies learning-based optimization to atomic arbitrage decisions in decentralized financial systems.
   why_it_matters: Directly optimizes an executable DeFi trading strategy rather than merely describing protocol activity.
-  notes: The official workshop-paper ID is wk2397s; the DOI is an identifier, while acceptance is proved by the immutable official CSV row.
-  status: accepted
-  verified_on: 2026-07-12
+  notes: "Included in the Companion Proceedings of the ACM Web Conference 2026, pp. 1577–1581. The ACM deposit confirms the DOI and authors. The conference workshop roster identifies wk2397s as a ZABAPAD paper."
+  status: published
+  verified_on: "2026-12-29"
 
 - id: 2025-icml-yang-hyperiv
   title: "HyperIV: Real-time Implied Volatility Smoothing"

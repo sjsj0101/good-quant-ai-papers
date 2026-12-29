@@ -189,7 +189,7 @@
 - venue: WWW
   year: 2026
   status: pending
-  checked_on: 2026-07-12
+  checked_on: '2026-12-29'
   eligible_paper_count: 7
   tracks_checked:
   - main
@@ -212,9 +212,18 @@
   - https://github.com/thewebconf2026/www2026/blob/beba571d4f3056bb2e137d245802b3c3ebf235eb/program/history-of-web.html
   - https://prompteng-ws.github.io/2026/
   - https://webst2026.netlify.app/
-  notes: All 1,198 official paper rows were screened and seven eligible papers were cataloged. The accepted Resource roster,
-    special and Health paper mappings, and the PromptEng and WebST workshop programs remain unresolved. Workshop is omitted
-    from tracks_checked despite one cataloged workshop record because the workshop universe remains incomplete.
+  - https://doi.org/10.1145/3774904.3792185
+  - https://doi.org/10.1145/3774904.3792260
+  - https://doi.org/10.1145/3774904.3792635
+  - https://doi.org/10.1145/3774904.3792821
+  - https://doi.org/10.1145/3774904.3792839
+  - https://doi.org/10.1145/3774904.3792867
+  - https://doi.org/10.1145/3774905.3794707
+  notes: All 1,198 official paper rows were screened and seven eligible papers were cataloged. The accepted Resource
+    roster, special and Health paper mappings, and the PromptEng and WebST workshop programs remain unresolved. Workshop
+    is omitted from tracks_checked despite one cataloged workshop record because the workshop universe remains incomplete.
+    On 2026-12-29 the seven cataloged records were matched to ACM publications. Six appear in the main proceedings and
+    one workshop paper appears in the companion volume. This check does not extend roster coverage.
 - venue: WSDM
   year: 2026
   status: pending
