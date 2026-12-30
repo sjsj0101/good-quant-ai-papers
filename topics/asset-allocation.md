@@ -2,7 +2,7 @@
 
 # Asset Allocation
 
-31 verified papers tagged `asset-allocation`.
+32 verified papers tagged `asset-allocation`.
 
 [← Back to the main index](../README.md)
 
@@ -10,6 +10,7 @@
 | --- | --- | --- | --- |
 | [A Linearly Convergent Proximal Subgradient Algorithm for Sparse Portfolio Optimization with Transaction Cost](<https://proceedings.mlr.press/v306/yao26s.html>)<br><sub>Xiaoting Yao, Na Zhang</sub> | [ICML 2026](<../papers/2026/icml.md>) | Main<br><sub>Poster</sub> | Solves transaction-cost-aware sparse online portfolios through a difference-of-convex reformulation and proximal updates. |
 | [A Penalty Approach For Differentiation Through Black-box Quadratic Programming Solvers](<https://proceedings.mlr.press/v306/linghu26b.html>)<br><sub>Yuxuan Linghu, Zhiyuan Liu, Qi Deng</sub> | [ICML 2026](<../papers/2026/icml.md>) | Main<br><sub>Poster</sub> | Differentiates through black-box quadratic-program solvers using a smooth penalty surrogate and evaluates the method on multi-period portfolio optimization. |
+| [BizFinBench.v2: Towards Reliable LLMs in Finance via Real-User Data and Offline/Online Bilingual Evaluation](<https://proceedings.mlr.press/v306/guo26ah.html>)<br><sub>Xin Guo, Rongjunchen Zhang, Guilong Lu, Xuntao Guo, Jia Shuai, Zhi Yang, Liwen Zhang</sub> | [ICML 2026](<../papers/2026/icml.md>) | Main<br><sub>Poster</sub> | BizFinBench.v2 pairs offline financial questions with online stock prediction and portfolio allocation tasks. The authors compare simulated portfolio returns, drawdowns and risk-adjusted performance across models and baselines. |
 | [Decision-focused Sparse Tangent Portfolio Optimization](<https://proceedings.mlr.press/v306/jeon26a.html>)<br><sub>Haeun Jeon, Seunghoon Choi, Hyunglip Bae, Yongjae Lee, Woo Chang Kim</sub> | [ICML 2026](<../papers/2026/icml.md>) | Main<br><sub>Poster</sub> | Trains a return model through differentiable asset selection and sparse tangency-portfolio reoptimization. |
 | [Design Linear Constrained Neural Layers with Implicit Convex Optimization](<https://proceedings.mlr.press/v306/yan26m.html>)<br><sub>Junchi Yan, Jiaxi Liu, Yihui Tu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Liangliang Shi</sub> | [ICML 2026](<../papers/2026/icml.md>) | Main<br><sub>Poster</sub> | Enforces general linear constraints through implicit convex neural layers and evaluates the resulting constrained predictor on real portfolio allocation. |
 | [Learning the ESG Geometry with Domain Aware Language Models](<https://proceedings.mlr.press/v306/pimparkhede26a.html>)<br><sub>Kunal Pradeep Pimparkhede, Chirayu Chaurasia, Jatin Roy, Mahesh Mohan M R</sub> | [ICML 2026](<../papers/2026/icml.md>) | Main<br><sub>Poster</sub> | Learns domain-aware ESG representations and uses latent-space search for asset selection and downstream portfolio rebalancing. |

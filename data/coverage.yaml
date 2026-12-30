@@ -1,8 +1,8 @@
 - venue: ICML
   year: 2026
   status: pending
-  checked_on: '2026-12-28'
-  eligible_paper_count: 21
+  checked_on: '2026-12-30'
+  eligible_paper_count: 23
   tracks_checked:
   - main
   - workshop
@@ -10,7 +10,7 @@
   tracks_pending:
   - track: main
     state: partial
-    note: Publication records checked for 13 cataloged main papers. The full roster has not been re-audited.
+    note: Publication records checked for 15 cataloged main papers. The full roster has not been re-audited.
   - track: workshop
     state: partial
     note: Workshop or organizer paper roster was partially screened but still has unresolved paper-level artifacts.
@@ -40,14 +40,14 @@
   - https://proceedings.mlr.press/v306/yan26m.html
   - https://proceedings.mlr.press/v306/ohnemus26a.html
   - https://proceedings.mlr.press/v306/kong26i.html
-  notes: Earlier checkpoint reported screening 6,415 main and 213 Position poster records and cataloged twenty papers
-    (12 main,one Position,seven workshop). This run adds DecoupledMarket from official PMLR proceedings, bringing the
-    lower bound to 21 (13 main,one Position,seven workshop). The newly found omission means the historical screen must
-    not be treated as a current exhaustive eligibility finding; main is retained as partial pending re-audit. The prior
-    mapping of 44 workshop containers and missing complete rosters for 40 containers,plus affinity mappings,are not resolved
-    by this one-paper check. In December, 12 existing main papers and one Position paper were matched to their posters
-    and PMLR volume 306. The catalog now has publication records for all 13 main papers and the Position paper. Workshop
-    statuses are unchanged.
+  - https://icml.cc/virtual/2026/poster/65178
+  - https://proceedings.mlr.press/v306/song26l.html
+  - https://icml.cc/virtual/2026/poster/65946
+  - https://proceedings.mlr.press/v306/guo26ah.html
+  notes: A targeted recheck found two additional main papers with portfolio evaluations, The Label Horizon Paradox and
+    BizFinBench.v2. The lower bound is now 23 papers, comprising 15 main, one Position and seven workshop papers. All
+    main and Position entries have PMLR records. Earlier screening of the main roster missed eligible papers. A complete
+    recheck and the previously identified gaps in 40 workshop rosters and affinity events remain open.
 - venue: NeurIPS
   year: 2026
   status: pending

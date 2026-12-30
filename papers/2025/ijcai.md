@@ -56,7 +56,7 @@
 
 **Catalog ID:** 2025-ijcai-liu-cavb
 
-**Authors:** 【20†Ruirui Liu】, 【21†Huichou Huang】, 【22†Johannes Ruf】
+**Authors:** Ruirui Liu, Huichou Huang, Johannes Ruf
 
 **Venue / year:** IJCAI · 2025
 
@@ -64,7 +64,7 @@
 
 **Subvenue:** Main Track
 
-**Status / verified:** Published · 2026-12-28
+**Status / verified:** Published · 2026-12-30
 
 **Topics:** Factor Investing · Alpha Modeling · Portfolio Optimization
 
@@ -86,7 +86,7 @@
 
 **Catalog ID:** 2025-ijcai-li-cograsp
 
-**Authors:** 【20†Zhengze Li】, 【21†Zilin Song】, 【22†Tingting Yuan】, 【23†Xiaoming Fu】
+**Authors:** Zhengze Li, Zilin Song, Tingting Yuan, Xiaoming Fu
 
 **Venue / year:** IJCAI · 2025
 
@@ -94,7 +94,7 @@
 
 **Subvenue:** Main Track
 
-**Status / verified:** Published · 2026-12-28
+**Status / verified:** Published · 2026-12-30
 
 **Topics:** Financial Forecasting · Alpha Modeling · Alternative Data
 
@@ -116,7 +116,7 @@
 
 **Catalog ID:** 2025-ijcai-park-dynamic-higher-order
 
-**Authors:** 【20†Kijeong Park】, 【21†Sungchul Hong】, 【22†Jong-June Jeon】
+**Authors:** Kijeong Park, Sungchul Hong, Jong-June Jeon
 
 **Venue / year:** IJCAI · 2025
 
@@ -124,7 +124,7 @@
 
 **Subvenue:** Main Track
 
-**Status / verified:** Published · 2026-12-28
+**Status / verified:** Published · 2026-12-30
 
 **Topics:** Financial Forecasting · Risk Management
 
@@ -176,7 +176,7 @@
 
 **Catalog ID:** 2025-ijcai-lai-sparse-spectrum
 
-**Authors:** 【20†Zhao-Rong Lai】, 【21†Haisheng Yang】
+**Authors:** Zhao-Rong Lai, Haisheng Yang
 
 **Venue / year:** IJCAI · 2025
 
@@ -184,7 +184,7 @@
 
 **Subvenue:** Main Track
 
-**Status / verified:** Published · 2026-12-28
+**Status / verified:** Published · 2026-12-30
 
 **Topics:** Portfolio Optimization · Alpha Modeling
 
@@ -206,7 +206,7 @@
 
 **Catalog ID:** 2025-ijcai-song-mstnn
 
-**Authors:** 【20†Lingyun Song】, 【21†Haodong Li】, 【22†Siyu Chen】, 【23†Xinbiao Gan】, 【24†Binze Shi】, 【25†Jie Ma】, 【26†Yudai Pan】, 【27†Xiaoqi Wang】, 【28†Xuequn Shang】
+**Authors:** Lingyun Song, Haodong Li, Siyu Chen, Xinbiao Gan, Binze Shi, Jie Ma, Yudai Pan, Xiaoqi Wang, Xuequn Shang
 
 **Venue / year:** IJCAI · 2025
 
@@ -214,7 +214,7 @@
 
 **Subvenue:** Main Track
 
-**Status / verified:** Published · 2026-12-28
+**Status / verified:** Published · 2026-12-30
 
 **Topics:** Financial Forecasting · Alpha Modeling
 

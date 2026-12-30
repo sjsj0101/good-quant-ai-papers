@@ -4,23 +4,23 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-12-28
+**Checked on:** 2026-12-30
 
-**Cataloged eligible papers:** 21
+**Cataloged eligible papers:** 23
 
 **Tracks checked:** Main · Workshop · Position
 
-**Tracks pending:** Main (partially screened: Publication records checked for 13 cataloged main papers. The full roster has not been re-audited.) · Workshop (partially screened: Workshop or organizer paper roster was partially screened but still has unresolved paper-level artifacts.) · Position (partially screened: Position-paper roster was partially screened but still has unresolved paper-level artifacts.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
+**Tracks pending:** Main (partially screened: Publication records checked for 15 cataloged main papers. The full roster has not been re-audited.) · Workshop (partially screened: Workshop or organizer paper roster was partially screened but still has unresolved paper-level artifacts.) · Position (partially screened: Position-paper roster was partially screened but still has unresolved paper-level artifacts.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
 
-**Official audit sources:** [Source 1](<https://icml.cc/Downloads/2026>) · [Source 2](<https://icml.cc/virtual/2026/papers.html>) · [Source 3](<https://icml.cc/virtual/2026/events/workshop>) · [Source 4](<https://icml.cc/virtual/2026/affinity_events>) · [Source 5](<https://icml.cc/virtual/2026/events/2026-Expo>) · [Source 6](<https://proceedings.mlr.press/v306/ma26m.html>) · [Source 7](<https://proceedings.mlr.press/v306/hwang26j.html>) · [Source 8](<https://proceedings.mlr.press/v306/jeon26a.html>) · [Source 9](<https://proceedings.mlr.press/v306/yao26s.html>) · [Source 10](<https://proceedings.mlr.press/v306/jajal26a.html>) · [Source 11](<https://proceedings.mlr.press/v306/chen26ds.html>) · [Source 12](<https://proceedings.mlr.press/v306/piao26b.html>) · [Source 13](<https://proceedings.mlr.press/v306/pimparkhede26a.html>) · [Source 14](<https://proceedings.mlr.press/v306/della-vecchia26a.html>) · [Source 15](<https://proceedings.mlr.press/v306/pachebat26a.html>) · [Source 16](<https://proceedings.mlr.press/v306/linghu26b.html>) · [Source 17](<https://proceedings.mlr.press/v306/yan26m.html>) · [Source 18](<https://proceedings.mlr.press/v306/ohnemus26a.html>) · [Source 19](<https://proceedings.mlr.press/v306/kong26i.html>)
+**Official audit sources:** [Source 1](<https://icml.cc/Downloads/2026>) · [Source 2](<https://icml.cc/virtual/2026/papers.html>) · [Source 3](<https://icml.cc/virtual/2026/events/workshop>) · [Source 4](<https://icml.cc/virtual/2026/affinity_events>) · [Source 5](<https://icml.cc/virtual/2026/events/2026-Expo>) · [Source 6](<https://proceedings.mlr.press/v306/ma26m.html>) · [Source 7](<https://proceedings.mlr.press/v306/hwang26j.html>) · [Source 8](<https://proceedings.mlr.press/v306/jeon26a.html>) · [Source 9](<https://proceedings.mlr.press/v306/yao26s.html>) · [Source 10](<https://proceedings.mlr.press/v306/jajal26a.html>) · [Source 11](<https://proceedings.mlr.press/v306/chen26ds.html>) · [Source 12](<https://proceedings.mlr.press/v306/piao26b.html>) · [Source 13](<https://proceedings.mlr.press/v306/pimparkhede26a.html>) · [Source 14](<https://proceedings.mlr.press/v306/della-vecchia26a.html>) · [Source 15](<https://proceedings.mlr.press/v306/pachebat26a.html>) · [Source 16](<https://proceedings.mlr.press/v306/linghu26b.html>) · [Source 17](<https://proceedings.mlr.press/v306/yan26m.html>) · [Source 18](<https://proceedings.mlr.press/v306/ohnemus26a.html>) · [Source 19](<https://proceedings.mlr.press/v306/kong26i.html>) · [Source 20](<https://icml.cc/virtual/2026/poster/65178>) · [Source 21](<https://proceedings.mlr.press/v306/song26l.html>) · [Source 22](<https://icml.cc/virtual/2026/poster/65946>) · [Source 23](<https://proceedings.mlr.press/v306/guo26ah.html>)
 
-**Coverage notes:** Earlier checkpoint reported screening 6,415 main and 213 Position poster records and cataloged twenty papers (12 main,one Position,seven workshop). This run adds DecoupledMarket from official PMLR proceedings, bringing the lower bound to 21 (13 main,one Position,seven workshop). The newly found omission means the historical screen must not be treated as a current exhaustive eligibility finding; main is retained as partial pending re-audit. The prior mapping of 44 workshop containers and missing complete rosters for 40 containers,plus affinity mappings,are not resolved by this one-paper check. In December, 12 existing main papers and one Position paper were matched to their posters and PMLR volume 306. The catalog now has publication records for all 13 main papers and the Position paper. Workshop statuses are unchanged.
+**Coverage notes:** A targeted recheck found two additional main papers with portfolio evaluations, The Label Horizon Paradox and BizFinBench.v2. The lower bound is now 23 papers, comprising 15 main, one Position and seven workshop papers. All main and Position entries have PMLR records. Earlier screening of the main roster missed eligible papers. A complete recheck and the previously identified gaps in 40 workshop rosters and affinity events remain open.
 
-21 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
+23 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
 [← Back to the main index](../../README.md)
 
-## Main Conference (13)
+## Main Conference (15)
 
 ### [A Linearly Convergent Proximal Subgradient Algorithm for Sparse Portfolio Optimization with Transaction Cost](<https://proceedings.mlr.press/v306/yao26s.html>)
 
@@ -105,6 +105,34 @@
 **Notes:** Published in PMLR 306, pp. 16581–16608. The proceedings record and published PDF list Zhun Deng as third author. The ICML poster lists Xinyu Yang. The poster and proceedings use Rockafellar-Uryasev in the title, previously cataloged with Kelly. Earlier version: https://openreview.net/forum?id=Vhesstbfg6
 
 **Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/63594>) · [Paper](<https://proceedings.mlr.press/v306/chen26ds.html>)
+
+---
+
+### [BizFinBench.v2: Towards Reliable LLMs in Finance via Real-User Data and Offline/Online Bilingual Evaluation](<https://proceedings.mlr.press/v306/guo26ah.html>)
+
+**Catalog ID:** 2026-icml-guo-bizfinbench
+
+**Authors:** Xin Guo, Rongjunchen Zhang, Guilong Lu, Xuntao Guo, Jia Shuai, Zhi Yang, Liwen Zhang
+
+**Venue / year:** ICML · 2026
+
+**Track / presentation:** Main · Poster
+
+**Status / verified:** Published · 2026-12-30
+
+**Topics:** Asset Allocation · Financial Forecasting · Evaluation
+
+**Assets / frequency:** Not specified
+
+**Identifiers:** OpenReview 8cQGYH64R2
+
+**Focus:** BizFinBench.v2 pairs offline financial questions with online stock prediction and portfolio allocation tasks. The authors compare simulated portfolio returns, drawdowns and risk-adjusted performance across models and baselines.
+
+**Why it matters:** The allocation task tests how model choices change holdings and losses. Results depend on the evaluation window and the permitted trades.
+
+**Notes:** Published in PMLR 306, pp. 38642–38676. Checked the ICML poster record and selected results on PDF pages 4–8. No independent backtest.
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/65946>) · [Paper](<https://proceedings.mlr.press/v306/guo26ah.html>) · [Code](<https://github.com/HiThink-Research/BizFinBench.v2>)
 
 ---
 
@@ -395,6 +423,34 @@
 **Notes:** Published in PMLR 306, pp. 95461–95478. Earlier version: https://arxiv.org/abs/2605.20068
 
 **Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/60665>) · [Paper](<https://proceedings.mlr.press/v306/pachebat26a.html>)
+
+---
+
+### [The Label Horizon Paradox: Rethinking Supervision Targets in Financial Forecasting](<https://proceedings.mlr.press/v306/song26l.html>)
+
+**Catalog ID:** 2026-icml-song-label-horizon
+
+**Authors:** Chen-Hui Song, Shuoling Liu, Liyuan Chen
+
+**Venue / year:** ICML · 2026
+
+**Track / presentation:** Main · Poster
+
+**Status / verified:** Published · 2026-12-30
+
+**Topics:** Alpha Modeling · Financial Forecasting · Evaluation
+
+**Assets / frequency:** Not specified
+
+**Identifiers:** OpenReview G43CIfmmxh
+
+**Focus:** The authors learn a training horizon for return prediction while keeping the investment horizon fixed. They report improvements in stock rankings and simulated portfolio performance in the markets tested.
+
+**Why it matters:** The choice of training label affects which stocks enter a portfolio. The reported returns and Sharpe ratios depend on the market sample and simulation rules.
+
+**Notes:** Published in PMLR 306, pp. 114700–114729. Checked the ICML poster record and selected results on PDF pages 7–8. No independent backtest.
+
+**Links:** [Official venue record](<https://icml.cc/virtual/2026/poster/65178>) · [Paper](<https://proceedings.mlr.press/v306/song26l.html>) · [Code](<https://github.com/Chenhui-Song/label-horizon-paradox>)
 
 ---
 
