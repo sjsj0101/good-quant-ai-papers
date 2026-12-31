@@ -3645,8 +3645,9 @@
   year: 2026
   track: main
   presentation: poster
-  official_url: "https://openreview.net/submissions?page=273&venue=ICLR.cc%2F2026%2FConference"
-  paper_url: https://arxiv.org/abs/2510.04787
+  official_url: https://iclr.cc/virtual/2026/poster/10009501
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/2db9fbe4f34340cb928c653a6333084b-Abstract-Conference.html
+  openreview_id: ROEwZAxqyS
   arxiv_id: "2510.04787"
   doi: 10.48550/arXiv.2510.04787
   topics:
@@ -3668,8 +3669,9 @@
     - closed-loop optimization
   summary: Uses a rationality-driven multi-agent system to separate LLM strategy development from minute-level trading-bot deployment across stock and crypto markets.
   why_it_matters: Connects language-model strategy generation to executable trading policies with profitability, action-efficiency, and risk-control tests.
-  status: accepted
-  verified_on: 2026-08-12
+  status: published
+  verified_on: '2026-12-31'
+  notes: "Published in the ICLR 2026 main proceedings. The DOI identifies the earlier arXiv version. The final PDF lists Cairong Zhao, while the proceedings index and poster use Cai Zhao."
 
 - id: 2026-aaai-yuan-metatrader
   title: "MetaTrader: Learning to Generalize RL Trading Policies Beyond Offline Data"
@@ -4853,3 +4855,126 @@
   status: published
   verified_on: '2026-12-30'
   notes: Published in PMLR 306, pp. 38642–38676. Checked the ICML poster record and selected results on PDF pages 4–8. No independent backtest.
+
+- id: 2026-iclr-chen-alphasage
+  title: 'AlphaSAGE: Structure-Aware Alpha Mining via GFlowNets for Robust Exploration'
+  authors:
+  - Binqi Chen
+  - Hongjun Ding
+  - Ning Shen
+  - Taian Guo
+  - Jinsheng Huang
+  - Luchen Liu
+  - Ming Zhang
+  venue: ICLR
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://iclr.cc/virtual/2026/poster/10006456
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/06115011841a8d500050261c0ac4b1e4-Abstract-Conference.html
+  openreview_id: zRKF4ln2VE
+  topics:
+  - alpha-modeling
+  - factor-investing
+  summary: AlphaSAGE represents the structure of factor formulas as graphs and uses generative flow networks to explore a diverse set of predictive signals. The authors report improvements in signal diversity and predictiveness.
+  why_it_matters: Signal diversity matters when selecting factors to combine in a portfolio. Predictive scores alone do not establish performance after trading costs.
+  status: published
+  verified_on: '2026-12-31'
+  notes: ICLR 2026 proceedings. Checked the official abstract. Full paper not verified.
+- id: 2026-iclr-soun-stable
+  title: 'STABLE: Shift-Tolerant Allocation via Black-Litterman Using Conditional Diffusion Estimates'
+  authors:
+  - YEJUN SOUN
+  - Hosung Lee
+  - Suyoung Park
+  - U Kang
+  venue: ICLR
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://iclr.cc/virtual/2026/poster/10009107
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d4dbc5c955c5d273eed12d565335068-Abstract-Conference.html
+  openreview_id: VltZQpfarw
+  topics:
+  - asset-allocation
+  - portfolio-optimization
+  - market-regimes
+  summary: STABLE generates return scenarios conditional on macroeconomic and stock data and uses them in a Black–Litterman allocation model. The authors report higher risk-adjusted returns and smaller drawdowns in the equity markets tested.
+  why_it_matters: The approach connects assumptions about changing market conditions to portfolio weights. Its usefulness depends on how well the simulated scenarios capture future market shifts.
+  status: published
+  verified_on: '2026-12-31'
+  notes: ICLR 2026 proceedings. Checked the abstract and opening page.
+- id: 2026-iclr-luo-alphabench
+  title: 'AlphaBench: Benchmarking Large Language Models in Formulaic Alpha Factor Mining'
+  authors:
+  - Haochen Luo
+  - HoTin Ko
+  - Jiandong Chen
+  - David Sun
+  - Yuan Zhang
+  - Chen Liu
+  venue: ICLR
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://iclr.cc/virtual/2026/poster/10008434
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f3820576130a8f796ddbf204c841487-Abstract-Conference.html
+  openreview_id: d97Q8r7ZKZ
+  topics:
+  - alpha-modeling
+  - evaluation
+  summary: AlphaBench tests how language models generate, evaluate and search for formulaic stock signals. The authors find that robustness and search efficiency remain obstacles across models and prompting strategies.
+  why_it_matters: The separate tasks can help a researcher decide which parts of factor screening to delegate and which to verify with independent data.
+  status: published
+  verified_on: '2026-12-31'
+  notes: ICLR 2026 proceedings. Checked the abstract and opening page. The proceedings index lists HoTin Ko. The PDF lists Ho Tin Ko.
+- id: 2026-iclr-koa-verbal-technical-analysis
+  title: Reasoning on Time-Series for Financial Technical Analysis
+  authors:
+  - Kelvin Koa
+  - Jan Chen
+  - Yunshan Ma
+  - Zheng Huanhuan
+  - Tat-Seng Chua
+  venue: ICLR
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://iclr.cc/virtual/2026/poster/10009653
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/68c1b9784d982fa5575bb45ace7bd64e-Abstract-Conference.html
+  openreview_id: PcjIe5xNaY
+  topics:
+  - financial-forecasting
+  - alpha-modeling
+  summary: Verbal Technical Analysis translates price patterns into text and feeds attributes from the resulting reasoning back into a time-series model. The authors evaluate stock forecasts on US, Chinese and European market data.
+  why_it_matters: The method provides an inspectable forecast for comparing stocks. Forecast accuracy and expert ratings of explanations do not establish a profitable trading rule.
+  status: published
+  verified_on: '2026-12-31'
+  notes: ICLR 2026 proceedings. Checked the abstract and opening page. The proceedings index lists Kelvin Koa. The paper gives Kelvin J.L. Koa.
+- id: 2026-iclr-tang-alphaagentevo
+  title: 'AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning'
+  authors:
+  - Ziyi Tang
+  - Xuexiong Yin
+  - Weixing Chen
+  - Zechuan Chen
+  - Yongsen Zheng
+  - Wenxuan Ye
+  - Keze Wang
+  - Liang Lin
+  venue: ICLR
+  year: 2026
+  track: main
+  presentation: poster
+  official_url: https://iclr.cc/virtual/2026/poster/10007685
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html
+  openreview_id: lNmZrawUMu
+  topics:
+  - alpha-modeling
+  - factor-investing
+  - financial-agents
+  summary: AlphaAgentEvo trains an agent to revise factor formulas across successive evaluations. The authors report finding more diverse signals that transfer across the tested settings.
+  why_it_matters: The method informs which candidate signals to refine after a backtest. Reusing feedback during the search makes separate out-of-sample checks important.
+  status: published
+  verified_on: '2026-12-31'
+  notes: ICLR 2026 proceedings. Checked the abstract and opening page. The proceedings index and poster list Weixing Chen. The PDF lists Weixin Chen.

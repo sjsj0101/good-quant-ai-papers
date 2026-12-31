@@ -80,14 +80,15 @@
 - venue: ICLR
   year: 2026
   status: pending
-  checked_on: 2026-08-12
-  eligible_paper_count: 1
+  checked_on: '2026-12-31'
+  eligible_paper_count: 6
   tracks_checked:
   - main
   tracks_pending:
   - track: main
     state: partial
-    note: Main accepted-paper and proceedings surfaces were partially screened, but not exhaustively adjudicated at paper level.
+    note: Main accepted-paper and proceedings surfaces were partially screened, but not exhaustively adjudicated at paper
+      level.
   - track: workshop
     state: source_mapped
     note: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.
@@ -104,9 +105,21 @@
   - https://iclr.cc/virtual/2026/affinity_events
   - https://openreview.net/group?id=ICLR.cc%2F2026%2FTinyPapers
   - https://openreview.net/group?id=ICLR.cc%2F2026%2FBlogPosts
-  notes: One eligible main/poster paper, Trade in Minutes!, was cataloged from OpenReview and proceedings search evidence
-    on 2026-08-12. A complete deduplicated main roster and proceedings mapping, workshop programs, affinity child-event
-    and poster mappings, Tiny Papers roster, and Blog Posts roster remain unresolved; ICLR 2026 therefore stays pending.
+  - https://iclr.cc/virtual/2026/poster/10009501
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/2db9fbe4f34340cb928c653a6333084b-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10006456
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/06115011841a8d500050261c0ac4b1e4-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10009107
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d4dbc5c955c5d273eed12d565335068-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10008434
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f3820576130a8f796ddbf204c841487-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10009653
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/68c1b9784d982fa5575bb45ace7bd64e-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10007685
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html
+  notes: Six main papers were matched to ICLR 2026 posters and proceedings, including the final version of Trade in Minutes!
+    and five additional papers on portfolio allocation, stock forecasts and factor mining. The main roster has only been
+    screened by selected titles. Workshop, affinity, Tiny Papers and Blog Posts coverage remains open.
 - venue: KDD
   year: 2026
   status: pending

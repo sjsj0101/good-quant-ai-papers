@@ -2,13 +2,14 @@
 
 # Market Regimes
 
-13 verified papers tagged `market-regimes`.
+14 verified papers tagged `market-regimes`.
 
 [← Back to the main index](../README.md)
 
 | Paper | Venue | Track | Focus |
 | --- | --- | --- | --- |
 | [Reflexivity as Prompt: Does Awareness of Self-Reinforcing Market Dynamics Improve LLMs as Financial Market Forecasters?](<https://arxiv.org/abs/2606.00061>)<br><sub>Eugene W Park</sub> | [ICML 2026](<../papers/2026/icml.md>) | Workshop<br><sub>Poster</sub><br><sub>Forecasting as a New Frontier of Intelligence</sub> | Tests whether reflexivity-aware prompts improve market forecasts and evaluates an implied long/cash strategy across historical boom-bust episodes. |
+| [STABLE: Shift-Tolerant Allocation via Black-Litterman Using Conditional Diffusion Estimates](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d4dbc5c955c5d273eed12d565335068-Abstract-Conference.html>)<br><sub>YEJUN SOUN, Hosung Lee, Suyoung Park, U Kang</sub> | [ICLR 2026](<../papers/2026/iclr.md>) | Main<br><sub>Poster</sub> | STABLE generates return scenarios conditional on macroeconomic and stock data and uses them in a Black–Litterman allocation model. The authors report higher risk-adjusted returns and smaller drawdowns in the equity markets tested. |
 | [MARS: A Meta-Adaptive Reinforcement Learning Framework for Risk-Aware Multi-Agent Portfolio Management](<https://ojs.aaai.org/index.php/AAAI/article/view/39095>)<br><sub>Jiayi Chen, Jing Li, Guiling Wang</sub> | [AAAI 2026](<../papers/2026/aaai.md>) | Main<br><sub>Not Specified</sub><br><sub>AAAI Technical Track on Machine Learning I</sub> | Combines heterogeneous portfolio-management agents with a safety critic and meta-adaptive controller to trade off return and downside risk. |
 | [Internalizing Investment Mandates: A Neurosymbolic RL Approach to Portfolio Allocation](<https://arxiv.org/abs/2611.17329>)<br><sub>Zeynep Yıldız, Satchit Chatterji, Ercan Atam, Erman Acar</sub> | [ACM ICAIF 2026](<../papers/2026/acm-icaif.md>) | Main<br><sub>Poster</sub> | Trains a continuous portfolio policy with a differentiable Monte Carlo estimate of mandate compliance, using market-regime-dependent allocation rules rather than a separate deployment-time rule-correction layer. |
 | [TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets](<https://proceedings.neurips.cc/paper_files/paper/2025/file/5bf234ecf83cd77bc5b77a24ba9338b0-Paper-Conference.pdf>)<br><sub>Yuzhe YANG, Yifei Zhang, Minghao Wu, Kaidi Zhang, Yunmiao Zhang, Honghai Yu, Yan Hu, Benyou Wang</sub> | [NeurIPS 2025](<../papers/2025/neurips.md>) | Main<br><sub>Not Specified</sub> | Simulates behavioral and social interactions among LLM agents in a stock-market environment to study bubbles, recessions, and other emergent market outcomes. |

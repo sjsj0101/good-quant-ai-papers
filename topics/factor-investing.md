@@ -2,13 +2,15 @@
 
 # Factor Investing
 
-9 verified papers tagged `factor-investing`.
+11 verified papers tagged `factor-investing`.
 
 [← Back to the main index](../README.md)
 
 | Paper | Venue | Track | Focus |
 | --- | --- | --- | --- |
 | [Leakage-Aware Benchmarking of LLM Forecasting: Real-Time Nowcasts as the Decision-Time Input for Macro Factor Ranking](<https://arxiv.org/abs/2606.22719>)<br><sub>Mao Guan, Qian Chen</sub> | [ICML 2026](<../papers/2026/icml.md>) | Workshop<br><sub>Poster</sub><br><sub>Forecasting as a New Frontier of Intelligence</sub> | Benchmarks macro-conditioned equity-factor ranking using only data and nowcasts available at each historical decision time. |
+| [AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html>)<br><sub>Ziyi Tang, Xuexiong Yin, Weixing Chen, Zechuan Chen, Yongsen Zheng, Wenxuan Ye, Keze Wang, Liang Lin</sub> | [ICLR 2026](<../papers/2026/iclr.md>) | Main<br><sub>Poster</sub> | AlphaAgentEvo trains an agent to revise factor formulas across successive evaluations. The authors report finding more diverse signals that transfer across the tested settings. |
+| [AlphaSAGE: Structure-Aware Alpha Mining via GFlowNets for Robust Exploration](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/06115011841a8d500050261c0ac4b1e4-Abstract-Conference.html>)<br><sub>Binqi Chen, Hongjun Ding, Ning Shen, Taian Guo, Jinsheng Huang, Luchen Liu, Ming Zhang</sub> | [ICLR 2026](<../papers/2026/iclr.md>) | Main<br><sub>Poster</sub> | AlphaSAGE represents the structure of factor formulas as graphs and uses generative flow networks to explore a diverse set of predictive signals. The authors report improvements in signal diversity and predictiveness. |
 | [Dual-Adversarial Dynamic Variational Asset Pricing with Adaptive Spatio-Temporal Feature Clustering for Portfolio Recommendation](<https://ijcai.org/proceedings/2026/288>)<br><sub>Yupeng Fang, Ruirui Liu, Xinyu Xia, Huichou Huang, Johannes Ruf, Qingyao Wu</sub> | [IJCAI 2026](<../papers/2026/ijcai.md>) | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Learns dynamic risk factors and exposures with variational, adversarial, and spatio-temporal components in a joint asset-pricing and portfolio-recommendation model. |
 | [Vector-Quantized Discrete Latent Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction for Portfolio Construction](<https://ijcai.org/proceedings/2026/492>)<br><sub>Namhyoung Kim, Jae Wook Song</sub> | [IJCAI 2026](<../papers/2026/ijcai.md>) | Main<br><sub>Oral</sub><br><sub>Main Track</sub> | Combines prior factors, vector-quantized latent factors, and regime-conditioned experts to rank CSI 300 and S&amp;P 500 stocks and evaluate constructed portfolios. |
 | [AlphaAgent: LLM-Driven Alpha Mining with Regularized Exploration to Counteract Alpha Decay](<https://doi.org/10.1145/3711896.3736838>)<br><sub>Ziyi Tang, Zechuan Chen, Jiarui Yang, Jiayao Mai, Yongsen Zheng, Keze Wang, Jinrui Chen, Liang Lin</sub> | [KDD 2025](<../papers/2025/kdd.md>) | Main<br><sub>Not Specified</sub><br><sub>Research Track</sub> | Builds an autonomous LLM-agent framework for generating, testing, and regularizing alpha factors to reduce crowding and decay. |

@@ -6,7 +6,7 @@
 
 Curated top-conference research for quantitative finance and asset management.
 
-[![Papers-184](https://img.shields.io/badge/Papers-184-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--30](https://img.shields.io/badge/Last_verified-2026--12--30-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers-189](https://img.shields.io/badge/Papers-189-0B7285?style=flat-square)](papers/2026/icml.md) [![Venues-11](https://img.shields.io/badge/Venues-11-364FC7?style=flat-square)](#browse-by-year-and-venue) [![Last verified-2026--12--31](https://img.shields.io/badge/Last_verified-2026--12--31-5F3DC4?style=flat-square)](data/coverage.yaml) [![License-CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good-quant-ai-papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,7 +28,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 | Metric | Value |
 | --- | ---: |
-| Curated papers | 184 |
+| Curated papers | 189 |
 | Coverage units | 33 |
 | Covered years | 2024-2026 |
 | Conferences | 11 |
@@ -46,7 +46,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 | --- | ---: | ---: | ---: |
 | ICML | [23 papers](papers/2026/icml.md) · Pending | [5 papers](papers/2025/icml.md) · Pending | [3 papers](papers/2024/icml.md) · Pending |
 | NeurIPS | [4 papers](papers/2026/neurips.md) · Pending | [4 papers](papers/2025/neurips.md) · Pending | [14 papers](papers/2024/neurips.md) · Complete |
-| ICLR | [1 paper](papers/2026/iclr.md) · Pending | [3 papers](papers/2025/iclr.md) · Pending | [3 papers](papers/2024/iclr.md) · Complete |
+| ICLR | [6 papers](papers/2026/iclr.md) · Pending | [3 papers](papers/2025/iclr.md) · Pending | [3 papers](papers/2024/iclr.md) · Complete |
 | KDD | 0 papers · Pending | [7 papers](papers/2025/kdd.md) · Pending | [6 papers](papers/2024/kdd.md) · Pending |
 | AAAI | [4 papers](papers/2026/aaai.md) · Pending | [3 papers](papers/2025/aaai.md) · Pending | [5 papers](papers/2024/aaai.md) · Pending |
 | IJCAI | [5 papers](papers/2026/ijcai.md) · Pending | [7 papers](papers/2025/ijcai.md) · Pending | [14 papers](papers/2024/ijcai.md) · Pending |
@@ -60,7 +60,7 @@ The catalog stores original one-sentence editorial summaries and links—not pap
 
 - **2026** · [ICML 2026](papers/2026/icml.md) — 23 papers
 - **2026** · [NeurIPS 2026](papers/2026/neurips.md) — 4 papers
-- **2026** · [ICLR 2026](papers/2026/iclr.md) — 1 paper
+- **2026** · [ICLR 2026](papers/2026/iclr.md) — 6 papers
 - **2026** · [AAAI 2026](papers/2026/aaai.md) — 4 papers
 - **2026** · [IJCAI 2026](papers/2026/ijcai.md) — 5 papers
 - **2026** · [WWW 2026](papers/2026/www.md) — 7 papers
@@ -166,11 +166,16 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete submission checklist.
 
 ### ICLR 2026
 
-#### Main Conference (1)
+#### Main Conference (6)
 
 | Paper | Track | Focus | Assets / Frequency | Why it matters |
 | --- | --- | --- | --- | --- |
-| [Trade in Minutes! Rationality-Driven Agentic System for Quantitative Financial Trading](<https://arxiv.org/abs/2510.04787>)<br><sub>Zifan Song, Kaitao Song, Guosheng Hu, Ding Qi, Junyao Gao, Xiaohua Wang, Dongsheng Li, Cairong Zhao</sub> | Main<br><sub>Poster</sub> | Uses a rationality-driven multi-agent system to separate LLM strategy development from minute-level trading-bot deployment across stock and crypto markets. | Equities, Crypto · Intraday | Connects language-model strategy generation to executable trading policies with profitability, action-efficiency, and risk-control tests. |
+| [AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html>)<br><sub>Ziyi Tang, Xuexiong Yin, Weixing Chen, Zechuan Chen, Yongsen Zheng, Wenxuan Ye, Keze Wang, Liang Lin</sub> | Main<br><sub>Poster</sub> | AlphaAgentEvo trains an agent to revise factor formulas across successive evaluations. The authors report finding more diverse signals that transfer across the tested settings. | — | The method informs which candidate signals to refine after a backtest. Reusing feedback during the search makes separate out-of-sample checks important. |
+| [AlphaBench: Benchmarking Large Language Models in Formulaic Alpha Factor Mining](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f3820576130a8f796ddbf204c841487-Abstract-Conference.html>)<br><sub>Haochen Luo, HoTin Ko, Jiandong Chen, David Sun, Yuan Zhang, Chen Liu</sub> | Main<br><sub>Poster</sub> | AlphaBench tests how language models generate, evaluate and search for formulaic stock signals. The authors find that robustness and search efficiency remain obstacles across models and prompting strategies. | — | The separate tasks can help a researcher decide which parts of factor screening to delegate and which to verify with independent data. |
+| [AlphaSAGE: Structure-Aware Alpha Mining via GFlowNets for Robust Exploration](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/06115011841a8d500050261c0ac4b1e4-Abstract-Conference.html>)<br><sub>Binqi Chen, Hongjun Ding, Ning Shen, Taian Guo, Jinsheng Huang, Luchen Liu, Ming Zhang</sub> | Main<br><sub>Poster</sub> | AlphaSAGE represents the structure of factor formulas as graphs and uses generative flow networks to explore a diverse set of predictive signals. The authors report improvements in signal diversity and predictiveness. | — | Signal diversity matters when selecting factors to combine in a portfolio. Predictive scores alone do not establish performance after trading costs. |
+| [Reasoning on Time-Series for Financial Technical Analysis](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/68c1b9784d982fa5575bb45ace7bd64e-Abstract-Conference.html>)<br><sub>Kelvin Koa, Jan Chen, Yunshan Ma, Zheng Huanhuan, Tat-Seng Chua</sub> | Main<br><sub>Poster</sub> | Verbal Technical Analysis translates price patterns into text and feeds attributes from the resulting reasoning back into a time-series model. The authors evaluate stock forecasts on US, Chinese and European market data. | — | The method provides an inspectable forecast for comparing stocks. Forecast accuracy and expert ratings of explanations do not establish a profitable trading rule. |
+| [STABLE: Shift-Tolerant Allocation via Black-Litterman Using Conditional Diffusion Estimates](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d4dbc5c955c5d273eed12d565335068-Abstract-Conference.html>)<br><sub>YEJUN SOUN, Hosung Lee, Suyoung Park, U Kang</sub> | Main<br><sub>Poster</sub> | STABLE generates return scenarios conditional on macroeconomic and stock data and uses them in a Black–Litterman allocation model. The authors report higher risk-adjusted returns and smaller drawdowns in the equity markets tested. | — | The approach connects assumptions about changing market conditions to portfolio weights. Its usefulness depends on how well the simulated scenarios capture future market shifts. |
+| [Trade in Minutes! Rationality-Driven Agentic System for Quantitative Financial Trading](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/2db9fbe4f34340cb928c653a6333084b-Abstract-Conference.html>)<br><sub>Zifan Song, Kaitao Song, Guosheng Hu, Ding Qi, Junyao Gao, Xiaohua Wang, Dongsheng Li, Cairong Zhao</sub> | Main<br><sub>Poster</sub> | Uses a rationality-driven multi-agent system to separate LLM strategy development from minute-level trading-bot deployment across stock and crypto markets. | Equities, Crypto · Intraday | Connects language-model strategy generation to executable trading policies with profitability, action-efficiency, and risk-control tests. |
 
 
 ### AAAI 2026
