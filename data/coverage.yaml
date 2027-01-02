@@ -80,7 +80,7 @@
 - venue: ICLR
   year: 2026
   status: pending
-  checked_on: '2026-12-31'
+  checked_on: '2027-01-02'
   eligible_paper_count: 6
   tracks_checked:
   - main
@@ -117,9 +117,14 @@
   - https://proceedings.iclr.cc/paper_files/paper/2026/hash/68c1b9784d982fa5575bb45ace7bd64e-Abstract-Conference.html
   - https://iclr.cc/virtual/2026/poster/10007685
   - https://proceedings.iclr.cc/paper_files/paper/2026/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/0e22eef358cd1d2bdb227e6b832cc775-Abstract-Conference.html
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d42358702dff82e1436550a05ade260-Abstract-Conference.html
   notes: Six main papers were matched to ICLR 2026 posters and proceedings, including the final version of Trade in Minutes!
     and five additional papers on portfolio allocation, stock forecasts and factor mining. The main roster has only been
     screened by selected titles. Workshop, affinity, Tiny Papers and Blog Posts coverage remains open.
+    On 2027-01-02, we checked the AlphaSAGE version link and screened two more main-track abstracts. EDINET-Bench
+    tests financial statement analysis and FinSearchComp tests search and reasoning. Neither abstract established a
+    direct investment decision evaluation.
 - venue: KDD
   year: 2026
   status: pending

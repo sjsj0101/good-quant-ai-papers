@@ -4,7 +4,7 @@
 
 **Coverage status:** Pending
 
-**Checked on:** 2026-12-31
+**Checked on:** 2027-01-02
 
 **Cataloged eligible papers:** 6
 
@@ -12,9 +12,9 @@
 
 **Tracks pending:** Main (partially screened: Main accepted-paper and proceedings surfaces were partially screened, but not exhaustively adjudicated at paper level.) · Workshop (source mapped: Workshop or organizer paper roster was source-mapped but not fully screened at paper level.) · Affinity (source mapped: Affinity-event or poster roster was source-mapped but not fully screened at paper level.)
 
-**Official audit sources:** [Source 1](<https://iclr.cc/virtual/2026/papers.html>) · [Source 2](<https://proceedings.iclr.cc/paper_files/paper/2026>) · [Source 3](<https://openreview.net/group?id=ICLR.cc%2F2026%2FConference>) · [Source 4](<https://iclr.cc/Downloads/2026>) · [Source 5](<https://iclr.cc/virtual/2026/calendar>) · [Source 6](<https://iclr.cc/virtual/2026/events/workshop>) · [Source 7](<https://iclr.cc/virtual/2026/affinity_events>) · [Source 8](<https://openreview.net/group?id=ICLR.cc%2F2026%2FTinyPapers>) · [Source 9](<https://openreview.net/group?id=ICLR.cc%2F2026%2FBlogPosts>) · [Source 10](<https://iclr.cc/virtual/2026/poster/10009501>) · [Source 11](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/2db9fbe4f34340cb928c653a6333084b-Abstract-Conference.html>) · [Source 12](<https://iclr.cc/virtual/2026/poster/10006456>) · [Source 13](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/06115011841a8d500050261c0ac4b1e4-Abstract-Conference.html>) · [Source 14](<https://iclr.cc/virtual/2026/poster/10009107>) · [Source 15](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d4dbc5c955c5d273eed12d565335068-Abstract-Conference.html>) · [Source 16](<https://iclr.cc/virtual/2026/poster/10008434>) · [Source 17](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f3820576130a8f796ddbf204c841487-Abstract-Conference.html>) · [Source 18](<https://iclr.cc/virtual/2026/poster/10009653>) · [Source 19](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/68c1b9784d982fa5575bb45ace7bd64e-Abstract-Conference.html>) · [Source 20](<https://iclr.cc/virtual/2026/poster/10007685>) · [Source 21](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html>)
+**Official audit sources:** [Source 1](<https://iclr.cc/virtual/2026/papers.html>) · [Source 2](<https://proceedings.iclr.cc/paper_files/paper/2026>) · [Source 3](<https://openreview.net/group?id=ICLR.cc%2F2026%2FConference>) · [Source 4](<https://iclr.cc/Downloads/2026>) · [Source 5](<https://iclr.cc/virtual/2026/calendar>) · [Source 6](<https://iclr.cc/virtual/2026/events/workshop>) · [Source 7](<https://iclr.cc/virtual/2026/affinity_events>) · [Source 8](<https://openreview.net/group?id=ICLR.cc%2F2026%2FTinyPapers>) · [Source 9](<https://openreview.net/group?id=ICLR.cc%2F2026%2FBlogPosts>) · [Source 10](<https://iclr.cc/virtual/2026/poster/10009501>) · [Source 11](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/2db9fbe4f34340cb928c653a6333084b-Abstract-Conference.html>) · [Source 12](<https://iclr.cc/virtual/2026/poster/10006456>) · [Source 13](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/06115011841a8d500050261c0ac4b1e4-Abstract-Conference.html>) · [Source 14](<https://iclr.cc/virtual/2026/poster/10009107>) · [Source 15](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d4dbc5c955c5d273eed12d565335068-Abstract-Conference.html>) · [Source 16](<https://iclr.cc/virtual/2026/poster/10008434>) · [Source 17](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f3820576130a8f796ddbf204c841487-Abstract-Conference.html>) · [Source 18](<https://iclr.cc/virtual/2026/poster/10009653>) · [Source 19](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/68c1b9784d982fa5575bb45ace7bd64e-Abstract-Conference.html>) · [Source 20](<https://iclr.cc/virtual/2026/poster/10007685>) · [Source 21](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/741aab8b41a2987867acc9939ad50383-Abstract-Conference.html>) · [Source 22](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/0e22eef358cd1d2bdb227e6b832cc775-Abstract-Conference.html>) · [Source 23](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d42358702dff82e1436550a05ade260-Abstract-Conference.html>)
 
-**Coverage notes:** Six main papers were matched to ICLR 2026 posters and proceedings, including the final version of Trade in Minutes! and five additional papers on portfolio allocation, stock forecasts and factor mining. The main roster has only been screened by selected titles. Workshop, affinity, Tiny Papers and Blog Posts coverage remains open.
+**Coverage notes:** Six main papers were matched to ICLR 2026 posters and proceedings, including the final version of Trade in Minutes! and five additional papers on portfolio allocation, stock forecasts and factor mining. The main roster has only been screened by selected titles. Workshop, affinity, Tiny Papers and Blog Posts coverage remains open. On 2027-01-02, we checked the AlphaSAGE version link and screened two more main-track abstracts. EDINET-Bench tests financial statement analysis and FinSearchComp tests search and reasoning. Neither abstract established a direct investment decision evaluation.
 
 6 verified papers curated for direct relevance to quantitative finance and asset management. Tracks are separated so main-conference, workshop, position, and affinity status remains visible.
 
@@ -88,19 +88,19 @@
 
 **Track / presentation:** Main · Poster
 
-**Status / verified:** Published · 2026-12-31
+**Status / verified:** Published · 2027-01-02
 
 **Topics:** Alpha Modeling · Factor Investing
 
 **Assets / frequency:** Not specified
 
-**Identifiers:** OpenReview zRKF4ln2VE
+**Identifiers:** arXiv 2509.25055 · OpenReview zRKF4ln2VE
 
-**Focus:** AlphaSAGE represents the structure of factor formulas as graphs and uses generative flow networks to explore a diverse set of predictive signals. The authors report improvements in signal diversity and predictiveness.
+**Focus:** AlphaSAGE encodes the tree structure of factor formulas with a graph network. A generative flow network samples alternative formulas to diversify the signal pool. The authors report improvements in signal diversity and predictiveness.
 
 **Why it matters:** Signal diversity matters when selecting factors to combine in a portfolio. Predictive scores alone do not establish performance after trading costs.
 
-**Notes:** ICLR 2026 proceedings. Checked the official abstract. Full paper not verified.
+**Notes:** Author order follows the ICLR 2026 proceedings and the v3 manuscript. The arXiv index reverses Taian Guo and Jinsheng Huang. Checked the official abstract and the v3 introduction. The proceedings PDF timed out.
 
 **Links:** [Official venue record](<https://iclr.cc/virtual/2026/poster/10006456>) · [Paper](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/06115011841a8d500050261c0ac4b1e4-Abstract-Conference.html>)
 

@@ -4876,11 +4876,12 @@
   topics:
   - alpha-modeling
   - factor-investing
-  summary: AlphaSAGE represents the structure of factor formulas as graphs and uses generative flow networks to explore a diverse set of predictive signals. The authors report improvements in signal diversity and predictiveness.
+  summary: AlphaSAGE encodes the tree structure of factor formulas with a graph network. A generative flow network samples alternative formulas to diversify the signal pool. The authors report improvements in signal diversity and predictiveness.
   why_it_matters: Signal diversity matters when selecting factors to combine in a portfolio. Predictive scores alone do not establish performance after trading costs.
   status: published
-  verified_on: '2026-12-31'
-  notes: ICLR 2026 proceedings. Checked the official abstract. Full paper not verified.
+  verified_on: '2027-01-02'
+  notes: Author order follows the ICLR 2026 proceedings and the v3 manuscript. The arXiv index reverses Taian Guo and Jinsheng Huang. Checked the official abstract and the v3 introduction. The proceedings PDF timed out.
+  arxiv_id: '2509.25055'
 - id: 2026-iclr-soun-stable
   title: 'STABLE: Shift-Tolerant Allocation via Black-Litterman Using Conditional Diffusion Estimates'
   authors:
